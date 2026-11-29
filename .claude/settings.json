@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(npm run discover)",
+      "Bash(npm run reevaluate)",
+      "Bash(npm run tailor *)",
+      "Bash(node --test *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "node .claude/hooks/guard-source-of-truth.js" }
+        ]
+      }
+    ]
+  }
+}

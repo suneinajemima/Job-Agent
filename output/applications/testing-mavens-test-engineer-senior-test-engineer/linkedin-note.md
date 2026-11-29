@@ -1,0 +1,1 @@
+Hi [Name], I have applied for the Test Engineer / Senior Test Engineer role at Testing Mavens. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Happy to share my CV. Thanks, Suneina

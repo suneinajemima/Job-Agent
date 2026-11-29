@@ -1,0 +1,4426 @@
+{
+  "generatedAt": "2026-11-28T23:12:08.168Z",
+  "counts": {
+    "fetched": 333,
+    "pass": 2,
+    "uncertain": 18,
+    "reject": 313
+  },
+  "summary": {
+    "bySource": {
+      "Remote OK": 100,
+      "We Work Remotely": 2,
+      "Jobicy": 132,
+      "Himalayas": 41,
+      "Canonical careers (greenhouse)": 5,
+      "Bitwarden careers (greenhouse)": 3,
+      "Jobgether (partner companies) careers (lever)": 49,
+      "Binance careers (lever)": 1
+    },
+    "reasonCounts": {
+      "Title is not a QA / testing role": 235,
+      "Mixed signals (worldwide plus a restriction)": 36,
+      "Restricted to regions that exclude the UAE": 237,
+      "No location statement": 2,
+      "Broad region only (EMEA, APAC, timezone)": 3,
+      "Hybrid or on-site wording": 44,
+      "No sign the job is remote": 1
+    },
+    "titleOkRejected": [
+      {
+        "title": "Quality Engineer (Automation JS/TS) - Software Industry",
+        "company": "Truelogic Software",
+        "location": "Latin America Only",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Crux - Video and Audio QA - English (US)",
+        "company": "Welo Data",
+        "location": "USA Only",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "LQA Game Tester (European Spanish) - Freelance Remote",
+        "company": "Side",
+        "location": "Portugal",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Sr. Quality Engineer",
+        "company": "CentralReach",
+        "location": "USA",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Senior Test Software Engineer",
+        "company": "Focus Consulting LLC",
+        "location": "USA",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Lead Automation Engineer",
+        "company": "Capital on Tap",
+        "location": "Portugal",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "1199 - QA Engineer",
+        "company": "GoFasti",
+        "location": "Mexico",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "QA Automation Test Analyst",
+        "company": "McGraw Hill",
+        "location": "India",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "QA Test Automation | Mid",
+        "company": "Compass UOL",
+        "location": "Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "AI-Augmented QA Engineer",
+        "company": "Pavago",
+        "location": "Pakistan",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Test Engineer",
+        "company": "Leidos",
+        "location": "United Kingdom",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior Test Automation Engineer",
+        "company": "Swivel Transactions LLC",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "QA Tester",
+        "company": "Companion Group Ltd",
+        "location": "Germany",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Software Development Engineer in Test II (Python)",
+        "company": "Akamai Technologies",
+        "location": "Canada",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "IT Applications Test Engineer",
+        "company": "California FAIR Plan Association",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior QA Engineer (m/f/d)",
+        "company": "Boardwise",
+        "location": "Germany",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "QA Engineer (Testare)",
+        "company": "Trekki AB",
+        "location": "Sweden",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Quality Assurance Engineer",
+        "company": "Pavago",
+        "location": "Portugal",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Junior Software Development Engineer in Test (SDET)",
+        "company": "OrderMesh",
+        "location": "Colombia",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "QA Engineer",
+        "company": "CSI",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Software Development Engineer in Test II",
+        "company": "Akamai Technologies",
+        "location": "India",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior Test Automation Engineer",
+        "company": "SWBC",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Middle QA Automation Engineer",
+        "company": "Akvelon",
+        "location": "Croatia, Poland, Portugal, Serbia",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "QA Automation Engineer",
+        "company": "Pavago",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Middle SDET Engineer",
+        "company": "Akvelon",
+        "location": "Croatia, Poland, Portugal, Serbia",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "ME00703-Software Tester (Manual/Automation)",
+        "company": "Momentum Engineering, Inc.",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior Test Automation Engineer I (SDET)",
+        "company": "iRhythm",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Lead Test Automation Engineer",
+        "company": "Commencis (Commencis Teknoloji A.Ş.)",
+        "location": "Turkey",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Quality Engineer - Automation",
+        "company": "InfoTrust",
+        "location": "India",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "AI Software Development Engineer in Test (SDET)",
+        "company": "Rocket Software",
+        "location": "United Kingdom",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "QA Automation Engineer (remote position)",
+        "company": "Jobbex IT",
+        "location": "Portugal",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Software Quality Assurance Analyst III",
+        "company": "Labcorp",
+        "location": "India",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Principal Quality Engineer",
+        "company": "Humana",
+        "location": "United States",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior Software Quality Engineer",
+        "company": "continued",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior QA Engineer, Runtime",
+        "company": "Unqork",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "QA Engineer (Manual and UI Automation-Playwright)",
+        "company": "CommIT",
+        "location": "Poland",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior Test Automation Engineer - Hardware-in-the-Loop (HIL) Verification",
+        "company": "SPD Technology",
+        "location": "Ukraine",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Coverage Test Center Senior Technical Lead",
+        "company": "Motorola Solutions",
+        "location": "United States",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Software Developer in Test",
+        "company": "PSI CRO",
+        "location": "United Kingdom",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Senior Test Automation Engineer (m/w/d)",
+        "company": "Nelta GmbH",
+        "location": "Germany",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+        ]
+      },
+      {
+        "title": "Distributed Systems Testing Software Engineer, Python / Go",
+        "company": "Canonical",
+        "location": "Home Based - Americas; Home based - EMEA",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work"
+        ]
+      },
+      {
+        "title": "Engineering Manager - Ubuntu Hardware Certification Quality and Test Engineering",
+        "company": "Canonical",
+        "location": "Office Based - Taipei, Taiwan",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work"
+        ]
+      },
+      {
+        "title": "Software Quality Assurance Engineer - Linux, PC, IoT",
+        "company": "Canonical",
+        "location": "Office Based - Beijing, China",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work"
+        ]
+      },
+      {
+        "title": "Ubuntu Linux Kernel Test Engineer",
+        "company": "Canonical",
+        "location": "Home Based - APAC; Office Based - Beijing, China; Office Based - Taipei, Taiwan",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "uncertain: broad region (EMEA, APAC, timezone) without a clear UAE or worldwide statement"
+        ]
+      },
+      {
+        "title": "Senior Software Development Engineer in Test (SDET) - Autofill Coverage",
+        "company": "Bitwarden",
+        "location": "Noida",
+        "reasons": [
+          "reject: no sign that the job is remote",
+          "uncertain: no location or eligibility statement found"
+        ]
+      },
+      {
+        "title": "Account Director (Network Testing & Planning)",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; UK",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Analista de QA - Automação Sênior",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Analista de QA (SAP Concur) - Sênior",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Automation Engineer",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Clinical Quality Assurance Reviewer",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Development of Data Quality Assurance Framework and Protocols for PACT (Individual Consultant)",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Director, QA",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; India",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Implementation QA Specialist",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Canada",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Ingénieur QA - Freelance",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; France",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Manual QA Specialist",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Netherlands",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Principal QA Engineer",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Principal Software Development Engineer in Test (AI-Driven Quality Engineering)",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Portugal",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Product Tester, Health",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Product Tester, SMB",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "QA Analyst",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "QA Automation",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "QA Automation Engineer",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Portugal",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "QA Automation Engineer Sênior",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "QA Engineer - Point of Sales Experience",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "QA Engineer III (Internal Systems)",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Canada",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Senior Clinical-Coder Quality Assurance Analyst",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Senior IT-Security Consultant / Penetration Tester (m/w/d)",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Germany",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Senior QA Automation Engineer, Data Visualization and Platform",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; India",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Senior QA Engineer",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; India",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Senior QA Engineer, Runtime",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Software Development Engineer in Test",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Canada",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Sr. AI-First Test Engineer / QA Lead",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Staff Software Engineer Test",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Supplier Quality Engineer | NTS Eindhoven",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Netherlands",
+        "reasons": [
+          "reject: posting mentions hybrid or on-site work",
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Test Architect",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Testing and Evaluation Subject Matter Expert",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Testing Specialist (DAAS API GW)",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; US",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      },
+      {
+        "title": "Unity Software Development Engineer in Test (SDET)",
+        "company": "Jobgether (partner companies)",
+        "location": "Remote; Brazil",
+        "reasons": [
+          "reject: hiring appears restricted to regions that exclude the UAE"
+        ]
+      }
+    ]
+  },
+  "sourceCredit": "Jobs from Remotive (https://remotive.com), Remote OK (https://remoteok.com), Jobicy (https://jobicy.com), Himalayas (https://himalayas.app), We Work Remotely (https://weworkremotely.com) and company careers pages. Each job links back to its source URL; apply there.",
+  "pass": [
+    {
+      "source": "companies",
+      "sourceName": "Canonical careers (greenhouse)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Canonical careers page (https://job-boards.greenhouse.io/canonical/jobs/7334725)",
+      "id": "greenhouse:canonical:7334725",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/7334725",
+      "title": "Kernel Build Automation Engineer - Ubuntu Linux",
+      "company": "Canonical",
+      "description": "Ubuntu Linux is one of the most widely used Linux distributions in the world today and one of the top contributing factors to its popularity is its wide availability and ease of installation. Canonical, the publisher of Ubuntu Linux, is seeking a senior software engineer to lead an initiative to take the configuration and build of the Ubuntu Linux kernel to a new level of simplicity and automation to make it even easier to distribute to clients tailored to their specific system needs.\n\nWe are looking for an industry veteran who has ‘been there, done that’ across a broad range of the software stack and is able to draw on that experience to guide this new effort. You will be expected to take charge of the implementation from concept through delivery and strong leadership skills are a must al",
+      "location": "Home based - EMEA",
+      "postedAt": "2025-10-16T04:46:18.000Z",
+      "reasons": []
+    },
+    {
+      "source": "companies",
+      "sourceName": "Bitwarden careers (greenhouse)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Bitwarden careers page (https://bitwarden.com/careers/7896737003/?gh_jid=7896737003)",
+      "id": "greenhouse:bitwarden:7896737003",
+      "url": "https://bitwarden.com/careers/7896737003/?gh_jid=7896737003",
+      "title": "Sr. SDET",
+      "company": "Bitwarden",
+      "description": "Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitwarden makes it easy for all users to extend robust security across their devices with password management, secrets management, and passwordless and passkey innovations. The company is headquartered in Santa Barbara, California with team members located across the globe. Learn more at bitwarden.com .\n\nAs we establish our India Engineering Center of Excellence (COE), we are looking for an experienced Senior SDET at Bitwarden, you will contribute directly to the future of the Bitwarden product across mobile, web and server components while working with a great team and amazing open source communi",
+      "location": "Noida, Delhi NCR",
+      "postedAt": "2026-08-18T23:20:17.000Z",
+      "reasons": []
+    }
+  ],
+  "uncertain": [
+    {
+      "source": "companies",
+      "sourceName": "Bitwarden careers (greenhouse)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Bitwarden careers page (https://bitwarden.com/careers/7782533003/?gh_jid=7782533003)",
+      "id": "greenhouse:bitwarden:7782533003",
+      "url": "https://bitwarden.com/careers/7782533003/?gh_jid=7782533003",
+      "title": "Engineer - SDET ( Regression Testing)",
+      "company": "Bitwarden",
+      "description": "Bitwarden is looking for a Software Development Engineer in Test (SDET) to help the team grow confidently by building a suite of automated regression tests and driving a total-quality approach to software development and delivery. You will contribute directly to the future of the Bitwarden product across web, browser extension, mobile, desktop, CLI, and server components, while working with a great team and an amazing open-source community. This role is primarily for someone strong in C#, test automation framework design, CI/CD integration, and engineering-quality test code.\n\nWhat You Will Do\n\nDevelop and maintain automated test scripts for web, browser extension, mobile, desktop, and CLI applications using C# with Selenium/Appium.\n\nDesign and implement robust, scalable, reusable, and main",
+      "location": "Noida, Delhi NCR",
+      "postedAt": "2026-08-24T16:45:03.000Z",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/194f751c-9e95-4871-90cb-4b1c91b5bd37)",
+      "id": "lever:jobgether:194f751c-9e95-4871-90cb-4b1c91b5bd37",
+      "url": "https://jobs.lever.co/jobgether/194f751c-9e95-4871-90cb-4b1c91b5bd37",
+      "title": "(Senior) Java Test Automation Engineer",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Java Test Automation Engineer based in Hungary.\nAs a Senior Java Test Automation Engineer, you will play a key role in ensuring the quality, reliability, and performance of innovative software solutions within a collaborative product team. You will take ownership of evolving the test automation infrastructure, strengthening quality assurance practices, and helping deliver robust backend applications. Working closely with developers, you will bring a testability mindset to the entire development lifecycle, from requirements definition to production releases. You will contribute to automated and manual testing, regression prevention, performance validatio",
+      "location": "Remote; Hungary",
+      "postedAt": "2026-11-26T10:10:51.741Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/194f751c-9e95-4871-90cb-4b1c91b5bd37/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/27114491-9106-45cf-abd4-e878dabe23eb)",
+      "id": "lever:jobgether:27114491-9106-45cf-abd4-e878dabe23eb",
+      "url": "https://jobs.lever.co/jobgether/27114491-9106-45cf-abd4-e878dabe23eb",
+      "title": "Automation Engineer Remote (Boston)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Automation Engineer based in Boston.\nThis is an exciting opportunity for an experienced Automation Engineer to contribute to critical federal cybersecurity and privacy initiatives. You will design and implement automation solutions that streamline security authorization processes, improve evidence management, and strengthen compliance workflows. Working within a multidisciplinary technical environment, you will integrate security tools, data sources, and workflow platforms to make complex authorization activities more efficient, consistent, and traceable. You will collaborate closely with cybersecurity specialists, developers, platform engineers, and governme",
+      "location": "Remote; Boston, MA",
+      "postedAt": "2026-11-26T05:08:11.589Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/27114491-9106-45cf-abd4-e878dabe23eb/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/40248e33-6f9d-4c1f-90f1-fb23919d49f8)",
+      "id": "lever:jobgether:40248e33-6f9d-4c1f-90f1-fb23919d49f8",
+      "url": "https://jobs.lever.co/jobgether/40248e33-6f9d-4c1f-90f1-fb23919d49f8",
+      "title": "Automation Engineer Remote (Chicago)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Automation Engineer based in Chicago.\nThis is an exciting opportunity for an experienced Automation Engineer to contribute to critical federal cybersecurity and privacy initiatives. You will design and implement automation solutions that streamline security authorization processes, improve evidence management, and strengthen compliance workflows. Working within a multidisciplinary technical environment, you will integrate security tools, data sources, and workflow platforms to make complex authorization activities more efficient, consistent, and traceable. You will collaborate closely with cybersecurity specialists, developers, platform engineers, and governm",
+      "location": "Remote; Chicago",
+      "postedAt": "2026-11-26T05:09:12.526Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/40248e33-6f9d-4c1f-90f1-fb23919d49f8/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/9c5130e8-4b10-4062-b287-c1aacedb7538)",
+      "id": "lever:jobgether:9c5130e8-4b10-4062-b287-c1aacedb7538",
+      "url": "https://jobs.lever.co/jobgether/9c5130e8-4b10-4062-b287-c1aacedb7538",
+      "title": "Automation Engineer Remote (New York)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Automation Engineer based in New York.\nThis is an exciting opportunity for an experienced Automation Engineer to contribute to critical federal cybersecurity and privacy initiatives. You will design and implement automation solutions that streamline security authorization processes, improve evidence management, and strengthen compliance workflows. Working within a multidisciplinary technical environment, you will integrate security tools, data sources, and workflow platforms to make complex authorization activities more efficient, consistent, and traceable. You will collaborate closely with cybersecurity specialists, developers, platform engineers, and govern",
+      "location": "Remote; New York, NY",
+      "postedAt": "2026-11-26T05:10:12.412Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/9c5130e8-4b10-4062-b287-c1aacedb7538/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/9eb64d94-a5d5-4ca6-ae8e-706a74696848)",
+      "id": "lever:jobgether:9eb64d94-a5d5-4ca6-ae8e-706a74696848",
+      "url": "https://jobs.lever.co/jobgether/9eb64d94-a5d5-4ca6-ae8e-706a74696848",
+      "title": "Automation Engineer Remote (San Francisco Bay Area)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Automation Engineer based in San Francisco Bay Area.\nThis is an exciting opportunity for an experienced Automation Engineer to contribute to critical federal cybersecurity and privacy initiatives. You will design and implement automation solutions that streamline security authorization processes, improve evidence management, and strengthen compliance workflows. Working within a multidisciplinary technical environment, you will integrate security tools, data sources, and workflow platforms to make complex authorization activities more efficient, consistent, and traceable. You will collaborate closely with cybersecurity specialists, developers, platform enginee",
+      "location": "Remote; San Francisco Bay Area",
+      "postedAt": "2026-11-26T05:11:19.237Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/9eb64d94-a5d5-4ca6-ae8e-706a74696848/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/0bb17038-c3a5-4191-a7d5-d94346456ba4)",
+      "id": "lever:jobgether:0bb17038-c3a5-4191-a7d5-d94346456ba4",
+      "url": "https://jobs.lever.co/jobgether/0bb17038-c3a5-4191-a7d5-d94346456ba4",
+      "title": "Automation Engineer Remote (Seattle)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Automation Engineer based in Seattle.\nThis is an exciting opportunity for an experienced Automation Engineer to contribute to critical federal cybersecurity and privacy initiatives. You will design and implement automation solutions that streamline security authorization processes, improve evidence management, and strengthen compliance workflows. Working within a multidisciplinary technical environment, you will integrate security tools, data sources, and workflow platforms to make complex authorization activities more efficient, consistent, and traceable. You will collaborate closely with cybersecurity specialists, developers, platform engineers, and governm",
+      "location": "Remote; Seattle, WA",
+      "postedAt": "2026-11-26T05:12:04.116Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/0bb17038-c3a5-4191-a7d5-d94346456ba4/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/5e9a93ea-edc6-461e-92e3-25037e739929)",
+      "id": "lever:jobgether:5e9a93ea-edc6-461e-92e3-25037e739929",
+      "url": "https://jobs.lever.co/jobgether/5e9a93ea-edc6-461e-92e3-25037e739929",
+      "title": "Principal QA Engineer - Remote (Los Angeles)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Principal QA Engineer based in Los Angeles.\nThe Principal QA Engineer will lead the quality engineering practice across a diverse portfolio of software businesses, establishing consistent standards, scalable automation frameworks, and measurable quality processes. This senior, hands-on individual contributor role combines technical leadership with strategic influence, helping engineering teams deliver reliable, secure, and high-performing products. You will define testing strategies, oversee automation architecture, and establish quality gates throughout the software development lifecycle. A key focus will be ensuring that products meet the expectations of regul",
+      "location": "Remote; Los Angeles, CA",
+      "postedAt": "2026-11-27T08:36:26.518Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/5e9a93ea-edc6-461e-92e3-25037e739929/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/c7eb144a-e559-46d3-8827-8d1a9714eab3)",
+      "id": "lever:jobgether:c7eb144a-e559-46d3-8827-8d1a9714eab3",
+      "url": "https://jobs.lever.co/jobgether/c7eb144a-e559-46d3-8827-8d1a9714eab3",
+      "title": "Principal QA Engineer - Remote (New York)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Principal QA Engineer based in New York.\nThe Principal QA Engineer will lead the quality engineering practice across a diverse portfolio of software businesses, establishing consistent standards, scalable automation frameworks, and measurable quality processes. This senior, hands-on individual contributor role combines technical leadership with strategic influence, helping engineering teams deliver reliable, secure, and high-performing products. You will define testing strategies, oversee automation architecture, and establish quality gates throughout the software development lifecycle. A key focus will be ensuring that products meet the expectations of regulate",
+      "location": "Remote; New York, NY",
+      "postedAt": "2026-11-27T08:36:52.774Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/c7eb144a-e559-46d3-8827-8d1a9714eab3/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/52dc9d6f-2dfe-400b-ab43-7367b4e8f296)",
+      "id": "lever:jobgether:52dc9d6f-2dfe-400b-ab43-7367b4e8f296",
+      "url": "https://jobs.lever.co/jobgether/52dc9d6f-2dfe-400b-ab43-7367b4e8f296",
+      "title": "Principal QA Engineer - Remote (San Francisco Bay Area)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Principal QA Engineer based in San Francisco Bay Area.\nThe Principal QA Engineer will lead the quality engineering practice across a diverse portfolio of software businesses, establishing consistent standards, scalable automation frameworks, and measurable quality processes. This senior, hands-on individual contributor role combines technical leadership with strategic influence, helping engineering teams deliver reliable, secure, and high-performing products. You will define testing strategies, oversee automation architecture, and establish quality gates throughout the software development lifecycle. A key focus will be ensuring that products meet the expectatio",
+      "location": "Remote; San Francisco Bay Area",
+      "postedAt": "2026-11-27T08:37:20.047Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/52dc9d6f-2dfe-400b-ab43-7367b4e8f296/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/e489bcb8-9b56-421a-9af1-f89ea0a239c4)",
+      "id": "lever:jobgether:e489bcb8-9b56-421a-9af1-f89ea0a239c4",
+      "url": "https://jobs.lever.co/jobgether/e489bcb8-9b56-421a-9af1-f89ea0a239c4",
+      "title": "Senior Clinical-Coder Quality Assurance Analyst - Remote (San Francisco Bay Area)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Clinical-Coder Quality Assurance Analyst based in San Francisco Bay Area.\nThe Senior Clinical-Coder Quality Assurance Analyst plays a vital role in maintaining the accuracy, consistency, and reliability of healthcare payment integrity investigations. This professional serves as a final quality checkpoint, reviewing clinical analysts' work to ensure findings are complete, clinically supported, and aligned with applicable coding standards and reimbursement policies. The role combines advanced medical coding expertise, clinical knowledge, and analytical capabilities to identify potential improper payments and validate financial findings. Working with multidi",
+      "location": "Remote; San Francisco Bay Area",
+      "postedAt": "2026-11-27T06:15:44.346Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/e489bcb8-9b56-421a-9af1-f89ea0a239c4/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/717fc708-74e9-4fb3-a89f-a4b11d434a7e)",
+      "id": "lever:jobgether:717fc708-74e9-4fb3-a89f-a4b11d434a7e",
+      "url": "https://jobs.lever.co/jobgether/717fc708-74e9-4fb3-a89f-a4b11d434a7e",
+      "title": "Test Architect - Remote (Miami)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Test Architect based in Miami.\nThe Test Architect will lead the design and implementation of enterprise-wide automated quality engineering frameworks for advanced data platforms and business intelligence environments. This hands-on technical leadership role focuses on ensuring the reliability, accuracy, and performance of complex data ecosystems built on Databricks, PySpark, SQL, and Power BI. You will establish scalable testing strategies covering end-to-end data pipelines, data transformations, reconciliation processes, and reporting layers. Working alongside data engineering, analytics, and QA teams, you will drive shift-left testing practices and embed autom",
+      "location": "Remote; Miami",
+      "postedAt": "2026-11-26T10:49:18.783Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/717fc708-74e9-4fb3-a89f-a4b11d434a7e/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/ab8a557b-ae58-4629-97a7-861710602422)",
+      "id": "lever:jobgether:ab8a557b-ae58-4629-97a7-861710602422",
+      "url": "https://jobs.lever.co/jobgether/ab8a557b-ae58-4629-97a7-861710602422",
+      "title": "Test Architect - Remote (Raleigh)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Test Architect based in Raleigh.\nThe Test Architect will lead the design and implementation of enterprise-wide automated quality engineering frameworks for advanced data platforms and business intelligence environments. This hands-on technical leadership role focuses on ensuring the reliability, accuracy, and performance of complex data ecosystems built on Databricks, PySpark, SQL, and Power BI. You will establish scalable testing strategies covering end-to-end data pipelines, data transformations, reconciliation processes, and reporting layers. Working alongside data engineering, analytics, and QA teams, you will drive shift-left testing practices and embed aut",
+      "location": "Remote; Raleigh",
+      "postedAt": "2026-11-26T10:49:49.415Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/ab8a557b-ae58-4629-97a7-861710602422/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/0551ba4a-9492-4a39-98ad-48c9e10d80d2)",
+      "id": "lever:jobgether:0551ba4a-9492-4a39-98ad-48c9e10d80d2",
+      "url": "https://jobs.lever.co/jobgether/0551ba4a-9492-4a39-98ad-48c9e10d80d2",
+      "title": "Test Architect - Remote (San Francisco Bay Area)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Test Architect based in San Francisco Bay Area.\nThe Test Architect will lead the design and implementation of enterprise-wide automated quality engineering frameworks for advanced data platforms and business intelligence environments. This hands-on technical leadership role focuses on ensuring the reliability, accuracy, and performance of complex data ecosystems built on Databricks, PySpark, SQL, and Power BI. You will establish scalable testing strategies covering end-to-end data pipelines, data transformations, reconciliation processes, and reporting layers. Working alongside data engineering, analytics, and QA teams, you will drive shift-left testing practice",
+      "location": "Remote; San Francisco Bay Area",
+      "postedAt": "2026-11-26T10:50:10.616Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/0551ba4a-9492-4a39-98ad-48c9e10d80d2/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/bbb0bef9-4114-4e09-9eaa-0f534cbdd866)",
+      "id": "lever:jobgether:bbb0bef9-4114-4e09-9eaa-0f534cbdd866",
+      "url": "https://jobs.lever.co/jobgether/bbb0bef9-4114-4e09-9eaa-0f534cbdd866",
+      "title": "Test Architect - Remote (Seattle)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Test Architect based in Seattle.\nThe Test Architect will lead the design and implementation of enterprise-wide automated quality engineering frameworks for advanced data platforms and business intelligence environments. This hands-on technical leadership role focuses on ensuring the reliability, accuracy, and performance of complex data ecosystems built on Databricks, PySpark, SQL, and Power BI. You will establish scalable testing strategies covering end-to-end data pipelines, data transformations, reconciliation processes, and reporting layers. Working alongside data engineering, analytics, and QA teams, you will drive shift-left testing practices and embed aut",
+      "location": "Remote; Seattle, WA",
+      "postedAt": "2026-11-26T10:50:32.258Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/bbb0bef9-4114-4e09-9eaa-0f534cbdd866/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/39c290ff-258a-4965-baaa-aacd9b7c717f)",
+      "id": "lever:jobgether:39c290ff-258a-4965-baaa-aacd9b7c717f",
+      "url": "https://jobs.lever.co/jobgether/39c290ff-258a-4965-baaa-aacd9b7c717f",
+      "title": "Test Architect - Remote (Washington)",
+      "company": "Jobgether (partner companies)",
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Test Architect based in Washington.\nThe Test Architect will lead the design and implementation of enterprise-wide automated quality engineering frameworks for advanced data platforms and business intelligence environments. This hands-on technical leadership role focuses on ensuring the reliability, accuracy, and performance of complex data ecosystems built on Databricks, PySpark, SQL, and Power BI. You will establish scalable testing strategies covering end-to-end data pipelines, data transformations, reconciliation processes, and reporting layers. Working alongside data engineering, analytics, and QA teams, you will drive shift-left testing practices and embed ",
+      "location": "Remote; Washington DC",
+      "postedAt": "2026-11-26T10:50:51.218Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/39c290ff-258a-4965-baaa-aacd9b7c717f/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Jobgether (partner companies) careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Jobgether (partner companies) careers page (https://jobs.lever.co/jobgether/3b767256-6a6a-4725-9f56-eb40f238e1e4)",
+      "id": "lever:jobgether:3b767256-6a6a-4725-9f56-eb40f238e1e4",
+      "url": "https://jobs.lever.co/jobgether/3b767256-6a6a-4725-9f56-eb40f238e1e4",
+      "title": "Testing and Evaluation Subject Matter Expert - Remote (San Francisco Bay Area)",
+      "company": "Jobgether (partner companies)",
+      "description": "Accountabilities:\nAs the Testing and Evaluation Subject Matter Expert, you will provide technical leadership and guidance throughout the development of learning assets and training programs. You will ensure that course content, exercises, and assessments accurately reflect current testing and evaluation practices, acquisition requirements, and emerging technologies.\n\nProvide subject matter expertise and technical guidance for the development of learning assets and training materials.\n\nReview and implement Initial Design Strategies to ensure learning content aligns with established objectives and requirements.\n\nParticipate in curriculum requirements discussions and course development meetings, contributing technical insights and recommendations.\n\nLead the development of course exercises, pr",
+      "location": "Remote; San Francisco Bay Area",
+      "postedAt": "2026-11-25T10:37:29.469Z",
+      "applyUrl": "https://jobs.lever.co/jobgether/3b767256-6a6a-4725-9f56-eb40f238e1e4/apply",
+      "reasons": [
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "source": "companies",
+      "sourceName": "Binance careers (lever)",
+      "remoteBoard": false,
+      "salaryText": "",
+      "attribution": "Source: Binance careers page (https://jobs.lever.co/binance/da981b97-477a-4cd6-af88-797c6a7c0ea3)",
+      "id": "lever:binance:da981b97-477a-4cd6-af88-797c6a7c0ea3",
+      "url": "https://jobs.lever.co/binance/da981b97-477a-4cd6-af88-797c6a7c0ea3",
+      "title": "Web/App Test Engineer",
+      "company": "Binance",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, Web3 features, and more. We leverage the power of digital assets and blockchain to build an inclusive financial ecosystem to advance the freedom of money and improve financial access for people around the world.\n\n\nRole Overview\nResponsible for end-to-end quality assurance across Web and App (mobile) surfaces — combining automated and explorator",
+      "location": "Remote; Hong Kong; Taiwan, Taipei; Asia",
+      "postedAt": "2026-07-06T04:04:10.234Z",
+      "applyUrl": "https://jobs.lever.co/binance/da981b97-477a-4cd6-af88-797c6a7c0ea3/apply",
+      "reasons": [
+        "uncertain: broad region (EMEA, APAC, timezone) without a clear UAE or worldwide statement"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "remoteok:1138229",
+      "title": "Senior Data Engineer",
+      "company": "Lemon.io",
+      "location": "",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "remoteok:1138228",
+      "title": "Demo Specialist I",
+      "company": "HighLevel",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138227",
+      "title": "Account Manager II",
+      "company": "HighLevel",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-account-manager-ii-highlevel-1138227",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138226",
+      "title": "Area Sales Representative",
+      "company": "Intuitive",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-area-sales-representative-intuitive-1138226",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138225",
+      "title": "Strategic Account Manager - Louisiana and Mississippi",
+      "company": "AbbVie",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-strategic-account-manager-louisiana-and-mississippi-abbvie-1138225",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138224",
+      "title": "Diagnostic Specialist - Appalachia",
+      "company": "EVERSANA",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-diagnostic-specialist-appalachia-eversana-1138224",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138223",
+      "title": "Social Systems Lead Auditor - North UK",
+      "company": "SGS",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-social-systems-lead-auditor-north-uk-sgs-1138223",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138222",
+      "title": "Senior Marketing Manager",
+      "company": "Sibylline Ltd",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-marketing-manager-sibylline-ltd-1138222",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138221",
+      "title": "Director, Sales - Retail Merchandising Analytics",
+      "company": "NielsenIQ",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138220",
+      "title": "Client Manager, Retail Collaboration",
+      "company": "NielsenIQ",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138219",
+      "title": "Senior Microsoft Dynamics 365 Consultant",
+      "company": "Version 1",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-microsoft-dynamics-365-consultant-version-1-1138219",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138218",
+      "title": "Account Manager, Financial Services Team",
+      "company": "NielsenIQ",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-account-manager-financial-services-team-nielseniq-1138218",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138217",
+      "title": "Bilingual Spanish Customer Support Specialist",
+      "company": "Experian",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-bilingual-spanish-customer-support-specialist-experian-1138217",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138216",
+      "title": "Customer Success Manager",
+      "company": "Wiser Solutions",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-customer-success-manager-wiser-solutions-1138216",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138215",
+      "title": "Bilingual French Support Representative - Streaming Services",
+      "company": "Sutherland",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-bilingual-french-support-representative-streaming-services-sutherland-1138215",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138214",
+      "title": "Subsidiary General Ledger Accountant",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-subsidiary-general-ledger-accountant-vultr-1138214",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138213",
+      "title": "Founding Engineer",
+      "company": "3Y Health",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-founding-engineer-3y-health-1138213",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138212",
+      "title": "Senior Software Engineer",
+      "company": "3Y Health",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138211",
+      "title": "Software Engineer - Backend",
+      "company": "Sardine",
+      "location": "Asia",
+      "url": "https://remoteok.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138210",
+      "title": "Manager, DC Commercial Diligence",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-manager-dc-commercial-diligence-vultr-1138210",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138209",
+      "title": "Senior Forward Deployed Engineer (United States)",
+      "company": "Coder Technologies Inc.",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138208",
+      "title": "Associate, External Resource Management",
+      "company": "Snowflake",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-associate-external-resource-management-snowflake-1138208",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138207",
+      "title": "Senior Account Executive (US West)",
+      "company": "Coder Technologies Inc.",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138206",
+      "title": "Social Media & Community Manager",
+      "company": "The Global Talent Co.",
+      "location": "Africa",
+      "url": "https://remoteok.com/remote-jobs/remote-social-media-community-manager-the-global-talent-co-1138206",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "remoteok:1138205",
+      "title": "VP of Brand and Communications",
+      "company": "Oscilar",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138204",
+      "title": "Account Manager - Poland",
+      "company": "ElevenLabs",
+      "location": "Europe",
+      "url": "https://remoteok.com/remote-jobs/remote-account-manager-poland-elevenlabs-1138204",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138202",
+      "title": "Senior Software Developer",
+      "company": "Loopio Inc.",
+      "location": "Toronto",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "id": "remoteok:1138198",
+      "title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
+      "company": "Snowflake",
+      "location": "Europe",
+      "url": "https://remoteok.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138196",
+      "title": "District Manager, Majors Financial Services",
+      "company": "Snowflake",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-district-manager-majors-financial-services-snowflake-1138196",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138195",
+      "title": "MSP Account Executive - DACH",
+      "company": "Rubrik Job Board",
+      "location": "Europe",
+      "url": "https://remoteok.com/remote-jobs/remote-msp-account-executive-dach-rubrik-job-board-1138195",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "remoteok:1138194",
+      "title": "Account Manager - UK/I",
+      "company": "ElevenLabs",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-account-manager-uk-i-elevenlabs-1138194",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138193",
+      "title": "Account Executive, Japan",
+      "company": "Socket",
+      "location": "Asia",
+      "url": "https://remoteok.com/remote-jobs/remote-account-executive-japan-socket-1138193",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: broad region (EMEA, APAC, timezone) without a clear UAE or worldwide statement"
+      ]
+    },
+    {
+      "id": "remoteok:1138192",
+      "title": "Director, Demand Generation",
+      "company": "ClickUp",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-director-demand-generation-clickup-1138192",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138191",
+      "title": "Senior Service Delivery Manager",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-service-delivery-manager-vultr-1138191",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138190",
+      "title": "Service Delivery Manager",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-service-delivery-manager-vultr-1138190",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138189",
+      "title": "Customer Success Manager",
+      "company": "Outmarket AI",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138188",
+      "title": "Support Operations Lead",
+      "company": "Zip",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-support-operations-lead-zip-1138188",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138187",
+      "title": "Senior Frontend Engineer",
+      "company": "LastPass",
+      "location": "Europe",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "remoteok:1138186",
+      "title": "Customer Service Representative",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-customer-service-representative-vultr-1138186",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138185",
+      "title": "Content Engineer, Developer Documentation",
+      "company": "LiveKit",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138184",
+      "title": "Enterprise Sales Engineer - Germany",
+      "company": "Datadog",
+      "location": "Europe",
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138183",
+      "title": "Staff Compliance Engineer",
+      "company": "LiveKit",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138182",
+      "title": "Sr Dynamics 365 App Developer (remote)",
+      "company": "Protective Life",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138181",
+      "title": "Senior Energy Markets Analyst, PJM",
+      "company": "Voltus",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138180",
+      "title": "Senior iOS Engineer, Foundations",
+      "company": "Raya",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-ios-engineer-foundations-raya-1138180",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138178",
+      "title": "Sales Engineer",
+      "company": "Ethena",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-sales-engineer-ethena-1138178",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138177",
+      "title": "Senior Director, Client Service (FIT)",
+      "company": "Bounteous",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138176",
+      "title": "Android Developer",
+      "company": "Airalo",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-android-developer-airalo-1138176",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138175",
+      "title": "Senior Accountant",
+      "company": "Ethena",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-accountant-ethena-1138175",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138174",
+      "title": "Senior Engineering Manager - Agentic Products",
+      "company": "Spotify",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-engineering-manager-agentic-products-spotify-1138174",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138173",
+      "title": "Director of Software Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138172",
+      "title": "Partner Solution Architect, Partner Center of Excellence",
+      "company": "agiloft",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-partner-solution-architect-partner-center-of-excellence-agiloft-1138172",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138171",
+      "title": "Head of Professional Services, NICE",
+      "company": "TTEC Digital",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138170",
+      "title": "Developer Advocate - Network APIs",
+      "company": "aduna",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138169",
+      "title": "Enterprise Account Executive - Western US",
+      "company": "agiloft",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138168",
+      "title": "Sales Director - Quality",
+      "company": "Veeva Systems",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-sales-director-quality-veeva-systems-1138168",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138167",
+      "title": "Partner Director, Federal",
+      "company": "Netomi",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-partner-director-federal-netomi-1138167",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138166",
+      "title": "Enterprise Account Executive - New York",
+      "company": "zimperium",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-new-york-zimperium-1138166",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138165",
+      "title": "Paid Media Manager (Remote)",
+      "company": "Silverback Strategies",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-paid-media-manager-remote-silverback-strategies-1138165",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138164",
+      "title": "Account Executive - Chicago",
+      "company": "Saviynt",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-account-executive-chicago-saviynt-1138164",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138163",
+      "title": "Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)",
+      "company": "Welo Data",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes-welo-data-1138163",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138162",
+      "title": "Brazilian Subject Matter Expert in Games, Puzzles & Play",
+      "company": "Welo Data",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-brazilian-subject-matter-expert-in-games-puzzles-play-welo-data-1138162",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138161",
+      "title": "Brazilian Subject Matter Expert in Home & Garden",
+      "company": "Welo Data",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-brazilian-subject-matter-expert-in-home-garden-welo-data-1138161",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138160",
+      "title": "Sales Engineer, US East",
+      "company": "Secure Code Warrior",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-sales-engineer-us-east-secure-code-warrior-1138160",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138159",
+      "title": "Manager, Technical Support",
+      "company": "Coupa",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-manager-technical-support-coupa-1138159",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138158",
+      "title": "Consultant - People Science",
+      "company": "Veeva Systems",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138157",
+      "title": "Strategic Account Executive - NYC",
+      "company": "Saviynt",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-nyc-saviynt-1138157",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138156",
+      "title": "Client Account Executive",
+      "company": "Jobgether",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-client-account-executive-jobgether-1138156",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138155",
+      "title": "Director of Strategic Accounts, South/Central (TOLA)",
+      "company": "Jobgether",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-director-of-strategic-accounts-south-central-tola-jobgether-1138155",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138154",
+      "title": "Traveling Account Executive - Neurology/Rare Disease",
+      "company": "Jobgether",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-traveling-account-executive-neurology-rare-disease-jobgether-1138154",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138153",
+      "title": "Product Marketing Manager - Ostro",
+      "company": "Veeva Systems",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138149",
+      "title": "Commercial Manager - Europe",
+      "company": "Lyra Health",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-commercial-manager-europe-lyra-health-1138149",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138148",
+      "title": "SEO - Manager",
+      "company": "Bounteous",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-seo-manager-bounteous-1138148",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138147",
+      "title": "Manager, Account Managment",
+      "company": "agiloft",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-manager-account-managment-agiloft-1138147",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138146",
+      "title": "Creative Director",
+      "company": "Luxury Presence",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-creative-director-luxury-presence-1138146",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138145",
+      "title": "Account Executive",
+      "company": "IDMWORKS",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-account-executive-idmworks-1138145",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138144",
+      "title": "Lifecycle Marketing Manager",
+      "company": "Lifeforce",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138143",
+      "title": "Director of Sales, North America",
+      "company": "Insider One",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-director-of-sales-north-america-insider-one-1138143",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138142",
+      "title": "Regional Sales Manager (Automotive Software Sales)",
+      "company": "Keyloop",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-regional-sales-manager-automotive-software-sales-keyloop-1138142",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138141",
+      "title": "Enterprise Sales Executive",
+      "company": "Loadsmart",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-sales-executive-loadsmart-1138141",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138140",
+      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Data",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138139",
+      "title": "Enterprise Account Executive - Southeast",
+      "company": "agiloft",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-southeast-agiloft-1138139",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138138",
+      "title": "Sr. Manager, Revenue Enablement",
+      "company": "Secure Code Warrior",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-sr-manager-revenue-enablement-secure-code-warrior-1138138",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138137",
+      "title": "Channel Manager, North America Midwest (with LATAM Partner Coverage)",
+      "company": "Secure Code Warrior",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-channel-manager-north-america-midwest-with-latam-partner-coverage-secure-code-warrior-1138137",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138136",
+      "title": "Regional Account Manager - Canada (Technical/Cybersecurity)",
+      "company": "zimperium",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-regional-account-manager-canada-technical-cybersecurity-zimperium-1138136",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138135",
+      "title": "Account Manager",
+      "company": "Everbridge",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-account-manager-everbridge-1138135",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138134",
+      "title": "Federal Account Executive",
+      "company": "Metabase",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-federal-account-executive-metabase-1138134",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138133",
+      "title": "B2B Sales Representative (Legal Industry) Part-time | 21428",
+      "company": "Wing",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-b2b-sales-representative-legal-industry-part-time-21428-wing-1138133",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138132",
+      "title": "Account Executive I - 1096 (Remote)",
+      "company": "Lightcast",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-account-executive-i-1096-remote-lightcast-1138132",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138131",
+      "title": "Enterprise  Account Executive - (Illinois, Wisconsin, Indiana and Michigan)",
+      "company": "Sonatype",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-illinois-wisconsin-indiana-and-michigan-sonatype-1138131",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138130",
+      "title": "SEO Manager (Remote)",
+      "company": "Silverback Strategies",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-seo-manager-remote-silverback-strategies-1138130",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138129",
+      "title": "Senior SEO Manager (Remote)",
+      "company": "Silverback Strategies",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-seo-manager-remote-silverback-strategies-1138129",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138128",
+      "title": "Senior Paid Media Manager (Remote)",
+      "company": "Silverback Strategies",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-paid-media-manager-remote-silverback-strategies-1138128",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138127",
+      "title": "Commercial Account Executive",
+      "company": "Apryse",
+      "location": "Canada Only",
+      "url": "https://remoteok.com/remote-jobs/remote-commercial-account-executive-apryse-1138127",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138126",
+      "title": "Paid Media Specialist",
+      "company": "Kinsta",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138125",
+      "title": "Regional Vice President, Field Sales",
+      "company": "Saviynt",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-regional-vice-president-field-sales-saviynt-1138125",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138124",
+      "title": "North America Alliance and Partnerships Director (Remote)",
+      "company": "Vendavo",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-north-america-alliance-and-partnerships-director-remote-vendavo-1138124",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138123",
+      "title": "Alliance Manager III, Public Sector (R-20221)",
+      "company": "Dun & Bradstreet",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-alliance-manager-iii-public-sector-r-20221-dun-bradstreet-1138123",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "remoteok:1138122",
+      "title": "Client Acquisitions Specialist, Inside Sales",
+      "company": "Koala Health",
+      "location": "US Only",
+      "url": "https://remoteok.com/remote-jobs/remote-client-acquisitions-specialist-inside-sales-koala-health-1138122",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "remoteok:1138121",
+      "title": "Associate Director of Field Marketing - Quality Cloud - Europe",
+      "company": "Veeva Systems",
+      "location": "UK Only",
+      "url": "https://remoteok.com/remote-jobs/remote-associate-director-of-field-marketing-quality-cloud-europe-veeva-systems-1138121",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/truelogic-software-quality-engineer-automation-js-ts-software-industry",
+      "title": "Quality Engineer (Automation JS/TS) - Software Industry",
+      "company": "Truelogic Software",
+      "location": "Latin America Only",
+      "url": "https://weworkremotely.com/remote-jobs/truelogic-software-quality-engineer-automation-js-ts-software-industry",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/welo-data-crux-video-and-audio-qa-english-us",
+      "title": "Crux - Video and Audio QA - English (US)",
+      "company": "Welo Data",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/welo-data-crux-video-and-audio-qa-english-us",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164716",
+      "title": "Staff Software Engineer",
+      "company": "Pleo",
+      "location": "Denmark, Germany, Netherlands, Portugal, Spain, UK",
+      "url": "https://jobicy.com/jobs/164716-staff-software-engineer-20",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164705",
+      "title": "Field Support Technician",
+      "company": "Inspiren",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164705-field-support-technician",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164704",
+      "title": "Principal/Staff Product Manager, Platform",
+      "company": "Fieldguide",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164704-principal-staff-product-manager-platform",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "jobicy:164652",
+      "title": "Full Stack Engineer",
+      "company": "Scopely",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164652-full-stack-engineer-12",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:157678",
+      "title": "Strategic Project Lead - Speech & Audio AI (London)",
+      "company": "Appen",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/157678-strategic-project-lead-speech-audio-ai-london",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157673",
+      "title": "Strategic Project Lead - Multimodal AI (London)",
+      "company": "Appen",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/157673-strategic-project-lead-multimodal-ai-london",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157662",
+      "title": "Strategic Project Lead - AI Post-Training (London)",
+      "company": "Appen",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/157662-strategic-project-lead-ai-post-training-london",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157490",
+      "title": "Clinical Product Manager (PhD/PsyD)",
+      "company": "Lyra Health",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157490-clinical-product-manager-phd-psyd",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164589",
+      "title": "Senior or Staff Infrastructure Engineer",
+      "company": "Fieldguide",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164589-senior-or-staff-infrastructure-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:164556",
+      "title": "Senior Software Engineer",
+      "company": "Jamf",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164556-senior-software-engineer-32",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:157356",
+      "title": "Junior Website Builder",
+      "company": "Luxury Presence",
+      "location": "Philippines",
+      "url": "https://jobicy.com/jobs/157356-junior-website-builder",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157369",
+      "title": "Clinical Research Associate II - FSP",
+      "company": "Precision Medicine Group",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157369-clinical-research-associate-ii-fsp",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:151630",
+      "title": "Chief Product Technology Officer - Classter",
+      "company": "Banyan Software",
+      "location": "Greece",
+      "url": "https://jobicy.com/jobs/151630-chief-product-technology-officer-classter",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:151601",
+      "title": "Software Engineer (All Levels)",
+      "company": "Fieldguide",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/151601-software-engineer-all-levels",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:144408",
+      "title": "LQA Game Tester (European Spanish) - Freelance Remote",
+      "company": "Side",
+      "location": "Portugal",
+      "url": "https://jobicy.com/jobs/144408-lqa-game-tester-european-spanish-freelance-remote",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164458",
+      "title": "Analyst - FRENCH speaking",
+      "company": "Cision",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/164458-analyst-french-speaking",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164384",
+      "title": "Dutch speaking Support Specialist",
+      "company": "Lightspeed Commerce",
+      "location": "Belgium, Germany, Netherlands, UK",
+      "url": "https://jobicy.com/jobs/164384-dutch-speaking-support-specialist",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164371",
+      "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
+      "company": "Natera",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164371-associate-director-of-bioinformatics-oncology-algorithms",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:164347",
+      "title": "Clinical Research Associate",
+      "company": "Precision Medicine Group",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/164347-clinical-research-associate-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157186",
+      "title": "Manager, Customer Support",
+      "company": "Wrapbook",
+      "location": "Canada, USA",
+      "url": "https://jobicy.com/jobs/157186-manager-customer-support-3",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:154017",
+      "title": "Director - Specialty Fibers",
+      "company": "Quince",
+      "location": "Italy, UK",
+      "url": "https://jobicy.com/jobs/154017-director-specialty-fibers",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:153999",
+      "title": "Sr. Quality Engineer",
+      "company": "CentralReach",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/153999-sr-quality-engineer",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:156868",
+      "title": "Implementations Configuration Specialist - Canada",
+      "company": "AutoFi",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/156868-implementations-configuration-specialist-canada",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164072",
+      "title": "IT Risks & Control Manager",
+      "company": "Nebius",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164072-it-risks-control-manager",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:156859",
+      "title": "Director, Travel Services",
+      "company": "TripActions",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/156859-director-travel-services",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164002",
+      "title": "Director, Enhanced Care Management",
+      "company": "Vynca",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164002-director-enhanced-care-management",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:156623",
+      "title": "Head of Data Feeds",
+      "company": "YipitData",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/156623-head-of-data-feeds",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:153807",
+      "title": "Kansas- Remote Mental Health Licensed Therapist, 1099 Contractor",
+      "company": "Headspace",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/153807-kansas-remote-mental-health-licensed-therapist-1099-contractor-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:163864",
+      "title": "International Benefits Manager",
+      "company": "Lyra Health",
+      "location": "Ireland, UK",
+      "url": "https://jobicy.com/jobs/163864-international-benefits-manager",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:163863",
+      "title": "Senior Principal Scientist, Psychiatry",
+      "company": "Cogstate",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/163863-senior-principal-scientist-psychiatry",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:163798",
+      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "location": "Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam",
+      "url": "https://jobicy.com/jobs/163798-english-to-belarusian-review-lead-for-ui-marketing-product-content",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:156296",
+      "title": "Enterprise Account Executive, Corporate",
+      "company": "Fieldguide",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/156296-enterprise-account-executive-corporate",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:147085",
+      "title": "Sr. Product Owner",
+      "company": "Fortive",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/147085-sr-product-owner",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164721",
+      "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
+      "company": "Nebius",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/164721-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164718",
+      "title": "Actuary, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/164718-actuary-uk-3",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164715",
+      "title": "Actuarial Associate, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/164715-actuarial-associate-uk-4",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164713",
+      "title": "Account Executive, Enterprise - Financial Services",
+      "company": "Braze",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/164713-account-executive-enterprise-financial-services-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "jobicy:164710",
+      "title": "AI Support Engineer - Toronto (Weekend Shift)",
+      "company": "OpenAI",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/164710-ai-support-engineer-toronto-weekend-shift",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164702",
+      "title": "Dedicated Support Engineer - Toronto",
+      "company": "OpenAI",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/164702-dedicated-support-engineer-toronto",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164694",
+      "title": "Senior Sales Engineer - Enterprise UK&I",
+      "company": "Samsara",
+      "location": "Ireland, UK",
+      "url": "https://jobicy.com/jobs/164694-senior-sales-engineer-enterprise-uk-i",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164692",
+      "title": "Manager, Mid-Market Sales Engineering-Mexico",
+      "company": "Samsara",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164692-manager-mid-market-sales-engineering-mexico",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164688",
+      "title": "Installation Coordinator",
+      "company": "Samsara",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164688-installation-coordinator-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164685",
+      "title": "Enterprise Core Sales Engineer - France",
+      "company": "Samsara",
+      "location": "France",
+      "url": "https://jobicy.com/jobs/164685-enterprise-core-sales-engineer-france",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164679",
+      "title": "Enterprise Core Sales Engineer - DACH",
+      "company": "Samsara",
+      "location": "Austria, Germany, Switzerland",
+      "url": "https://jobicy.com/jobs/164679-enterprise-core-sales-engineer-dach",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164674",
+      "title": "Operations Associate",
+      "company": "CoinGecko",
+      "location": "Malaysia",
+      "url": "https://jobicy.com/jobs/164674-operations-associate-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: broad region (EMEA, APAC, timezone) without a clear UAE or worldwide statement"
+      ]
+    },
+    {
+      "id": "jobicy:164656",
+      "title": "Senior Manager, Business Analytics - Strategic Modeling",
+      "company": "GoDaddy",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/164656-senior-manager-business-analytics-strategic-modeling",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "jobicy:164629",
+      "title": "Manager - Treasury and Cash Operations",
+      "company": "GoDaddy",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164629-manager-treasury-and-cash-operations",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157684",
+      "title": "Senior Engineering Manager, Grafana Frontend | United Kingdom | Remote",
+      "company": "Grafana Labs",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/157684-senior-engineering-manager-grafana-frontend-united-kingdom-remote",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:157681",
+      "title": "Senior Engineering Manager, Grafana Frontend | Sweden | Remote",
+      "company": "Grafana Labs",
+      "location": "Sweden",
+      "url": "https://jobicy.com/jobs/157681-senior-engineering-manager-grafana-frontend-sweden-remote",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:157679",
+      "title": "Principal Software Architect",
+      "company": "Testlio",
+      "location": "EMEA, USA",
+      "url": "https://jobicy.com/jobs/157679-principal-software-architect-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157676",
+      "title": "Senior Engineering Manager, Grafana Frontend | Spain | Remote",
+      "company": "Grafana Labs",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/157676-senior-engineering-manager-grafana-frontend-spain-remote",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:157670",
+      "title": "Senior Engineering Manager, Grafana Frontend | Ireland | Remote",
+      "company": "Grafana Labs",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/157670-senior-engineering-manager-grafana-frontend-ireland-remote",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:157619",
+      "title": "Infrastructure Engineer/SRE",
+      "company": "Cresta",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/157619-infrastructure-engineer-sre",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157615",
+      "title": "Sales Development Representative - Strategics",
+      "company": "Legion",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157615-sales-development-representative-strategics",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157599",
+      "title": "Systems Architect",
+      "company": "Elevenlabs",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157599-systems-architect",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157461",
+      "title": "Certified Public Accountant",
+      "company": "Manay CPA Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157461-certified-public-accountant",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:149689",
+      "title": "Senior Manager, Paid Social B2B",
+      "company": "Wpromote",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/149689-senior-manager-paid-social-b2b",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:151710",
+      "title": "Staff Product Manager",
+      "company": "Future PLC",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/151710-staff-product-manager",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:157467",
+      "title": "Sr. Accountant (CPA)",
+      "company": "Manay CPA Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157467-sr-accountant-cpa",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157511",
+      "title": "Lead Generation Strategy and Operations",
+      "company": "Elevenlabs",
+      "location": "UK, USA",
+      "url": "https://jobicy.com/jobs/157511-lead-generation-strategy-and-operations",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:151672",
+      "title": "Associate Director, Paid Social",
+      "company": "Wpromote",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/151672-associate-director-paid-social",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:149690",
+      "title": "Senior Software Engineer (Storage) - remote in the US",
+      "company": "Mirantis",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/149690-senior-software-engineer-storage-remote-in-the-us",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164581",
+      "title": "Lead Data Engineer",
+      "company": "UpGuard",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/164581-lead-data-engineer-3",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164548",
+      "title": "Senior Event Specialist",
+      "company": "Jamf",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164548-senior-event-specialist",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "jobicy:164518",
+      "title": "Demand Generation & Campaign Operations Manager",
+      "company": "Spotify",
+      "location": "Sweden, UK",
+      "url": "https://jobicy.com/jobs/164518-demand-generation-campaign-operations-manager",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164510",
+      "title": "Senior Director, GTM Analytics",
+      "company": "Kaseya",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164510-senior-director-gtm-analytics",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164497",
+      "title": "DevOps - Remote (Only Mexico)",
+      "company": "Orion Innovation",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164497-devops-remote-only-mexico-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164496",
+      "title": "AppSec Engineer",
+      "company": "Fever",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/164496-appsec-engineer-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164483",
+      "title": "Software Engineer",
+      "company": "Twilio",
+      "location": "Ireland",
+      "url": "https://jobicy.com/jobs/164483-software-engineer-15",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164481",
+      "title": "Senior Security Engineer, Offensive Security",
+      "company": "Dropbox",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164481-senior-security-engineer-offensive-security",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164472",
+      "title": "Platform Engineer - Database",
+      "company": "Supabase",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/164472-platform-engineer-database",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:157406",
+      "title": "Senior Security GRC Engineer",
+      "company": "Mozilla",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/157406-senior-security-grc-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157421",
+      "title": "Regional Marketing Manager, ANZ",
+      "company": "Cloudbeds",
+      "location": "Australia, New Zealand",
+      "url": "https://jobicy.com/jobs/157421-regional-marketing-manager-anz",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "jobicy:157408",
+      "title": "Senior Engineering Manager, Grafana Frontend | Germany | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany",
+      "url": "https://jobicy.com/jobs/157408-senior-engineering-manager-grafana-frontend-germany-remote",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:157394",
+      "title": "Forward Deployed Product Manager, AI Agent",
+      "company": "Cresta",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157394-forward-deployed-product-manager-ai-agent",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157370",
+      "title": "Senior Growth Marketing Manager",
+      "company": "Rithum",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157370-senior-growth-marketing-manager-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157339",
+      "title": "Senior Phishing Tradecraft Researcher",
+      "company": "Huntress",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157339-senior-phishing-tradecraft-researcher",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:157328",
+      "title": "Principal Product Security Engineer",
+      "company": "Chainguard",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/157328-principal-product-security-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157297",
+      "title": "Senior Manager, Customer Marketing",
+      "company": "CoderPad",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157297-senior-manager-customer-marketing-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:154078",
+      "title": "Staff Platform Security Engineer (Security)",
+      "company": "Phantom",
+      "location": "Canada, Europe, USA",
+      "url": "https://jobicy.com/jobs/154078-staff-platform-security-engineer-security",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:157273",
+      "title": "Staff Software Engineer",
+      "company": "AudioEye",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157273-staff-software-engineer-11",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:151620",
+      "title": "Engineering Manager - UK",
+      "company": "Ashby",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/151620-engineering-manager-uk",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:151593",
+      "title": "Growth Marketing Director",
+      "company": "Nabla",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/151593-growth-marketing-director",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:151538",
+      "title": "Sales Engineer (French) SMB",
+      "company": "1Password",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/151538-sales-engineer-french-smb",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164462",
+      "title": "Technical Pre-Sales Engineer (Greece)",
+      "company": "Ajax Systems",
+      "location": "Greece",
+      "url": "https://jobicy.com/jobs/164462-technical-pre-sales-engineer-greece-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164449",
+      "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
+      "company": "TRM Labs",
+      "location": "Canada, USA",
+      "url": "https://jobicy.com/jobs/164449-senior-software-engineer-data-infrastructure-rdbms",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164440",
+      "title": "Sr. Application Security Engineer",
+      "company": "Prosper",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164440-sr-application-security-engineer-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164433",
+      "title": "Virtual Assistant - AI, Marketing and Operations",
+      "company": "Fresh Prints",
+      "location": "Philippines",
+      "url": "https://jobicy.com/jobs/164433-virtual-assistant-ai-marketing-and-operations",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164421",
+      "title": "GTM AI Lead",
+      "company": "Valdera",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164421-gtm-ai-lead",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164420",
+      "title": "Enterprise Support Engineer, APAC",
+      "company": "Jamf",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/164420-enterprise-support-engineer-apac",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:164407",
+      "title": "Staff Software Engineer - Revenue Intelligence",
+      "company": "Cloudbeds",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/164407-staff-software-engineer-revenue-intelligence",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:164404",
+      "title": "Senior Forward Deployed Engineer — Full Stack & AI",
+      "company": "Oowlish Technology",
+      "location": "Argentina, Brazil",
+      "url": "https://jobicy.com/jobs/164404-senior-forward-deployed-engineer-full-stack-ai",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164398",
+      "title": "Principal Machine Learning Engineer",
+      "company": "hims &#038; hers",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164398-principal-machine-learning-engineer-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164386",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
+      "company": "Truelogic",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/164386-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164382",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Mexico/Remote",
+      "company": "Truelogic",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164382-senior-full-stack-engineer-react-node-backend-focused-real-estate-mexico-remote",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164379",
+      "title": "Numbering Analyst",
+      "company": "Vonage",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164379-numbering-analyst",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164372",
+      "title": "Business Analyst (Mexico Based) - Global Services Company",
+      "company": "Truelogic",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164372-business-analyst-mexico-based-global-services-company",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "jobicy:164366",
+      "title": "Security Engineer, Offensive Security",
+      "company": "Dropbox",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164366-security-engineer-offensive-security-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164362",
+      "title": "Revenue Operations Analyst (Europe)",
+      "company": "Deepgram",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/164362-revenue-operations-analyst-europe",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164328",
+      "title": "Senior Forward Deployed Engineer — Data Engineering & AI",
+      "company": "Oowlish Technology",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/164328-senior-forward-deployed-engineer-data-engineering-ai",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164323",
+      "title": "Senior Test Software Engineer",
+      "company": "Focus Consulting LLC",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164323-senior-test-software-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157257",
+      "title": "Senior Data Analyst (Customer Success Operations)",
+      "company": "Docplanner",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/157257-senior-data-analyst-customer-success-operations",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157223",
+      "title": "Senior Accountant",
+      "company": "Eight Sleep",
+      "location": "Canada, Mexico, USA",
+      "url": "https://jobicy.com/jobs/157223-senior-accountant-6",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:157209",
+      "title": "Demand Generation Manager",
+      "company": "Osano",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157209-demand-generation-manager",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:157084",
+      "title": "Senior Sales Compensation Analyst",
+      "company": "Collibra",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/157084-senior-sales-compensation-analyst",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157061",
+      "title": "Technical Support Engineer I",
+      "company": "Tines",
+      "location": "Ireland",
+      "url": "https://jobicy.com/jobs/157061-technical-support-engineer-i",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:157045",
+      "title": "Systems Architect - APAC",
+      "company": "Elevenlabs",
+      "location": "Singapore",
+      "url": "https://jobicy.com/jobs/157045-systems-architect-apac",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:149550",
+      "title": "Security Software Engineer",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/149550-security-software-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "jobicy:149520",
+      "title": "Junior Linux Kernel Engineer - Ubuntu",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "jobicy:154027",
+      "title": "Lead Automation Engineer",
+      "company": "Capital on Tap",
+      "location": "Portugal",
+      "url": "https://jobicy.com/jobs/154027-lead-automation-engineer",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164315",
+      "title": "Deployment Associate - Accounting Solutions",
+      "company": "Rillet",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164315-deployment-associate-accounting-solutions",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164314",
+      "title": "Senior Product Manager I, Expert Apply",
+      "company": "BOLD",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164314-senior-product-manager-i-expert-apply",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164311",
+      "title": "Senior Data Scientist, Product Analytics",
+      "company": "BOLD",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164311-senior-data-scientist-product-analytics",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164308",
+      "title": "Account Executive",
+      "company": "Rillet",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164308-account-executive-41",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164306",
+      "title": "Lifecycle Marketing Manager",
+      "company": "AlertMedia",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164306-lifecycle-marketing-manager-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164302",
+      "title": "Sr Data Platform Engineer",
+      "company": "Dataiku",
+      "location": "France, Spain, UK",
+      "url": "https://jobicy.com/jobs/164302-sr-data-platform-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164298",
+      "title": "Certificate Authority Program Steward",
+      "company": "Mozilla",
+      "location": "Germany",
+      "url": "https://jobicy.com/jobs/164298-certificate-authority-program-steward",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164295",
+      "title": "Customer Marketing Manager, EMEA",
+      "company": "Horizon3.ai",
+      "location": "France, Netherlands, UK",
+      "url": "https://jobicy.com/jobs/164295-customer-marketing-manager-emea",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164288",
+      "title": "Senior Engineer, SaaS Security Integrations",
+      "company": "AppOmni",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164288-senior-engineer-saas-security-integrations",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164287",
+      "title": "Senior Software Engineer",
+      "company": "BigID",
+      "location": "Argentina",
+      "url": "https://jobicy.com/jobs/164287-senior-software-engineer-31",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164282",
+      "title": "Marketing Acquisition Manager",
+      "company": "Welo Global",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/164282-marketing-acquisition-manager",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164280",
+      "title": "Localization Production Coordinator",
+      "company": "Welo Global",
+      "location": "Greece, Romania",
+      "url": "https://jobicy.com/jobs/164280-localization-production-coordinator",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "jobicy:164277",
+      "title": "Staff QE, Mobile",
+      "company": "AlphaSense",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/164277-staff-qe-mobile",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164273",
+      "title": "Staff Software Engineer, Performance- Weights & Biases",
+      "company": "CoreWeave",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164273-staff-software-engineer-performance-weights-biases",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164268",
+      "title": "Staff Business Systems Engineer – Tax Technology",
+      "company": "CoreWeave",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164268-staff-business-systems-engineer-tax-technology",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164255",
+      "title": "Marketing Campaigns and Programs Associate",
+      "company": "Harness",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164255-marketing-campaigns-and-programs-associate",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164236",
+      "title": "1199 - QA Engineer",
+      "company": "GoFasti",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/164236-1199-qa-engineer",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164235",
+      "title": "Forward Deployed Engineer - DevOps/SRE",
+      "company": "Harness",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164235-forward-deployed-engineer-devops-sre",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164234",
+      "title": "Product Manager",
+      "company": "Defense Unicorns",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164234-product-manager-14",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164227",
+      "title": "Director, Security Operations & Detection Engineering",
+      "company": "Harness",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164227-director-security-operations-detection-engineering",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164226",
+      "title": "Mission Director - Army",
+      "company": "Defense Unicorns",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164226-mission-director-army-2",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "jobicy:164218",
+      "title": "HR Business Partner",
+      "company": "KnowBe4, Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164218-hr-business-partner-3",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "uncertain: posting mentions both a worldwide/UAE-friendly term and a region restriction"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer",
+      "title": "Senior React Full-stack Developer",
+      "company": "lemon.io",
+      "location": "Albania, Andorra, Argentina, Australia, Austria, Belgium, Belize, Bolivia, Bosnia and Herzegovina, Brazil, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Denmark, Dominican Republic, Ecuador, El Salvador, Estonia, Finland, France, Germany, Greece, Guatemala, Haiti, Honduras, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Latvia, Lithuania, Luxembourg, Malaysia, Malta, Mexico, Moldova, Montenegro, Morocco, Netherlands, New Zealand, North Macedonia, Norway, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Puerto Rico, Romania, Saudi Arabia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Thailand, Turkey, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Vietnam",
+      "url": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mcgraw-hill/jobs/qa-automation-test-analyst",
+      "title": "QA Automation Test Analyst",
+      "company": "McGraw Hill",
+      "location": "India",
+      "url": "https://himalayas.app/companies/mcgraw-hill/jobs/qa-automation-test-analyst",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/compass-uol/jobs/qa-test-automation-mid-4372528829",
+      "title": "QA Test Automation | Mid",
+      "company": "Compass UOL",
+      "location": "Brazil",
+      "url": "https://himalayas.app/companies/compass-uol/jobs/qa-test-automation-mid-4372528829",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/pavago/jobs/ai-augmented-qa-engineer-507172218",
+      "title": "AI-Augmented QA Engineer",
+      "company": "Pavago",
+      "location": "Pakistan",
+      "url": "https://himalayas.app/companies/pavago/jobs/ai-augmented-qa-engineer-507172218",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/leidos/jobs/test-engineer",
+      "title": "Test Engineer",
+      "company": "Leidos",
+      "location": "United Kingdom",
+      "url": "https://himalayas.app/companies/leidos/jobs/test-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/swivel-transactions-llc/jobs/senior-test-automation-engineer",
+      "title": "Senior Test Automation Engineer",
+      "company": "Swivel Transactions LLC",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/swivel-transactions-llc/jobs/senior-test-automation-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/companion-group-ltd/jobs/qa-tester",
+      "title": "QA Tester",
+      "company": "Companion Group Ltd",
+      "location": "Germany",
+      "url": "https://himalayas.app/companies/companion-group-ltd/jobs/qa-tester",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/tjx/jobs/senior-engineer",
+      "title": "Senior Engineer",
+      "company": "TJX",
+      "location": "Canada",
+      "url": "https://himalayas.app/companies/tjx/jobs/senior-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-ii-python-8823439014",
+      "title": "Software Development Engineer in Test II (Python)",
+      "company": "Akamai Technologies",
+      "location": "Canada",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-ii-python-8823439014",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/gainwell-technologies/jobs/associate-professional-quality-remote-u-s-any-city-id-us-99999",
+      "title": "Associate Professional Quality Remote U.S. (Any city, ID, US, 99999)",
+      "company": "Gainwell Technologies",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/gainwell-technologies/jobs/associate-professional-quality-remote-u-s-any-city-id-us-99999",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/gainwell-technologies/jobs/associate-professional-remote-id-any-city-id-us-99999",
+      "title": "Associate Professional Remote ID (Any city, ID, US, 99999)",
+      "company": "Gainwell Technologies",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/gainwell-technologies/jobs/associate-professional-remote-id-any-city-id-us-99999",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/california-fair-plan-association/jobs/it-applications-test-engineer",
+      "title": "IT Applications Test Engineer",
+      "company": "California FAIR Plan Association",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/california-fair-plan-association/jobs/it-applications-test-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/boardwise/jobs/senior-qa-engineer-m-f-d",
+      "title": "Senior QA Engineer (m/f/d)",
+      "company": "Boardwise",
+      "location": "Germany",
+      "url": "https://himalayas.app/companies/boardwise/jobs/senior-qa-engineer-m-f-d",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/trekki-ab/jobs/qa-engineer-testare",
+      "title": "QA Engineer (Testare)",
+      "company": "Trekki AB",
+      "location": "Sweden",
+      "url": "https://himalayas.app/companies/trekki-ab/jobs/qa-engineer-testare",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/pavago/jobs/quality-assurance-engineer",
+      "title": "Quality Assurance Engineer",
+      "company": "Pavago",
+      "location": "Portugal",
+      "url": "https://himalayas.app/companies/pavago/jobs/quality-assurance-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/ordermesh/jobs/junior-software-development-engineer-in-test-sdet",
+      "title": "Junior Software Development Engineer in Test (SDET)",
+      "company": "OrderMesh",
+      "location": "Colombia",
+      "url": "https://himalayas.app/companies/ordermesh/jobs/junior-software-development-engineer-in-test-sdet",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/ibrowse-consultoria-e-informatica-ltda/jobs/analista-de-testes-e-qualidade-pleno",
+      "title": "ANALISTA DE TESTES E QUALIDADE PLENO",
+      "company": "Ibrowse Consultoria e Informatica Ltda",
+      "location": "Brazil",
+      "url": "https://himalayas.app/companies/ibrowse-consultoria-e-informatica-ltda/jobs/analista-de-testes-e-qualidade-pleno",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/csi/jobs/qa-engineer",
+      "title": "QA Engineer",
+      "company": "CSI",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/csi/jobs/qa-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-ii-4465478259",
+      "title": "Software Development Engineer in Test II",
+      "company": "Akamai Technologies",
+      "location": "India",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-ii-4465478259",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/swbc/jobs/senior-test-automation-engineer",
+      "title": "Senior Test Automation Engineer",
+      "company": "SWBC",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/swbc/jobs/senior-test-automation-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/akvelon/jobs/middle-qa-automation-engineer",
+      "title": "Middle QA Automation Engineer",
+      "company": "Akvelon",
+      "location": "Croatia, Poland, Portugal, Serbia",
+      "url": "https://himalayas.app/companies/akvelon/jobs/middle-qa-automation-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-8349665251",
+      "title": "QA Automation Engineer",
+      "company": "Pavago",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/pavago/jobs/qa-automation-engineer-8349665251",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/akvelon/jobs/middle-sdet-engineer",
+      "title": "Middle SDET Engineer",
+      "company": "Akvelon",
+      "location": "Croatia, Poland, Portugal, Serbia",
+      "url": "https://himalayas.app/companies/akvelon/jobs/middle-sdet-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/momentum-engineering-inc/jobs/me00703-software-tester-manual-automation",
+      "title": "ME00703-Software Tester (Manual/Automation)",
+      "company": "Momentum Engineering, Inc.",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/momentum-engineering-inc/jobs/me00703-software-tester-manual-automation",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/irhythm/jobs/senior-test-automation-engineer-i-sdet",
+      "title": "Senior Test Automation Engineer I (SDET)",
+      "company": "iRhythm",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/irhythm/jobs/senior-test-automation-engineer-i-sdet",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/commencis-commencis-teknoloji-a-s/jobs/lead-test-automation-engineer",
+      "title": "Lead Test Automation Engineer",
+      "company": "Commencis (Commencis Teknoloji A.Ş.)",
+      "location": "Turkey",
+      "url": "https://himalayas.app/companies/commencis-commencis-teknoloji-a-s/jobs/lead-test-automation-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/infotrust/jobs/quality-engineer-automation",
+      "title": "Quality Engineer - Automation",
+      "company": "InfoTrust",
+      "location": "India",
+      "url": "https://himalayas.app/companies/infotrust/jobs/quality-engineer-automation",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rocket-software/jobs/ai-software-development-engineer-in-test-sdet",
+      "title": "AI Software Development Engineer in Test (SDET)",
+      "company": "Rocket Software",
+      "location": "United Kingdom",
+      "url": "https://himalayas.app/companies/rocket-software/jobs/ai-software-development-engineer-in-test-sdet",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/jobbex-it/jobs/qa-automation-engineer-remote-position",
+      "title": "QA Automation Engineer (remote position)",
+      "company": "Jobbex IT",
+      "location": "Portugal",
+      "url": "https://himalayas.app/companies/jobbex-it/jobs/qa-automation-engineer-remote-position",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/stefanini/jobs/analista-de-automacao-de-testes-pleno-9386025084",
+      "title": "Analista de Automação de Testes Pleno",
+      "company": "Stefanini",
+      "location": "Brazil",
+      "url": "https://himalayas.app/companies/stefanini/jobs/analista-de-automacao-de-testes-pleno-9386025084",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/labcorp/jobs/software-quality-assurance-analyst-iii",
+      "title": "Software Quality Assurance Analyst III",
+      "company": "Labcorp",
+      "location": "India",
+      "url": "https://himalayas.app/companies/labcorp/jobs/software-quality-assurance-analyst-iii",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/humana/jobs/principal-quality-engineer",
+      "title": "Principal Quality Engineer",
+      "company": "Humana",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/humana/jobs/principal-quality-engineer",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/continued/jobs/senior-software-quality-engineer",
+      "title": "Senior Software Quality Engineer",
+      "company": "continued",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/continued/jobs/senior-software-quality-engineer",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/unqork/jobs/senior-qa-engineer-runtime",
+      "title": "Senior QA Engineer, Runtime",
+      "company": "Unqork",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/unqork/jobs/senior-qa-engineer-runtime",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/commit/jobs/qa-engineer-manual-and-ui-automation-playwright",
+      "title": "QA Engineer (Manual and UI Automation-Playwright)",
+      "company": "CommIT",
+      "location": "Poland",
+      "url": "https://himalayas.app/companies/commit/jobs/qa-engineer-manual-and-ui-automation-playwright",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/spd-technology/jobs/senior-test-automation-engineer-hardware-in-the-loop-hil-verification",
+      "title": "Senior Test Automation Engineer - Hardware-in-the-Loop (HIL) Verification",
+      "company": "SPD Technology",
+      "location": "Ukraine",
+      "url": "https://himalayas.app/companies/spd-technology/jobs/senior-test-automation-engineer-hardware-in-the-loop-hil-verification",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/motorola-solutions/jobs/coverage-test-center-senior-technical-lead",
+      "title": "Coverage Test Center Senior Technical Lead",
+      "company": "Motorola Solutions",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/motorola-solutions/jobs/coverage-test-center-senior-technical-lead",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/emerson/jobs/software-sales-engineer",
+      "title": "Software Sales Engineer",
+      "company": "Emerson",
+      "location": "Hungary",
+      "url": "https://himalayas.app/companies/emerson/jobs/software-sales-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/psi-cro/jobs/software-developer-in-test",
+      "title": "Software Developer in Test",
+      "company": "PSI CRO",
+      "location": "United Kingdom",
+      "url": "https://himalayas.app/companies/psi-cro/jobs/software-developer-in-test",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rockwell-automation/jobs/leader-project-engineer",
+      "title": "Leader Project Engineer",
+      "company": "Rockwell Automation",
+      "location": "Venezuela",
+      "url": "https://himalayas.app/companies/rockwell-automation/jobs/leader-project-engineer",
+      "reasons": [
+        "reject: title does not match QA, testing or automation roles",
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/nelta-gmbh/jobs/senior-test-automation-engineer-m-w-d",
+      "title": "Senior Test Automation Engineer (m/w/d)",
+      "company": "Nelta GmbH",
+      "location": "Germany",
+      "url": "https://himalayas.app/companies/nelta-gmbh/jobs/senior-test-automation-engineer-m-w-d",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE (allowed-country list has no UAE)"
+      ]
+    },
+    {
+      "id": "greenhouse:canonical:2969042",
+      "title": "Distributed Systems Testing Software Engineer, Python / Go",
+      "company": "Canonical",
+      "location": "Home Based - Americas; Home based - EMEA",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/2969042",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "greenhouse:canonical:5996326",
+      "title": "Engineering Manager - Ubuntu Hardware Certification Quality and Test Engineering",
+      "company": "Canonical",
+      "location": "Office Based - Taipei, Taiwan",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/5996326",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "greenhouse:canonical:8248986",
+      "title": "Software Quality Assurance Engineer - Linux, PC, IoT",
+      "company": "Canonical",
+      "location": "Office Based - Beijing, China",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/8248986",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work"
+      ]
+    },
+    {
+      "id": "greenhouse:canonical:7965671",
+      "title": "Ubuntu Linux Kernel Test Engineer",
+      "company": "Canonical",
+      "location": "Home Based - APAC; Office Based - Beijing, China; Office Based - Taipei, Taiwan",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/7965671",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "uncertain: broad region (EMEA, APAC, timezone) without a clear UAE or worldwide statement"
+      ]
+    },
+    {
+      "id": "greenhouse:bitwarden:7886272003",
+      "title": "Senior Software Development Engineer in Test (SDET) - Autofill Coverage",
+      "company": "Bitwarden",
+      "location": "Noida",
+      "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
+      "reasons": [
+        "reject: no sign that the job is remote",
+        "uncertain: no location or eligibility statement found"
+      ]
+    },
+    {
+      "id": "lever:jobgether:d8ffdfa6-6ff3-4028-b5e8-570e8e8297ac",
+      "title": "Account Director (Network Testing & Planning)",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; UK",
+      "url": "https://jobs.lever.co/jobgether/d8ffdfa6-6ff3-4028-b5e8-570e8e8297ac",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:9cc79a5e-50a6-4f24-9119-60f38198e66f",
+      "title": "Analista de QA - Automação Sênior",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/9cc79a5e-50a6-4f24-9119-60f38198e66f",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:f30e5c38-75ac-4457-ad7e-85eab77f781d",
+      "title": "Analista de QA (SAP Concur) - Sênior",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/f30e5c38-75ac-4457-ad7e-85eab77f781d",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:94e43abf-3c48-4b99-818b-a17438ca6790",
+      "title": "Automation Engineer",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/94e43abf-3c48-4b99-818b-a17438ca6790",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:83bb769e-6738-40a2-a172-13d4ed263c67",
+      "title": "Clinical Quality Assurance Reviewer",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/83bb769e-6738-40a2-a172-13d4ed263c67",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:3db0b545-1eff-4613-ac47-24fb88ae3e76",
+      "title": "Development of Data Quality Assurance Framework and Protocols for PACT (Individual Consultant)",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/3db0b545-1eff-4613-ac47-24fb88ae3e76",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:18d408d6-cd2e-41d5-90b6-a850963e615c",
+      "title": "Director, QA",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; India",
+      "url": "https://jobs.lever.co/jobgether/18d408d6-cd2e-41d5-90b6-a850963e615c",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:131e300a-10cd-462e-b704-df70b00dbe67",
+      "title": "Implementation QA Specialist",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Canada",
+      "url": "https://jobs.lever.co/jobgether/131e300a-10cd-462e-b704-df70b00dbe67",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:159248ce-07fa-4081-a632-dc0b5087088c",
+      "title": "Ingénieur QA - Freelance",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; France",
+      "url": "https://jobs.lever.co/jobgether/159248ce-07fa-4081-a632-dc0b5087088c",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:8ea2dd4d-fb5c-4ffe-a3e2-99767bc5a64e",
+      "title": "Manual QA Specialist",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Netherlands",
+      "url": "https://jobs.lever.co/jobgether/8ea2dd4d-fb5c-4ffe-a3e2-99767bc5a64e",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:9741af44-94ce-4ad3-9191-dcae8fd4fcdd",
+      "title": "Principal QA Engineer",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/9741af44-94ce-4ad3-9191-dcae8fd4fcdd",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:25c11f2e-10b6-46fe-9c54-90a705c7ce43",
+      "title": "Principal Software Development Engineer in Test (AI-Driven Quality Engineering)",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Portugal",
+      "url": "https://jobs.lever.co/jobgether/25c11f2e-10b6-46fe-9c54-90a705c7ce43",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:271e5385-524c-4fa5-b13d-f17c396c80f2",
+      "title": "Product Tester, Health",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/271e5385-524c-4fa5-b13d-f17c396c80f2",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:8ec60b62-8bcd-458e-a960-db3925705d48",
+      "title": "Product Tester, SMB",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/8ec60b62-8bcd-458e-a960-db3925705d48",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:76cf99e8-ef25-4d2c-8381-0f499eaba1bc",
+      "title": "QA Analyst",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/76cf99e8-ef25-4d2c-8381-0f499eaba1bc",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:48356279-26e2-49c5-b9f2-3a20a6c25ef7",
+      "title": "QA Automation",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/48356279-26e2-49c5-b9f2-3a20a6c25ef7",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:4392b1ed-f7a1-4b87-8fd0-269a7452f097",
+      "title": "QA Automation Engineer",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Portugal",
+      "url": "https://jobs.lever.co/jobgether/4392b1ed-f7a1-4b87-8fd0-269a7452f097",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:2d839bac-8ed9-4374-a132-c514fc84d520",
+      "title": "QA Automation Engineer Sênior",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/2d839bac-8ed9-4374-a132-c514fc84d520",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:2ed576c1-fa1c-4dee-9f07-60929361d47a",
+      "title": "QA Engineer - Point of Sales Experience",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/2ed576c1-fa1c-4dee-9f07-60929361d47a",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:782eb0c0-dbcc-47fe-95b9-be80bfeeb750",
+      "title": "QA Engineer III (Internal Systems)",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Canada",
+      "url": "https://jobs.lever.co/jobgether/782eb0c0-dbcc-47fe-95b9-be80bfeeb750",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:6744ed9b-2724-43ee-af31-55e60cfb5727",
+      "title": "Senior Clinical-Coder Quality Assurance Analyst",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/6744ed9b-2724-43ee-af31-55e60cfb5727",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:3abfccf4-e2be-4fb9-85e0-88c96952b40d",
+      "title": "Senior IT-Security Consultant / Penetration Tester (m/w/d)",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Germany",
+      "url": "https://jobs.lever.co/jobgether/3abfccf4-e2be-4fb9-85e0-88c96952b40d",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:5805d909-ce89-4208-8bb5-b2410a9eaad6",
+      "title": "Senior QA Automation Engineer, Data Visualization and Platform",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; India",
+      "url": "https://jobs.lever.co/jobgether/5805d909-ce89-4208-8bb5-b2410a9eaad6",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:d229e0c4-25dd-4414-8776-ebf801e33cbf",
+      "title": "Senior QA Engineer",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; India",
+      "url": "https://jobs.lever.co/jobgether/d229e0c4-25dd-4414-8776-ebf801e33cbf",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:6993821a-0411-4d49-ab77-73e632b79e67",
+      "title": "Senior QA Engineer, Runtime",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/6993821a-0411-4d49-ab77-73e632b79e67",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:aa675cfc-4549-4734-97fc-f90cd7751d79",
+      "title": "Software Development Engineer in Test",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Canada",
+      "url": "https://jobs.lever.co/jobgether/aa675cfc-4549-4734-97fc-f90cd7751d79",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:7face6c7-f81d-405e-9930-37c453d40446",
+      "title": "Sr. AI-First Test Engineer / QA Lead",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/7face6c7-f81d-405e-9930-37c453d40446",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:86f8c38c-170d-42a8-ba8f-2d7dfb69258f",
+      "title": "Staff Software Engineer Test",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/86f8c38c-170d-42a8-ba8f-2d7dfb69258f",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:8237b67c-2dc0-4eb7-9603-2d8fb1c50c0d",
+      "title": "Supplier Quality Engineer | NTS Eindhoven",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Netherlands",
+      "url": "https://jobs.lever.co/jobgether/8237b67c-2dc0-4eb7-9603-2d8fb1c50c0d",
+      "reasons": [
+        "reject: posting mentions hybrid or on-site work",
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:56cac552-6796-44c3-bc63-aeb421ea7bb0",
+      "title": "Test Architect",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/56cac552-6796-44c3-bc63-aeb421ea7bb0",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:60dbe11d-d293-4729-84fb-e1da694ad825",
+      "title": "Testing and Evaluation Subject Matter Expert",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/60dbe11d-d293-4729-84fb-e1da694ad825",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:06bab832-129c-49a4-9192-5358628b35a6",
+      "title": "Testing Specialist (DAAS API GW)",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; US",
+      "url": "https://jobs.lever.co/jobgether/06bab832-129c-49a4-9192-5358628b35a6",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    },
+    {
+      "id": "lever:jobgether:0eeb7b5a-6785-42cf-8b36-e6de83826475",
+      "title": "Unity Software Development Engineer in Test (SDET)",
+      "company": "Jobgether (partner companies)",
+      "location": "Remote; Brazil",
+      "url": "https://jobs.lever.co/jobgether/0eeb7b5a-6785-42cf-8b36-e6de83826475",
+      "reasons": [
+        "reject: hiring appears restricted to regions that exclude the UAE"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "source": "remotive",
+      "query": {
+        "category": "qa"
+      },
+      "reason": "daily cap reached (4/4 calls today, UTC)"
+    },
+    {
+      "source": "remotive",
+      "query": {
+        "search": "sdet"
+      },
+      "reason": "daily cap reached (4/4 calls today, UTC)"
+    },
+    {
+      "source": "remotive",
+      "query": {
+        "search": "test automation"
+      },
+      "reason": "daily cap reached (4/4 calls today, UTC)"
+    }
+  ],
+  "errors": []
+}

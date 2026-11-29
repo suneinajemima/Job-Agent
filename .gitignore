@@ -1,0 +1,9 @@
+logs/
+node_modules/
+.claude/settings.local.json
+.claude/UNLOCK_PROFILE
+.env
+# Word/PDF files are rebuilt every run and emailed; they are kept as workflow artifacts, not in git.
+output/applications/**/*.docx
+output/applications/**/*.pdf
+~$*

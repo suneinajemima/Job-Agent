@@ -1,0 +1,149 @@
+{
+  "note": "Every job portal the agent tracks and how. Shown in the daily report. method: feed (official API/RSS, fetched by npm run discover), connector (Indeed tool), alerts (alert emails read from Gmail), web (web search results only), careers (company job-board APIs in config/companies.json). The user applies on each portal themselves.",
+  "portals": [
+    {
+      "name": "Remotive",
+      "method": "feed",
+      "status": "on",
+      "detail": "API, 4 searches a day (QA, SDET, test automation, AI QA)"
+    },
+    {
+      "name": "Remote OK",
+      "method": "feed",
+      "status": "on",
+      "detail": "API, about 100 newest remote jobs a run"
+    },
+    {
+      "name": "Jobicy",
+      "method": "feed",
+      "status": "on",
+      "detail": "API, 4 tags, at most one pass an hour"
+    },
+    {
+      "name": "Himalayas",
+      "method": "feed",
+      "status": "on",
+      "detail": "API search, 5 queries incl. AI QA and LLM evaluation"
+    },
+    {
+      "name": "We Work Remotely",
+      "method": "feed",
+      "status": "on",
+      "detail": "RSS feed, QA titles only"
+    },
+    {
+      "name": "Company careers pages",
+      "method": "careers",
+      "status": "on",
+      "detail": "Greenhouse / Lever / Ashby public job APIs for the companies in config/companies.json (incl. Jobgether partners)"
+    },
+    {
+      "name": "Indeed",
+      "method": "connector",
+      "status": "on",
+      "detail": "Indeed tool: remote searches in US, GB, CA, AU, IN"
+    },
+    {
+      "name": "ZipRecruiter",
+      "method": "connector",
+      "status": "on",
+      "detail": "ZipRecruiter tool: remote searches (US and Canada listings only, 5 results per search, no full description). Most need US/Canada work status; \"Location not specified\" is a check-first."
+    },
+    {
+      "name": "LinkedIn",
+      "method": "alerts",
+      "status": "alerts + web",
+      "detail": "Job alert emails, plus web search for hiring posts. Pages are never fetched."
+    },
+    {
+      "name": "Naukri",
+      "method": "alerts",
+      "status": "alerts + web",
+      "detail": "Job alert emails, plus web search. Pages are never fetched."
+    },
+    {
+      "name": "Naukri Gulf",
+      "method": "alerts",
+      "status": "alerts + web",
+      "detail": "Job alert emails, plus web search"
+    },
+    {
+      "name": "Instahyre",
+      "method": "alerts",
+      "status": "alerts + web",
+      "detail": "Match emails from profile preferences, plus web search"
+    },
+    {
+      "name": "Glassdoor",
+      "method": "alerts",
+      "status": "alerts",
+      "detail": "Job alert emails only. Pages are never fetched."
+    },
+    {
+      "name": "Bayt",
+      "method": "web",
+      "status": "alerts + web",
+      "detail": "Job alert emails, plus web search"
+    },
+    {
+      "name": "GulfTalent",
+      "method": "web",
+      "status": "alerts + web",
+      "detail": "Job alert emails, plus web search"
+    },
+    {
+      "name": "Wellfound",
+      "method": "web",
+      "status": "alerts + web",
+      "detail": "Weekly job emails, plus web search"
+    },
+    {
+      "name": "Jobgether",
+      "method": "careers",
+      "status": "on",
+      "detail": "Lever job board (partner companies), plus web search"
+    },
+    {
+      "name": "Crossover",
+      "method": "web",
+      "status": "web",
+      "detail": "Web search for QA roles open to any country"
+    },
+    {
+      "name": "AgileEngine",
+      "method": "web",
+      "status": "web",
+      "detail": "Web search; most QA roles are limited to Eastern Europe or LATAM"
+    },
+    {
+      "name": "Upwork",
+      "method": "web",
+      "status": "alerts + web",
+      "detail": "Saved-search notifications if enabled, plus web search (freelance)"
+    },
+    {
+      "name": "Dice",
+      "method": "web",
+      "status": "web",
+      "detail": "Web search"
+    },
+    {
+      "name": "FlexJobs",
+      "method": "web",
+      "status": "web",
+      "detail": "Web search (site needs a paid account)"
+    },
+    {
+      "name": "Working Nomads",
+      "method": "feed",
+      "status": "off",
+      "detail": "Held back: terms page missing"
+    },
+    {
+      "name": "Arbeitnow",
+      "method": "feed",
+      "status": "off",
+      "detail": "Held back: mostly Germany, commercial fee"
+    }
+  ]
+}

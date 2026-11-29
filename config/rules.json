@@ -1,0 +1,42 @@
+{
+  "autoApply": {
+    "minMatchScore": 80,
+    "maxEmailsPerDay": 10,
+    "maxApplicationsPerDay": 15
+  },
+  "followUp": {
+    "maxFollowUps": 1,
+    "afterDays": 7
+  },
+  "sending": {
+    "autoSendEmails": true,
+    "respectRecipientWorkingHours": true
+  },
+  "safety": {
+    "killSwitch": false,
+    "blockOnFaithfulnessFailure": true,
+    "neverBypassCaptchas": true,
+    "manualSubmitPlatforms": [
+      "LinkedIn",
+      "Indeed",
+      "Naukri"
+    ],
+    "linkedinMessages": "draft-only"
+  },
+  "reporting": {
+    "weeklySummaryDay": "Sunday"
+  },
+  "eligibility": {
+    "remoteOnly": true,
+    "regionPass": [
+      "worldwide",
+      "anywhere",
+      "UAE",
+      "MENA",
+      "India"
+    ],
+    "regionPassNote": "India added by the user on 2026-11-29: also try remote jobs limited to India and see if they respond. Such jobs pass with a note, because the candidate is UAE-based.",
+    "uncertainGoesToReview": true,
+    "rejectIfSalaryMissing": false
+  }
+}

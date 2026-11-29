@@ -1,0 +1,104 @@
+{
+  "sources": {
+    "remotive": {
+      "enabled": true,
+      "maxCallsPerDay": 4,
+      "minIntervalMs": 60000,
+      "queries": [
+        {
+          "category": "qa"
+        },
+        {
+          "search": "sdet"
+        },
+        {
+          "search": "test automation"
+        },
+        {
+          "search": "ai qa"
+        }
+      ],
+      "note": "Terms: attribute and link back to Remotive; never submit its jobs to third-party job sites; at most ~4 requests a day. Category slug 'qa' not yet confirmed against the live API."
+    },
+    "remoteok": {
+      "enabled": true,
+      "maxCallsPerDay": 4,
+      "minIntervalMs": 60000,
+      "queries": [
+        {}
+      ],
+      "note": "Terms: followed link back to the Remote OK job URL and name Remote OK as the source; no logo. One request returns about 100 recent jobs, filtered locally."
+    },
+    "weworkremotely": {
+      "enabled": true,
+      "maxCallsPerDay": 2,
+      "minIntervalMs": 60000,
+      "minRunIntervalMs": 3600000,
+      "queries": [
+        {}
+      ],
+      "note": "Enabled 2026-11-29 at the user's request using the RSS feed only (https://weworkremotely.com/remote-jobs.rss). The RSS page says the feed may be used with attribution; the API terms (no storing) are stricter, so the API is not used. Credit We Work Remotely, link back to each job, apply on WWR. Only QA titles are kept."
+    },
+    "jobicy": {
+      "enabled": true,
+      "maxCallsPerDay": 12,
+      "minIntervalMs": 2000,
+      "minRunIntervalMs": 3600000,
+      "queries": [
+        {
+          "tag": "quality assurance"
+        },
+        {
+          "tag": "test automation"
+        },
+        {
+          "tag": "sdet"
+        },
+        {
+          "tag": "ai testing"
+        }
+      ],
+      "note": "Terms read 2026-11-29: credit Jobicy and keep the canonical Jobicy URL; storing allowed; at most one automated pass per hour; no scraping outside the API. Returns jobs from the last 7 days."
+    },
+    "himalayas": {
+      "enabled": true,
+      "maxCallsPerDay": 15,
+      "minIntervalMs": 2000,
+      "minRunIntervalMs": 3600000,
+      "queries": [
+        {
+          "q": "qa automation"
+        },
+        {
+          "q": "sdet"
+        },
+        {
+          "q": "test automation engineer"
+        },
+        {
+          "q": "ai qa engineer"
+        },
+        {
+          "q": "llm evaluation"
+        }
+      ],
+      "note": "Terms read 2026-11-29: link to the job on Himalayas as the source, keep applicationLink unchanged, never pass jobs to other job boards/aggregators/Google Jobs/LinkedIn. A personal agent may use the API but must not collect in bulk: small searches only (20 results each). Search results may be cached up to 1 hour."
+    },
+    "companies": {
+      "enabled": true,
+      "maxCallsPerDay": 60,
+      "minIntervalMs": 1000,
+      "minRunIntervalMs": 3600000,
+      "boardsFile": "config/companies.json",
+      "note": "Company career pages via the official public job-board APIs of Greenhouse, Lever and Ashby (what the companies' own careers pages use). One request per company; only QA titles are kept. Add companies in config/companies.json."
+    },
+    "workingnomads": {
+      "enabled": false,
+      "note": "Held back 2026-11-29: its terms page (workingnomads.com/terms) returned 404, so usage terms are unknown."
+    },
+    "arbeitnow": {
+      "enabled": false,
+      "note": "Held back 2026-11-29: mostly Germany-based jobs, and its API page asks commercial users for a fee. Low value for a UAE-based remote search."
+    }
+  }
+}

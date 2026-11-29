@@ -1,0 +1,79 @@
+# Daily job digest at 9:00 AM India time (03:30 UTC), in the cloud, so the laptop can be off.
+# GitHub may start scheduled runs a few minutes late. "Run workflow" on the Actions tab runs it now.
+# Secrets (Settings > Secrets and variables > Actions):
+#   CLAUDE_CODE_OAUTH_TOKEN  from `claude setup-token` (uses your Claude subscription)
+#   GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN  from scripts/gmail-auth.js
+name: daily-digest
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install packages
+        run: npm ci
+
+      - name: Install LibreOffice and the CV font (Word to PDF)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-writer fonts-roboto > /dev/null
+
+      - name: Tests
+        run: npm test
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Run /daily-digest
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+        run: |
+          mkdir -p logs
+          ALLOWED="ToolSearch,Read,Glob,Grep,Write(output/**),Write(data/jobs/**),Edit(data/jobs/**),WebSearch"
+          ALLOWED="$ALLOWED,Bash(npm run discover),Bash(npm run digest),Bash(npm run digest *),Bash(npm run check-job *)"
+          ALLOWED="$ALLOWED,Bash(npm run prepare-apps),Bash(npm run prepare-apps *),Bash(npm run gmail *)"
+          claude -p '/daily-digest' --allowedTools "$ALLOWED" 2>&1 | tee logs/daily-digest.log
+
+      - name: Keep the CVs and log for 30 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-${{ github.run_id }}
+          path: |
+            logs/
+            output/applications/**/*.pdf
+            output/applications/**/*.docx
+            output/digest-*.html
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Save state (jobs, digest, sent markers) back to the repo
+        if: always()
+        run: |
+          git config user.name "job-agent bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data output
+          git diff --cached --quiet || git commit -q -m "Daily digest $(date -u +%F)"
+          git push -q

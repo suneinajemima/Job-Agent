@@ -1,0 +1,162 @@
+[
+  {
+    "jobId": "jobgether-partner-companies-senior-qa-engineer",
+    "title": "Senior QA Engineer",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/d229e0c4-25dd-4414-8776-ebf801e33cbf",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 89,
+    "gaps": [
+      "AWS / Azure / cloud"
+    ],
+    "cvPdf": "output\\applications\\jobgether-partner-companies-senior-qa-engineer\\Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-partner-companies-senior-qa-automation-engineer-data-visuali",
+    "title": "Senior QA Automation Engineer, Data Visualization and Platform",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/5805d909-ce89-4208-8bb5-b2410a9eaad6",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 82,
+    "gaps": [
+      "Python",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output\\applications\\jobgether-partner-companies-senior-qa-automation-engineer-data-visuali\\Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "labcorp-software-quality-assurance-analyst-iii",
+    "title": "Software Quality Assurance Analyst III",
+    "company": "Labcorp",
+    "url": "https://himalayas.app/companies/labcorp/jobs/software-quality-assurance-analyst-iii",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 81,
+    "gaps": [
+      "Cypress",
+      "Mobile test automation"
+    ],
+    "cvPdf": "output\\applications\\labcorp-software-quality-assurance-analyst-iii\\Suneina-Jemima-Cheeran-CV-Labcorp.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "akamai-technologies-software-development-engineer-in-test-ii",
+    "title": "Software Development Engineer in Test II",
+    "company": "Akamai Technologies",
+    "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-ii-4465478259",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 76,
+    "gaps": [
+      "Python",
+      "Linux / Unix"
+    ],
+    "cvPdf": "output\\applications\\akamai-technologies-software-development-engineer-in-test-ii\\Suneina-Jemima-Cheeran-CV-Akamai-Technologies.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "mcgraw-hill-qa-automation-test-analyst",
+    "title": "QA Automation Test Analyst",
+    "company": "McGraw Hill",
+    "url": "https://himalayas.app/companies/mcgraw-hill/jobs/qa-automation-test-analyst",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 75,
+    "gaps": [
+      "Cucumber / BDD",
+      "Jenkins",
+      "AWS / Azure / cloud",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output\\applications\\mcgraw-hill-qa-automation-test-analyst\\Suneina-Jemima-Cheeran-CV-McGraw-Hill.pdf",
+    "recruiters": [
+      {
+        "name": "Anant Jain",
+        "title": "Senior Recruiter, Talent Acquisition (leads India tech hiring per a 2022 McGraw Hill blog; verify current role)",
+        "profileUrl": "https://www.mheducation.com/about-us/news-insights/blog/behind-the-cube-january-2022.html",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Anant, I saw the QA Automation Test Analyst role at McGraw Hill. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Madhusmita Mishra",
+        "title": "Talent Acquisition Leader - International (APAC, India, EMEA, LATAM) per a third-party profile; verify on LinkedIn",
+        "profileUrl": "https://www.stackforce.co/talent/693e515b960c61074c171c93",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Madhusmita, I saw the QA Automation Test Analyst role at McGraw Hill. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "infotrust-quality-engineer-automation",
+    "title": "Quality Engineer - Automation",
+    "company": "InfoTrust",
+    "url": "https://himalayas.app/companies/infotrust/jobs/quality-engineer-automation",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 71,
+    "gaps": [
+      "Cypress",
+      "Jenkins",
+      "Docker",
+      "AWS / Azure / cloud",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output\\applications\\infotrust-quality-engineer-automation\\Suneina-Jemima-Cheeran-CV-InfoTrust.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-partner-companies-director-qa",
+    "title": "Director, QA",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/18d408d6-cd2e-41d5-90b6-a850963e615c",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 62,
+    "gaps": [
+      "Jenkins",
+      "AWS / Azure / cloud",
+      "Mobile test automation",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output\\applications\\jobgether-partner-companies-director-qa\\Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "recruiters": []
+  }
+]

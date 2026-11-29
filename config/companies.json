@@ -1,0 +1,96 @@
+{
+  "note": "Company career boards checked by npm run discover. ats: greenhouse | lever | ashby. board: the id in the careers URL (boards.greenhouse.io/<board>, jobs.lever.co/<board>, jobs.ashbyhq.com/<board>). Set enabled:false to pause one. All boards below answered on 2026-11-29.",
+  "companies": [
+    {
+      "name": "Testlio",
+      "ats": "greenhouse",
+      "board": "testlio"
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "board": "gitlab"
+    },
+    {
+      "name": "Canonical",
+      "ats": "greenhouse",
+      "board": "canonical"
+    },
+    {
+      "name": "Grafana Labs",
+      "ats": "greenhouse",
+      "board": "grafanalabs"
+    },
+    {
+      "name": "Mozilla",
+      "ats": "greenhouse",
+      "board": "mozilla"
+    },
+    {
+      "name": "Elastic",
+      "ats": "greenhouse",
+      "board": "elastic"
+    },
+    {
+      "name": "Wikimedia Foundation",
+      "ats": "greenhouse",
+      "board": "wikimedia"
+    },
+    {
+      "name": "Bitwarden",
+      "ats": "greenhouse",
+      "board": "bitwarden"
+    },
+    {
+      "name": "Tailscale",
+      "ats": "greenhouse",
+      "board": "tailscale"
+    },
+    {
+      "name": "Jobgether",
+      "ats": "lever",
+      "board": "jobgether",
+      "note": "Jobgether posts on behalf of partner companies; the employer is named in the description."
+    },
+    {
+      "name": "Binance",
+      "ats": "lever",
+      "board": "binance"
+    },
+    {
+      "name": "Zapier",
+      "ats": "ashby",
+      "board": "zapier"
+    },
+    {
+      "name": "PostHog",
+      "ats": "ashby",
+      "board": "posthog"
+    },
+    {
+      "name": "Supabase",
+      "ats": "ashby",
+      "board": "supabase"
+    },
+    {
+      "name": "Linear",
+      "ats": "ashby",
+      "board": "linear"
+    },
+    {
+      "name": "DuckDuckGo",
+      "ats": "ashby",
+      "board": "duck-duck-go"
+    },
+    {
+      "name": "n8n",
+      "ats": "ashby",
+      "board": "n8n"
+    },
+    {
+      "name": "Oyster",
+      "ats": "ashby",
+      "board": "oyster"
+    }
+  ]
+}

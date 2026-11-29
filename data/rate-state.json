@@ -1,0 +1,37 @@
+{
+  "remotive": {
+    "day": "2026-11-28",
+    "calls": 4,
+    "lastCallAt": 1795905294682
+  },
+  "remoteok": {
+    "day": "2026-11-28",
+    "calls": 4,
+    "lastCallAt": 1795907493208,
+    "lastRunAt": 1795907493209
+  },
+  "weworkremotely": {
+    "day": "2026-11-28",
+    "calls": 1,
+    "lastCallAt": 1795907495308,
+    "lastRunAt": 1795907495308
+  },
+  "jobicy": {
+    "day": "2026-11-28",
+    "calls": 3,
+    "lastCallAt": 1795907500435,
+    "lastRunAt": 1795907496424
+  },
+  "himalayas": {
+    "day": "2026-11-28",
+    "calls": 3,
+    "lastCallAt": 1795907504924,
+    "lastRunAt": 1795907500907
+  },
+  "companies": {
+    "day": "2026-11-28",
+    "calls": 17,
+    "lastCallAt": 1795907528077,
+    "lastRunAt": 1795907505416
+  }
+}
