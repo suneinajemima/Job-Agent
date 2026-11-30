@@ -1,0 +1,714 @@
+[
+  {
+    "jobId": "testlio-qa-tester-future-roles",
+    "title": "QA Tester (Future Roles)",
+    "company": "Testlio",
+    "url": "https://job-boards.greenhouse.io/testlio/jobs/6953297",
+    "location": "Global",
+    "source": "Testlio careers (greenhouse)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/testlio-qa-tester-future-roles/Suneina-Jemima-Cheeran-CV-Testlio.pdf",
+    "coverLetterPdf": "output/applications/testlio-qa-tester-future-roles/Suneina-Jemima-Cheeran-Cover-Letter-Testlio.pdf",
+    "recruiters": [
+      {
+        "name": "Casey Forbes",
+        "title": "Senior Technical Recruiter / Senior Talent Acquisition Partner, Testlio",
+        "profileUrl": "https://www.linkedin.com/in/casey-forbes-recruiter/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Casey, I saw the QA Tester (Future Roles) role at Testlio. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Stephanie Newell",
+        "title": "Director, Talent Acquisition, Testlio",
+        "profileUrl": "https://www.linkedin.com/in/stephanie-newell-1351613/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Stephanie, I saw the QA Tester (Future Roles) role at Testlio. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "kimeurlabs-ai-quality-evaluation-engineer",
+    "title": "AI Quality & Evaluation Engineer",
+    "company": "Kimeurlabs",
+    "url": "https://www.kimeurlabs.com/careers/jobs/job-008",
+    "location": "Remote",
+    "source": "Web search",
+    "notes": [
+      "note: location eligibility (which countries) was not stated explicitly in search snippets; verify on the careers page before applying."
+    ],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/kimeurlabs-ai-quality-evaluation-engineer/Suneina-Jemima-Cheeran-CV-Kimeurlabs.pdf",
+    "coverLetterPdf": "output/applications/kimeurlabs-ai-quality-evaluation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Kimeurlabs.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "trilogy-ai-first-qa-automation-engineer",
+    "title": "AI-First QA Automation Engineer",
+    "company": "Trilogy (via Crossover)",
+    "url": "https://www.crossover.com/jobs/5384/trilogy/ai-first-qa-automation-engineer",
+    "location": "Remote - open worldwide",
+    "source": "Web search (Crossover)",
+    "notes": [
+      "note: Crossover/Trilogy states 100% global remote hiring from 130+ countries; UAE is not on the US embargo list, so this should be open to the candidate, but was not independently confirmed by reading the full posting."
+    ],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/trilogy-ai-first-qa-automation-engineer/Suneina-Jemima-Cheeran-CV-Trilogy-via-Crossover.pdf",
+    "coverLetterPdf": "output/applications/trilogy-ai-first-qa-automation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Trilogy-via-Crossover.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "script-assist-senior-qa-automation-engineer-sdet-playwright-t",
+    "title": "Senior QA Automation Engineer (SDET, Playwright, TypeScript)",
+    "company": "Script Assist",
+    "url": "https://freehire.me/jobs/senior-qa-automation-engineer-playwright-and-typescript-script-assist-jq5dyrql",
+    "location": "Remote - India (UK business hours)",
+    "source": "Web search",
+    "notes": [
+      "note: remote job limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/script-assist-senior-qa-automation-engineer-sdet-playwright-t/Suneina-Jemima-Cheeran-CV-Script-Assist.pdf",
+    "coverLetterPdf": "output/applications/script-assist-senior-qa-automation-engineer-sdet-playwright-t/Suneina-Jemima-Cheeran-Cover-Letter-Script-Assist.pdf",
+    "recruiters": [
+      {
+        "name": "Ben Hamburger",
+        "title": "Founder & CEO, Script Assist",
+        "profileUrl": "https://uk.linkedin.com/company/script-assist-uk",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Ben, I saw the Senior QA Automation Engineer (SDET, Playwright, TypeScript) role at Script Assist. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Arjun Rajyagor",
+        "title": "Founder & CTO, Script Assist",
+        "profileUrl": "https://uk.linkedin.com/company/script-assist-uk",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Arjun, I saw the Senior QA Automation Engineer (SDET, Playwright, TypeScript) role at Script Assist. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "geakminds-lead-qa-automation-engineer-playwright",
+    "title": "Lead QA Automation Engineer (Playwright)",
+    "company": "Geak Minds",
+    "url": "https://www.naukri.com/jd/job-listings-lead-qa-automation-engineer-playwright-geakminds-chennai-geak-minds-chennai-5-to-8-years-291126004003",
+    "location": "Remote (listing URL references Chennai)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "uncertain: mixed signal - alert shows \"Remote\" but the job title and listing URL both name Chennai, suggesting it may be a Chennai-based hybrid/onsite role. Not confirmed since Naukri pages are not opened.",
+      "note: CV tailored from the job title only; full description not read."
+    ],
+    "blocked": false,
+    "score": 93,
+    "gaps": [],
+    "cvPdf": "output/applications/geakminds-lead-qa-automation-engineer-playwright/Suneina-Jemima-Cheeran-CV-Geak-Minds.pdf",
+    "coverLetterPdf": "output/applications/geakminds-lead-qa-automation-engineer-playwright/Suneina-Jemima-Cheeran-Cover-Letter-Geak-Minds.pdf",
+    "recruiters": [
+      {
+        "name": "Ganesh Gopalakrishnan",
+        "title": "CEO, GeakMinds Inc",
+        "profileUrl": "https://www.linkedin.com/in/ggopala/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Ganesh, I saw the Lead QA Automation Engineer (Playwright) role at Geak Minds. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "sourceease-hr-services-qa-developer-playwright-prompt-context",
+    "title": "QA Developer - Playwright, Prompt & Context Engineering",
+    "company": "Sourceease HR Services",
+    "url": "https://www.naukri.com/jd/job-listings-qa-developer-playwright-prompt-context-engineering-sourceease-hr-services-delhi-ncr-4-to-8-years-271126019888",
+    "location": "Remote (listing URL references Delhi NCR)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "uncertain: mixed signal - alert shows \"Remote\" but the listing URL names Delhi NCR, suggesting it may be a Delhi NCR-based hybrid/onsite role (or a staffing agency based there placing a remote role). Not confirmed since Naukri pages are not opened.",
+      "note: CV tailored from the job title only; full description not read. Strong title/skills match (Playwright, prompt and context engineering) for the candidate's GenAI QA background."
+    ],
+    "blocked": false,
+    "score": 93,
+    "gaps": [],
+    "cvPdf": "output/applications/sourceease-hr-services-qa-developer-playwright-prompt-context/Suneina-Jemima-Cheeran-CV-Sourceease-HR-Services.pdf",
+    "coverLetterPdf": "output/applications/sourceease-hr-services-qa-developer-playwright-prompt-context/Suneina-Jemima-Cheeran-Cover-Letter-Sourceease-HR-Services.pdf",
+    "recruiters": [
+      {
+        "name": "Sandesh Jaikrishan",
+        "title": "Director, Sourceease HR Services Pvt. Ltd.",
+        "profileUrl": "https://in.linkedin.com/in/sandesh-jaikrishan-6814932b0",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Sandesh, I saw the QA Developer - Playwright, Prompt & Context Engineering role at Sourceease HR Services. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "jobgether-senior-qa-engineer",
+    "title": "Senior QA Engineer",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/d229e0c4-25dd-4414-8776-ebf801e33cbf",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 89,
+    "gaps": [
+      "AWS / Azure / cloud"
+    ],
+    "cvPdf": "output/applications/jobgether-senior-qa-engineer/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-senior-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "playson-manual-qa-engineer-game-client",
+    "title": "Manual QA Engineer (Game Client)",
+    "company": "Playson",
+    "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
+    "location": "Europe",
+    "source": "Jobicy",
+    "notes": [],
+    "blocked": false,
+    "score": 87,
+    "gaps": [
+      "Python",
+      "Jenkins"
+    ],
+    "cvPdf": "output/applications/playson-manual-qa-engineer-game-client/Suneina-Jemima-Cheeran-CV-Playson.pdf",
+    "coverLetterPdf": "output/applications/playson-manual-qa-engineer-game-client/Suneina-Jemima-Cheeran-Cover-Letter-Playson.pdf",
+    "recruiters": [
+      {
+        "name": "Vania Pinto",
+        "title": "People Business Partner at Playson",
+        "profileUrl": "https://pt.linkedin.com/in/vania-pinto-me",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Vania, I saw the Manual QA Engineer (Game Client) role at Playson. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Denys Dinkevych",
+        "title": "Talent Sourcing (Senior Talent Sourcer) at Playson",
+        "profileUrl": "https://sk.linkedin.com/in/sourcingdenis",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Denys, I saw the Manual QA Engineer (Game Client) role at Playson. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "testlio-qa-analyst-future-roles",
+    "title": "QA Analyst (Future Roles)",
+    "company": "Testlio",
+    "url": "https://job-boards.greenhouse.io/testlio/jobs/6979353",
+    "location": "Global",
+    "source": "Testlio careers (greenhouse)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 87,
+    "gaps": [
+      "SoapUI / ReadyAPI"
+    ],
+    "cvPdf": "output/applications/testlio-qa-analyst-future-roles/Suneina-Jemima-Cheeran-CV-Testlio.pdf",
+    "coverLetterPdf": "output/applications/testlio-qa-analyst-future-roles/Suneina-Jemima-Cheeran-Cover-Letter-Testlio.pdf",
+    "recruiters": [
+      {
+        "name": "Casey Forbes",
+        "title": "Senior Technical Recruiter / Senior Talent Acquisition Partner at Testlio",
+        "profileUrl": "https://www.linkedin.com/in/casey-forbes-recruiter/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Casey, I saw the QA Analyst (Future Roles) role at Testlio. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Stephanie Newell",
+        "title": "Director, Talent Acquisition at Testlio",
+        "profileUrl": "https://www.linkedin.com/in/stephanie-newell-1351613/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Stephanie, I saw the QA Analyst (Future Roles) role at Testlio. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "description-ciklum-senior-automation-qa-js-engineer",
+    "title": "Senior Automation QA (JS) Engineer",
+    "company": "Description Ciklum",
+    "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-automation-qa-js-engineer",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 84,
+    "gaps": [
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/description-ciklum-senior-automation-qa-js-engineer/Suneina-Jemima-Cheeran-CV-Description-Ciklum.pdf",
+    "coverLetterPdf": "output/applications/description-ciklum-senior-automation-qa-js-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Description-Ciklum.pdf",
+    "recruiters": [
+      {
+        "name": "Nandhini N",
+        "title": "Senior HR Recruiter at Ciklum (Chennai, India)",
+        "profileUrl": "https://www.linkedin.com/in/nandhininatrajan/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Nandhini, I saw the Senior Automation QA (JS) Engineer role at Description Ciklum. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Arun Palanisamy",
+        "title": "Recruiter at Ciklum (Chennai, India)",
+        "profileUrl": "https://www.linkedin.com/in/arun-palanisamy-7a0498147/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Arun, I saw the Senior Automation QA (JS) Engineer role at Description Ciklum. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "jobgether-senior-qa-automation-engineer-data-visualization-and-platfor",
+    "title": "Senior QA Automation Engineer, Data Visualization and Platform",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/5805d909-ce89-4208-8bb5-b2410a9eaad6",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 82,
+    "gaps": [
+      "Python",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/jobgether-senior-qa-automation-engineer-data-visualization-and-platfor/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-senior-qa-automation-engineer-data-visualization-and-platfor/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "labcorp-software-quality-assurance-analyst-iii",
+    "title": "Software Quality Assurance Analyst III",
+    "company": "Labcorp",
+    "url": "https://himalayas.app/companies/labcorp/jobs/software-quality-assurance-analyst-iii",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 81,
+    "gaps": [
+      "Cypress",
+      "Mobile test automation"
+    ],
+    "cvPdf": "output/applications/labcorp-software-quality-assurance-analyst-iii/Suneina-Jemima-Cheeran-CV-Labcorp.pdf",
+    "coverLetterPdf": "output/applications/labcorp-software-quality-assurance-analyst-iii/Suneina-Jemima-Cheeran-Cover-Letter-Labcorp.pdf",
+    "recruiters": [
+      {
+        "name": "Aaron Boyd",
+        "title": "Technical Recruiter at Labcorp",
+        "profileUrl": "https://www.linkedin.com/in/aaron-boyd-bb53b21b5/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Aaron, I saw the Software Quality Assurance Analyst III role at Labcorp. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Dawn Moews-Johnson",
+        "title": "Talent Acquisition Specialist / Labs Talent Acquisition Manager at Labcorp",
+        "profileUrl": "https://www.linkedin.com/in/dawn-moews-johnson-0b031a9/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Dawn, I saw the Software Quality Assurance Analyst III role at Labcorp. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "ignitetech-ai-first-senior-qa-engineer",
+    "title": "AI-First Senior QA Engineer",
+    "company": "IgniteTech (via Crossover)",
+    "url": "https://www.crossover.com/jobs/5475/ignitetech/ai-first-senior-qa-engineer",
+    "location": "Remote - open worldwide",
+    "source": "Web search (Crossover)",
+    "notes": [
+      "note: Crossover/IgniteTech states 100% global remote hiring from 130+ countries; UAE is not on the US embargo list, so this should be open to the candidate, but was not independently confirmed by reading the full posting."
+    ],
+    "blocked": false,
+    "score": 76,
+    "gaps": [
+      "Python",
+      "Jenkins"
+    ],
+    "cvPdf": "output/applications/ignitetech-ai-first-senior-qa-engineer/Suneina-Jemima-Cheeran-CV-IgniteTech-via-Crossover.pdf",
+    "coverLetterPdf": "output/applications/ignitetech-ai-first-senior-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-IgniteTech-via-Crossover.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "mcgraw-hill-qa-automation-test-analyst",
+    "title": "QA Automation Test Analyst",
+    "company": "McGraw Hill",
+    "url": "https://himalayas.app/companies/mcgraw-hill/jobs/qa-automation-test-analyst",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 75,
+    "gaps": [
+      "Cucumber / BDD",
+      "Jenkins",
+      "AWS / Azure / cloud",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/mcgraw-hill-qa-automation-test-analyst/Suneina-Jemima-Cheeran-CV-McGraw-Hill.pdf",
+    "coverLetterPdf": "output/applications/mcgraw-hill-qa-automation-test-analyst/Suneina-Jemima-Cheeran-Cover-Letter-McGraw-Hill.pdf",
+    "recruiters": [
+      {
+        "name": "Anant Jain",
+        "title": "Senior Recruiter, Talent Acquisition (leads India tech hiring per a 2022 McGraw Hill blog; verify current role)",
+        "profileUrl": "https://www.mheducation.com/about-us/news-insights/blog/behind-the-cube-january-2022.html",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Anant, I saw the QA Automation Test Analyst role at McGraw Hill. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Madhusmita Mishra",
+        "title": "Talent Acquisition Leader - International (APAC, India, EMEA, LATAM) per a third-party profile; verify on LinkedIn",
+        "profileUrl": "https://www.stackforce.co/talent/693e515b960c61074c171c93",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Madhusmita, I saw the QA Automation Test Analyst role at McGraw Hill. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "infotrust-quality-engineer-automation",
+    "title": "Quality Engineer - Automation",
+    "company": "InfoTrust",
+    "url": "https://himalayas.app/companies/infotrust/jobs/quality-engineer-automation",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 71,
+    "gaps": [
+      "Cypress",
+      "Jenkins",
+      "Docker",
+      "AWS / Azure / cloud",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/infotrust-quality-engineer-automation/Suneina-Jemima-Cheeran-CV-InfoTrust.pdf",
+    "coverLetterPdf": "output/applications/infotrust-quality-engineer-automation/Suneina-Jemima-Cheeran-Cover-Letter-InfoTrust.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "trilogy-qa-automation-engineer",
+    "title": "QA Automation Engineer",
+    "company": "Trilogy (via Crossover)",
+    "url": "https://www.crossover.com/jobs/3368/trilogy/qa-automation-engineer",
+    "location": "Remote - open worldwide",
+    "source": "Web search (Crossover)",
+    "notes": [
+      "note: Crossover/Trilogy states 100% global remote hiring from 130+ countries; UAE is not on the US embargo list, so this should be open to the candidate, but was not independently confirmed by reading the full posting."
+    ],
+    "blocked": false,
+    "score": 66,
+    "gaps": [
+      "Mobile test automation",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/trilogy-qa-automation-engineer/Suneina-Jemima-Cheeran-CV-Trilogy-via-Crossover.pdf",
+    "coverLetterPdf": "output/applications/trilogy-qa-automation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Trilogy-via-Crossover.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "zipdev-qa-engineer-automation-and-ai-tooling",
+    "title": "QA Engineer (Automation and AI tooling)",
+    "company": "Zipdev",
+    "url": "https://www.remoteanywherejob.com/en/job/qa-engineer-automation-and-ai-tooling-94620",
+    "location": "Remote - Worldwide",
+    "source": "Web search",
+    "notes": [],
+    "blocked": false,
+    "score": 66,
+    "gaps": [
+      "AWS / Azure / cloud"
+    ],
+    "cvPdf": "output/applications/zipdev-qa-engineer-automation-and-ai-tooling/Suneina-Jemima-Cheeran-CV-Zipdev.pdf",
+    "coverLetterPdf": "output/applications/zipdev-qa-engineer-automation-and-ai-tooling/Suneina-Jemima-Cheeran-Cover-Letter-Zipdev.pdf",
+    "recruiters": [
+      {
+        "name": "Andrea Navarro",
+        "title": "LATAM Technical Recruiter at Zipdev (named contact for QA automation/engineer roles per search snippets; verify on LinkedIn)",
+        "profileUrl": "https://www.linkedin.com/in/andrea-navarro-1273641a0/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Andrea, I saw the QA Engineer (Automation and AI tooling) role at Zipdev. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Isabel de la Torre Acuña",
+        "title": "IT Recruiter at Zipdev (posts about QA/engineering hiring in Latin America per search snippets; verify on LinkedIn)",
+        "profileUrl": "https://www.linkedin.com/in/isabel-de-la-torre-acu%C3%B1a-026675165/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Isabel, I saw the QA Engineer (Automation and AI tooling) role at Zipdev. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "jobgether-director-qa",
+    "title": "Director, QA",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/18d408d6-cd2e-41d5-90b6-a850963e615c",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 62,
+    "gaps": [
+      "Jenkins",
+      "AWS / Azure / cloud",
+      "Mobile test automation",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/jobgether-director-qa/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-director-qa/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "akamai-technologies-senior-software-development-engineer-in-test",
+    "title": "Senior Software Development Engineer in Test",
+    "company": "Akamai Technologies",
+    "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-software-development-engineer-in-test-421917178",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 42,
+    "gaps": [
+      "Python",
+      "Linux / Unix"
+    ],
+    "cvPdf": "output/applications/akamai-technologies-senior-software-development-engineer-in-test/Suneina-Jemima-Cheeran-CV-Akamai-Technologies.pdf",
+    "coverLetterPdf": "output/applications/akamai-technologies-senior-software-development-engineer-in-test/Suneina-Jemima-Cheeran-Cover-Letter-Akamai-Technologies.pdf",
+    "recruiters": [
+      {
+        "name": "Jonna Gath",
+        "title": "Technical Recruiter II, Akamai Technologies",
+        "profileUrl": "https://www.linkedin.com/in/jonnagath/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Jonna, I saw the Senior Software Development Engineer in Test role at Akamai Technologies. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Aleksandra Pluta",
+        "title": "Senior IT Recruiter, Akamai Technologies",
+        "profileUrl": "https://www.linkedin.com/in/aleksandrapluta/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Aleksandra, I saw the Senior Software Development Engineer in Test role at Akamai Technologies. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "trilogy-ai-first-qa-engineer",
+    "title": "AI-First QA Engineer",
+    "company": "Trilogy (via Crossover)",
+    "url": "https://www.crossover.com/jobs/5603/trilogy/ai-first-qa-engineer",
+    "location": "Remote - open worldwide",
+    "source": "Web search (Crossover)",
+    "notes": [
+      "note: Crossover/Trilogy states 100% global remote hiring from 130+ countries; UAE is not on the US embargo list, so this should be open to the candidate, but was not independently confirmed by reading the full posting."
+    ],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/trilogy-ai-first-qa-engineer/Suneina-Jemima-Cheeran-CV-Trilogy-via-Crossover.pdf",
+    "coverLetterPdf": "output/applications/trilogy-ai-first-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Trilogy-via-Crossover.pdf",
+    "recruiters": [
+      {
+        "name": "Ashley Thompson Pinder",
+        "title": "Head of Talent Acquisition, Crossover Talent Partners",
+        "profileUrl": "https://www.linkedin.com/in/ashley-thompson-pinder/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Ashley, I saw the AI-First QA Engineer role at Trilogy (via Crossover). I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "oddball-qa-test-engineer",
+    "title": "QA/Test Engineer",
+    "company": "Oddball",
+    "url": "https://www.naukri.com/jd/job-listings-qa-test-engineer-oddball-remote-2-to-5-years-261126501008",
+    "location": "Remote",
+    "source": "Naukri job alert email",
+    "notes": [
+      "note: CV tailored from the job title only; full description not read. Naukri pages are never fetched, so eligibility (country, hybrid/onsite, and whether this US-government-adjacent contractor requires US work authorization) could not be confirmed."
+    ],
+    "blocked": false,
+    "score": 14,
+    "gaps": [],
+    "cvPdf": "output/applications/oddball-qa-test-engineer/Suneina-Jemima-Cheeran-CV-Oddball.pdf",
+    "coverLetterPdf": "output/applications/oddball-qa-test-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Oddball.pdf",
+    "recruiters": [
+      {
+        "name": "Kyle Rivers",
+        "title": "Technical Recruiter, Oddball",
+        "profileUrl": "https://www.linkedin.com/in/krivers88/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Kyle, I saw the QA/Test Engineer role at Oddball. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Caley Somerville",
+        "title": "Senior Technical Recruiter, Oddball",
+        "profileUrl": "https://theorg.com/org/oddball/teams/recruitment-team",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Caley, I saw the QA/Test Engineer role at Oddball. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "muvi-entertainment-quality-engineer",
+    "title": "Quality Engineer",
+    "company": "Muvi Entertainment",
+    "url": "https://www.naukri.com/jd/job-listings-quality-engineer-muvi-remote-2-to-6-years-271126506279",
+    "location": "Remote",
+    "source": "Naukri job alert email",
+    "notes": [
+      "note: CV tailored from the job title only; full description not read. Naukri pages are never fetched, so eligibility (country, hybrid/onsite) could not be confirmed beyond the \"Remote\" tag shown in the alert."
+    ],
+    "blocked": false,
+    "score": 11,
+    "gaps": [],
+    "cvPdf": "output/applications/muvi-entertainment-quality-engineer/Suneina-Jemima-Cheeran-CV-Muvi-Entertainment.pdf",
+    "coverLetterPdf": "output/applications/muvi-entertainment-quality-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Muvi-Entertainment.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "steer-health-sr-qa-engineer",
+    "title": "Sr QA Engineer",
+    "company": "Steer Health",
+    "url": "https://www.naukri.com/jd/job-listings-sr-qa-engineer-steer-health-remote-5-to-10-years-271126500571",
+    "location": "Remote",
+    "source": "Naukri job alert email",
+    "notes": [
+      "note: CV tailored from the job title only; full description not read. Naukri pages are never fetched, so eligibility (country, hybrid/onsite) could not be confirmed beyond the \"Remote\" tag shown in the alert."
+    ],
+    "blocked": false,
+    "score": 7,
+    "gaps": [],
+    "cvPdf": "output/applications/steer-health-sr-qa-engineer/Suneina-Jemima-Cheeran-CV-Steer-Health.pdf",
+    "coverLetterPdf": "output/applications/steer-health-sr-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Steer-Health.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "cloudfulcrum-sr-test-automation-professional",
+    "title": "Sr Test Automation Professional",
+    "company": "Cloudfulcrum",
+    "url": "https://www.naukri.com/jd/job-listings-sr-test-automation-professional-cloudfulcrum-india-private-limited-remote-6-to-11-years-271126500569",
+    "location": "Remote",
+    "source": "Naukri job alert email",
+    "notes": [
+      "note: CV tailored from the job title only; full description not read. Naukri pages are never fetched, so eligibility (country, hybrid/onsite) could not be confirmed beyond the \"Remote\" tag shown in the alert."
+    ],
+    "blocked": false,
+    "score": 6,
+    "gaps": [],
+    "cvPdf": "output/applications/cloudfulcrum-sr-test-automation-professional/Suneina-Jemima-Cheeran-CV-Cloudfulcrum.pdf",
+    "coverLetterPdf": "output/applications/cloudfulcrum-sr-test-automation-professional/Suneina-Jemima-Cheeran-Cover-Letter-Cloudfulcrum.pdf",
+    "recruiters": [
+      {
+        "name": "Ambika N",
+        "title": "Sr HR Manager, CloudFulcrum",
+        "profileUrl": "https://www.linkedin.com/in/ambika-hr/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Ambika, I saw the Sr Test Automation Professional role at Cloudfulcrum. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Navya Meelapalli",
+        "title": "CloudFulcrum (HR/Recruitment)",
+        "profileUrl": "https://www.linkedin.com/in/navya-meelapalli-4781b0242/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Navya, I saw the Sr Test Automation Professional role at Cloudfulcrum. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  }
+]

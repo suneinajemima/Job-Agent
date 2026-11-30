@@ -26,7 +26,7 @@ Experience: 4.5 years on the CV vs 7 years asked.
 
 ### ATS keyword check
 - Headline (title line): Quality Engineer - Automation — API Testing — CI/CD — Playwright — GenAI — AI Agents
-- 15 of 15 job keywords you have appear word for word in the CV
+- 16 of 16 job keywords you have appear word for word in the CV
 - Job keywords you do not have (never added): Cypress, Jenkins, Docker, AWS, GCP, Azure, performance testing, JMeter
 - Format: single column, standard headings, contact details in the body, real text in .docx and .pdf (upload the .docx unless the site asks for PDF)
 
