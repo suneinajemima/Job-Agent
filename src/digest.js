@@ -3,8 +3,8 @@
 // Builds the daily report: new matching jobs (newest output/discovery-*.json plus output/extra-<date>.json
 // from Indeed, web search and alert emails), today's tailored applications with their recruiters, LinkedIn
 // DMs, emails and follow-ups (output/prepared-<date>.json), follow-ups now due (data/sent-log.json) and the
-// portals being tracked (config/portals.json). Only jobs not sent in an earlier report are listed
-// (data/digest-seen.json). Writes output/digest-<date>.md and .html. Sends nothing.
+// portals being tracked (config/portals.json). Only jobs and tailored packages not sent in an earlier report are listed
+// (data/digest-seen.json, matched by clean link or company + title). Writes output/digest-<date>.md and .html. Sends nothing.
 // After the email has really been sent: node src/digest.js --sent [YYYY-MM-DD] marks those jobs as sent.
 const fs = require('node:fs');
 const path = require('node:path');
@@ -15,7 +15,29 @@ const { currentResults } = require('./current-results');
 
 const DAY = 86400000;
 const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const key = (j) => j.url || `${j.company}|${j.title}`.toLowerCase();
+// Query parameters that only track the click. Others (Indeed's ?jk=, a job id) identify the job and are kept.
+const TRACKING = /^(utm_.*|ref|refid|referrer|src|source|trk|trackingid|tracking_id|gclid|fbclid|mc_[a-z]+|lipi|origin|from|campaign|cmp|sid|alertid|alert_id)$/i;
+/** A link without tracking: https, lower-case host without www, no tracking parameters, hash or trailing slash. */
+function normUrl(u) {
+  try {
+    const x = new URL(String(u).trim());
+    const q = [...x.searchParams].filter(([k]) => !TRACKING.test(k)).sort(([a], [b]) => a.localeCompare(b));
+    const qs = q.length ? `?${new URLSearchParams(q)}` : '';
+    return `https://${x.host.toLowerCase().replace(/^www\./, '')}${x.pathname.replace(/\/+$/, '')}${qs}`;
+  } catch { return ''; }
+}
+const normText = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+/** Every key a job is remembered by: its clean link and "company|title", so the same job reached
+ * through a different link (alert tracking, another site) still counts as already sent. */
+function jobKeys(j) {
+  const k = [];
+  const u = j.url && normUrl(j.url);
+  if (u) k.push(u);
+  if (normText(j.company) && normText(j.title)) k.push(`${normText(j.company)}|${normText(j.title)}`);
+  return k;
+}
+/** Seen list as a Set, older raw-link entries normalised too. */
+const seenSetOf = (seen) => new Set((seen || []).flatMap((x) => [x, /^https?:/i.test(x) ? normUrl(x) : x]).filter(Boolean));
 
 /** Follow-ups that are due: a first email older than afterDays with no follow-up yet. Pure. */
 function dueFollowUps({ log = [], rules = {}, now = Date.now(), readDraft = () => null }) {
@@ -30,8 +52,15 @@ function dueFollowUps({ log = [], rules = {}, now = Date.now(), readDraft = () =
 
 /** Turns all inputs into report sections. Pure: no file access. */
 function buildDigest({ discovery, extra = [], seen = [], date, applications = [], followUps = [], portals = [], sentLog = [] }) {
-  const seenSet = new Set(seen);
-  const fresh = (j) => !seenSet.has(key(j));
+  const seenSet = seenSetOf(seen);
+  // Not sent in an earlier report, and not already listed higher up in this one.
+  const listed = new Set();
+  const fresh = (j) => {
+    const k = jobKeys(j);
+    if (k.some((x) => seenSet.has(x) || listed.has(x))) return false;
+    k.forEach((x) => listed.add(x));
+    return true;
+  };
   const note = (j) => (j.reasons || []).find((r) => r.startsWith('note:'));
   const row = (j, verdict, reason) => ({
     title: j.title, company: j.company, url: j.url, where: j.location || j.where || 'not stated',
@@ -47,12 +76,14 @@ function buildDigest({ discovery, extra = [], seen = [], date, applications = []
   };
   const all = Object.values(sections).flat();
   const sent = (jobId, to) => sentLog.some((e) => e.jobId === jobId && e.to === String(to).toLowerCase() && e.kind === 'initial');
-  const apps = applications.filter((a) => !a.blocked).map((a) => ({
+  // Tailored packages are new only if the job was never sent before (a job may appear in a table and as a package today).
+  const appFresh = (a) => !jobKeys(a).some((x) => seenSet.has(x));
+  const apps = applications.filter((a) => !a.blocked).filter(appFresh).map((a) => ({
     ...a,
     recruiters: (a.recruiters || []).map((r) => ({ ...r, emailStatus: r.email ? (sent(a.jobId, r.email) ? 'sent' : 'ready (sent only after send-check passes)') : 'no published email' })),
   }));
   return {
-    date, sections, total: all.length, newKeys: all.map(key),
+    date, sections, total: all.length, newKeys: [...new Set([...all, ...apps].flatMap(jobKeys))],
     applications: apps, blocked: applications.filter((a) => a.blocked), followUps, portals,
   };
 }
@@ -217,4 +248,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { buildDigest, dueFollowUps, toMarkdown, toHtml, run, attachmentRef, attachmentName };
+module.exports = { jobKeys, normUrl, seenSetOf, buildDigest, dueFollowUps, toMarkdown, toHtml, run, attachmentRef, attachmentName };

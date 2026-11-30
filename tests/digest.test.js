@@ -82,3 +82,56 @@ test('digest: run() attaches the cover letter PDF next to the CV', () => {
   assert.deepEqual(d.attachments.map((p) => path.basename(p)), ['CV.pdf', 'Cover-Letter.pdf']);
   assert.match(fs.readFileSync(path.join(root, 'output', 'digest-2026-11-30.md'), 'utf8'), /Cover letter: output\/applications\/acme-qa\/Cover-Letter\.pdf/);
 });
+
+test('digest: a job sent before is recognised by a clean link or by company + title', () => {
+  const { normUrl, jobKeys } = require('../src/digest');
+  assert.equal(normUrl('http://www.Naukri.com/job/123/?utm_source=alert&src=email#top'), 'https://naukri.com/job/123');
+  // a query parameter that identifies the job is kept, so different Indeed jobs stay different
+  assert.notEqual(normUrl('https://in.indeed.com/viewjob?jk=aaa&from=serp'), normUrl('https://in.indeed.com/viewjob?jk=bbb'));
+  assert.equal(normUrl('https://in.indeed.com/viewjob?from=serp&jk=aaa'), 'https://in.indeed.com/viewjob?jk=aaa');
+  // an old seen entry (raw link with tracking) still matches the clean link
+  const d = buildDigest({
+    discovery: { pass: [
+      { title: 'QA Engineer', company: 'Acme', url: 'https://a.com/jobs/1?utm_medium=feed', reasons: [] },
+      { title: 'Senior SDET', company: 'Globex Inc.', url: 'https://other-board.com/x/99', reasons: [] },
+    ], uncertain: [] },
+    seen: ['https://www.a.com/jobs/1/?utm_source=old', ...jobKeys({ company: 'Globex Inc', title: 'Senior SDET' })],
+    date: '2026-12-01',
+  });
+  assert.equal(d.total, 0);
+});
+
+test('digest: the same job from two sources is listed once in one report', () => {
+  const d = buildDigest({
+    discovery: { pass: [{ title: 'QA Engineer', company: 'Acme', url: 'https://jobicy.com/1', reasons: [] }], uncertain: [] },
+    extra: [{ title: 'QA Engineer', company: 'ACME', url: 'https://www.linkedin.com/jobs/view/5', verdict: 'apply' }],
+    date: '2026-12-01',
+  });
+  assert.equal(d.total, 1);
+});
+
+test('digest: tailored packages already sent are left out, and sending marks them too', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'digest-apps-'));
+  fs.mkdirSync(path.join(root, 'output')); fs.mkdirSync(path.join(root, 'data'));
+  fs.writeFileSync(path.join(root, 'output', 'discovery-2026-11-30.json'), JSON.stringify({ pass: [], uncertain: [] }));
+  const app = (jobId, company, url) => ({ jobId, title: 'QA Analyst', company, url, blocked: false, score: 70, gaps: [], notes: [], recruiters: [] });
+  fs.writeFileSync(path.join(root, 'output', 'prepared-2026-11-30.json'), JSON.stringify([app('labcorp-qa', 'Labcorp', 'https://himalayas.app/labcorp/qa')]));
+  assert.equal(run('2026-11-30', root).applications.length, 1);
+  run('2026-11-30', root, { markSent: true });
+  // next day the same package is prepared again (and one new one): only the new one is reported
+  fs.writeFileSync(path.join(root, 'output', 'prepared-2026-12-01.json'), JSON.stringify([
+    app('labcorp-qa', 'Labcorp', 'https://himalayas.app/labcorp/qa?utm_source=x'), app('acme-qa', 'Acme', 'https://acme/qa'),
+  ]));
+  const next = run('2026-12-01', root);
+  assert.deepEqual(next.applications.map((a) => a.jobId), ['acme-qa']);
+  assert.equal(next.attachments.length, 0);
+});
+
+test('prepare: jobs already sent in an earlier report are not tailored again', () => {
+  const { selectJobs } = require('../src/prepare');
+  const { jobKeys } = require('../src/digest');
+  const profile = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'candidate-profile.json'), 'utf8'));
+  const job = (id, company) => ({ id, title: 'QA Automation Engineer', company, url: `https://x/${id}`, description: 'Playwright TypeScript API testing' });
+  const picked = selectJobs([job('a', 'Acme'), job('b', 'Globex')], { profile, alreadySent: new Set(jobKeys({ company: 'Acme', title: 'QA Automation Engineer' })) });
+  assert.deepEqual(picked.map((p) => p.job.id), ['b']);
+});

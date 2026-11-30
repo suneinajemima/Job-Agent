@@ -15,7 +15,7 @@ $GMAIL_TOOLS = @(
   'mcp__claude_ai_Gmail__send_message', 'mcp__claude_ai_Gmail__create_draft'
 )
 $allowed = @(
-  'ToolSearch', 'Read', 'Write(output/**)', 'Write(data/jobs/**)', 'Edit(data/jobs/**)', 'Glob', 'Grep',
+  'ToolSearch', 'Read', 'Edit(output/**)', 'Edit(data/jobs/**)', 'Glob', 'Grep',
   'Bash(npm run discover)', 'Bash(npm run digest)', 'Bash(npm run digest *)', 'Bash(npm run check-job *)',
   'Bash(npm run prepare-apps)', 'Bash(npm run prepare-apps *)',
   'WebSearch',
