@@ -55,7 +55,7 @@ jobs:
           GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
         run: |
           mkdir -p logs
-          ALLOWED="ToolSearch,Read,Glob,Grep,Write(output/**),Write(data/jobs/**),Edit(data/jobs/**),WebSearch"
+          ALLOWED="ToolSearch,Read,Glob,Grep,Edit(output/**),Edit(data/jobs/**),WebSearch"
           ALLOWED="$ALLOWED,Bash(npm run discover),Bash(npm run digest),Bash(npm run digest *),Bash(npm run check-job *)"
           ALLOWED="$ALLOWED,Bash(npm run prepare-apps),Bash(npm run prepare-apps *),Bash(npm run gmail *)"
           claude -p '/daily-digest' --allowedTools "$ALLOWED" 2>&1 | tee logs/daily-digest.log

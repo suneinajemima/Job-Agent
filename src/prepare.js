@@ -11,6 +11,7 @@ const { loadProfile } = require('./config/load');
 const { scoreJob } = require('./scoring/score');
 const { currentResults } = require('./current-results');
 const { packagePdfs } = require('./tailoring/cover-letter');
+const { jobKeys, seenSetOf } = require('./digest');
 
 const ROOT = path.resolve(__dirname, '..');
 const today = () => new Date().toISOString().slice(0, 10);
@@ -40,10 +41,11 @@ function jobFileFrom(job, date) {
 }
 
 /** Picks the best not-yet-tailored jobs. Pure apart from scoring. */
-function selectJobs(candidates, { profile, alreadyTailored = new Set(), limit = Infinity }) {
+function selectJobs(candidates, { profile, alreadyTailored = new Set(), alreadySent = new Set(), limit = Infinity }) {
   const seen = new Set();
   return candidates
     .filter((j) => j && j.id && j.description && !alreadyTailored.has(j.id))
+    .filter((j) => !jobKeys(j).some((k) => alreadySent.has(k))) // already in an earlier report email
     .filter((j) => { const k = `${j.company}|${j.title}`.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
     .map((j) => ({ job: j, score: scoreJob(j, profile).score }))
     .sort((a, b) => b.score - a.score)
@@ -64,6 +66,12 @@ function readCandidates(root, date) {
   return [...byId.values()];
 }
 
+/** Jobs already sent in an earlier report (data/digest-seen.json). */
+function sentKeys(root) {
+  const f = path.join(root, 'data', 'digest-seen.json');
+  return seenSetOf(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : []);
+}
+
 function tailoredIds(root, date) {
   const dir = path.join(root, 'output', 'applications');
   if (!fs.existsSync(dir)) return new Set();
@@ -80,7 +88,7 @@ function tailoredIds(root, date) {
 
 function prepare({ root = ROOT, date = today(), limit = Infinity, createOnly = false, tailor = null } = {}) {
   const profile = loadProfile();
-  const picked = selectJobs(readCandidates(root, date), { profile, alreadyTailored: tailoredIds(root, date), limit });
+  const picked = selectJobs(readCandidates(root, date), { profile, alreadyTailored: tailoredIds(root, date), alreadySent: sentKeys(root), limit });
   const jobsDir = path.join(root, 'data', 'jobs');
   fs.mkdirSync(jobsDir, { recursive: true });
   const files = picked.map(({ job }) => {
