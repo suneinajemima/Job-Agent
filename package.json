@@ -5,7 +5,7 @@
   "description": "Remote-only job discovery, tailoring and application assistant",
   "main": "src/index.js",
   "scripts": {
-    "test": "node --test \"tests/*.test.js\"",
+    "test": "node scripts/run-tests.js",
     "discover": "node src/run-discovery.js",
     "reevaluate": "node src/reevaluate.js",
     "tailor": "node src/run-tailor.js",
