@@ -2,7 +2,10 @@
 # GitHub may start scheduled runs a few minutes late. "Run workflow" on the Actions tab runs it now.
 # Secrets (Settings > Secrets and variables > Actions):
 #   CLAUDE_CODE_OAUTH_TOKEN  from `claude setup-token` (uses your Claude subscription)
-#   GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN  from scripts/gmail-auth.js
+#   Gmail, either (App Password is simpler and wins if both are set):
+#     GMAIL_APP_PASSWORD  16 letters from myaccount.google.com/apppasswords (needs 2-Step Verification),
+#                         for the candidate's own address (contact.email). IMAP + SMTP.
+#     GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN  from scripts/gmail-auth.js (OAuth)
 name: daily-digest
 
 on:
@@ -46,6 +49,7 @@ jobs:
       - name: Run /daily-digest
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
           GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
           GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}

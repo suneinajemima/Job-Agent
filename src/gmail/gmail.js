@@ -57,11 +57,16 @@ function messageText(msg) {
   const parts = [];
   const walk = (p) => { if (!p) return; parts.push(p); (p.parts || []).forEach(walk); };
   walk(msg.payload);
-  const plain = parts.find((p) => p.mimeType === 'text/plain' && p.body && p.body.data);
-  const html = parts.find((p) => p.mimeType === 'text/html' && p.body && p.body.data);
+  return bestText(parts.filter((p) => p.body && p.body.data).map((p) => ({ mimeType: p.mimeType, text: b64urlDecode(p.body.data) })));
+}
+
+/** From decoded parts [{ mimeType, text }]: the plain text, or the HTML as text when it is much richer. */
+function bestText(parts) {
+  const plain = parts.find((p) => p.mimeType === 'text/plain');
+  const html = parts.find((p) => p.mimeType === 'text/html');
   // Alert emails often have a useless text part ("view in browser"); take HTML when it is much richer.
-  if (html && (!plain || b64urlDecode(html.body.data).length > 4 * b64urlDecode(plain.body.data).length)) return htmlToText(b64urlDecode(html.body.data));
-  return plain ? b64urlDecode(plain.body.data) : '';
+  if (html && (!plain || html.text.length > 4 * plain.text.length)) return htmlToText(html.text);
+  return plain ? plain.text : '';
 }
 
 async function search(query, max = 20, env = process.env, fetchImpl = fetch) {
@@ -85,12 +90,12 @@ const encodeHeader = (s) => (/^[\x20-\x7e]*$/.test(s) ? s : `=?UTF-8?B?${Buffer.
 const wrap76 = (b64) => b64.replace(/.{1,76}/g, '$&\r\n').trimEnd();
 
 /** RFC 2822 message: HTML body (+ text fallback) and PDF attachments. `to` is decided by the caller. */
-function buildMime({ to, subject, html, text, attachments = [] }) {
-  if (/[\r\n]/.test(to + subject)) throw new Error('header injection');
+function buildMime({ to, from = '', subject, html, text, attachments = [] }) {
+  if (/[\r\n]/.test(to + from + subject)) throw new Error('header injection');
   const mixed = `mixed_${Date.now().toString(36)}`;
   const alt = `alt_${Date.now().toString(36)}`;
   const L = [
-    `To: ${to}`, `Subject: ${encodeHeader(subject)}`, 'MIME-Version: 1.0',
+    ...(from ? [`From: ${from}`] : []), `To: ${to}`, `Subject: ${encodeHeader(subject)}`, 'MIME-Version: 1.0',
     `Content-Type: multipart/mixed; boundary="${mixed}"`, '',
     `--${mixed}`, `Content-Type: multipart/alternative; boundary="${alt}"`, '',
     `--${alt}`, 'Content-Type: text/plain; charset="UTF-8"', 'Content-Transfer-Encoding: base64', '', wrap76(Buffer.from(text || '', 'utf8').toString('base64')),
@@ -137,4 +142,4 @@ async function sendRaw(mime, env = process.env, fetchImpl = fetch) {
   return api(token, '/messages/send', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ raw }) }, fetchImpl);
 }
 
-module.exports = { credentials, accessToken, search, read, messageText, htmlToText, buildMime, pickAttachments, digestEmail, sendRaw, MAX_ATTACH_BYTES };
+module.exports = { credentials, accessToken, search, read, messageText, bestText, htmlToText, buildMime, pickAttachments, digestEmail, sendRaw, MAX_ATTACH_BYTES };
