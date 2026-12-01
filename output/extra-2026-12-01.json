@@ -1,0 +1,20 @@
+[
+  {
+    "title": "QA Automation Engineer (Python & Playwright)",
+    "company": "Analytical Intelligence International",
+    "url": "https://freehire.me/jobs/qa-automation-engineer-python-playwright-ft-remote-india-analytical-intelligence-international-gjeqdqhb",
+    "where": "Remote (India)",
+    "source": "web search (freehire.me)",
+    "verdict": "India-remote",
+    "reason": "Title explicitly says remote/India; passes the India exception. UAE-based, so confirm they accept candidates outside India."
+  },
+  {
+    "title": "QA Automation Engineer",
+    "company": "Clavix Technologies",
+    "url": "https://jobpilot.suxrobgm.net/jobs/qa-automation-engineer-at-clavix-technologies-a762f2",
+    "where": "Remote-first (India)",
+    "source": "web search (jobpilot)",
+    "verdict": "India-remote",
+    "reason": "Remote-first India role; passes the India exception. UAE-based, so confirm they accept candidates outside India."
+  }
+]

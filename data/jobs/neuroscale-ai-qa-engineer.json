@@ -1,0 +1,21 @@
+{
+  "id": "neuroscale-ai-qa-engineer",
+  "source": "web-search",
+  "sourceName": "Web search (ashbyhq.com careers page)",
+  "title": "QA Engineer",
+  "company": "Neuroscale AI",
+  "url": "https://jobs.ashbyhq.com/neuroscale/c5340132-e651-4970-b4f0-3f5741aec79f",
+  "location": "Remote (not confirmed)",
+  "postedAt": null,
+  "description": "QA Engineer / Quality Engineering Lead at Neuroscale AI. Owns quality assurance, testing strategy, product validation, and release readiness, with experience testing AI/LLM products, evaluation workflows, RAG systems, AI copilots, and agentic workflows.\n(Found via web search snippet; the full posting was not fetched in this run, so country/region eligibility and remote-vs-onsite wording could not be confirmed. Open the link and check before applying.)",
+  "attribution": "Found via web search, listed on the company's Ashby careers page; apply at the source link.",
+  "eligibilityNotes": [
+    "note: remote/region eligibility not confirmed from the search snippet alone. Check the posting directly."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "rejected": true,
+  "rejectedReason": "npm run check-job: REJECT - posting mentions hybrid or on-site work; no location or eligibility statement found",
+  "queuedOn": null
+}

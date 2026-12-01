@@ -1,0 +1,146 @@
+[
+  {
+    "jobId": "mercor-ai-evaluation-expert-rubric-specialist-ai-trainer",
+    "title": "AI Evaluation Expert - Rubric Specialist - AI Trainer",
+    "company": "Mercor",
+    "url": "https://himalayas.app/companies/mercor/jobs/ai-evaluation-expert-rubric-specialist-ai-trainer",
+    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+    "source": "Himalayas",
+    "notes": [],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/mercor-ai-evaluation-expert-rubric-specialist-ai-trainer/Suneina-Jemima-Cheeran-CV-Mercor.pdf",
+    "coverLetterPdf": "output/applications/mercor-ai-evaluation-expert-rubric-specialist-ai-trainer/Suneina-Jemima-Cheeran-Cover-Letter-Mercor.pdf",
+    "recruiters": [
+      {
+        "name": "Raif Rahal",
+        "title": "Technical Recruiter, Mercor",
+        "profileUrl": "https://www.linkedin.com/in/raifrahal/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Raif, I saw the AI Evaluation Expert - Rubric Specialist - AI Trainer role at Mercor. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Lucas Ramirez",
+        "title": "Recruitment Manager, Mercor",
+        "profileUrl": "https://www.linkedin.com/in/ramirezlucas/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Lucas, I saw the AI Evaluation Expert - Rubric Specialist - AI Trainer role at Mercor. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "mercor-ai-evaluation-expert-rubric-specialist",
+    "title": "AI Evaluation Expert - Rubric Specialist",
+    "company": "Mercor",
+    "url": "https://himalayas.app/companies/mercor/jobs/ai-evaluation-expert-rubric-specialist",
+    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+    "source": "Himalayas",
+    "notes": [],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/mercor-ai-evaluation-expert-rubric-specialist/Suneina-Jemima-Cheeran-CV-Mercor.pdf",
+    "coverLetterPdf": "output/applications/mercor-ai-evaluation-expert-rubric-specialist/Suneina-Jemima-Cheeran-Cover-Letter-Mercor.pdf",
+    "recruiters": [
+      {
+        "name": "Raif Rahal",
+        "title": "Technical Recruiter, Mercor",
+        "profileUrl": "https://www.linkedin.com/in/raifrahal/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Raif, I saw the AI Evaluation Expert - Rubric Specialist role at Mercor. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Lucas Ramirez",
+        "title": "Recruitment Manager, Mercor",
+        "profileUrl": "https://www.linkedin.com/in/ramirezlucas/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Lucas, I saw the AI Evaluation Expert - Rubric Specialist role at Mercor. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "clavix-technologies-qa-automation-engineer",
+    "title": "QA Automation Engineer",
+    "company": "Clavix Technologies",
+    "url": "https://jobpilot.suxrobgm.net/jobs/qa-automation-engineer-at-clavix-technologies-a762f2",
+    "location": "Remote-first (India)",
+    "source": "Web search (jobpilot)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 70,
+    "gaps": [
+      "Cypress"
+    ],
+    "cvPdf": "output/applications/clavix-technologies-qa-automation-engineer/Suneina-Jemima-Cheeran-CV-Clavix-Technologies.pdf",
+    "coverLetterPdf": "output/applications/clavix-technologies-qa-automation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Clavix-Technologies.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-lead-security-engineer-penetration-testing-ai-security",
+    "title": "Lead Security Engineer - Penetration Testing & AI Security",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/bd033505-38eb-4535-9ea8-808e6bdcb490",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 64,
+    "gaps": [
+      "Python",
+      "Docker",
+      "Security testing"
+    ],
+    "cvPdf": "output/applications/jobgether-lead-security-engineer-penetration-testing-ai-security/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-lead-security-engineer-penetration-testing-ai-security/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "analytical-intelligence-international-qa-automation-engineer-python-playwright",
+    "title": "QA Automation Engineer (Python & Playwright)",
+    "company": "Analytical Intelligence International",
+    "url": "https://freehire.me/jobs/qa-automation-engineer-python-playwright-ft-remote-india-analytical-intelligence-international-gjeqdqhb",
+    "location": "Remote (India)",
+    "source": "Web search (freehire.me)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": true,
+    "score": null,
+    "gaps": [],
+    "cvPdf": null,
+    "coverLetterPdf": null,
+    "recruiters": []
+  },
+  {
+    "jobId": "mercor-mechanical-engineering-qa-specialist-ai-trainer",
+    "title": "Mechanical Engineering QA Specialist - AI Trainer",
+    "company": "Mercor",
+    "url": "https://himalayas.app/companies/mercor/jobs/mechanical-engineering-qa-specialist-ai-trainer",
+    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+    "source": "Himalayas",
+    "notes": [],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/mercor-mechanical-engineering-qa-specialist-ai-trainer/Suneina-Jemima-Cheeran-CV-Mercor.pdf",
+    "coverLetterPdf": "output/applications/mercor-mechanical-engineering-qa-specialist-ai-trainer/Suneina-Jemima-Cheeran-Cover-Letter-Mercor.pdf",
+    "recruiters": []
+  }
+]
