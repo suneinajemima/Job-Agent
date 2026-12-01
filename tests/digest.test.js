@@ -52,8 +52,10 @@ test('digest: run() writes files and remembers what was sent', () => {
   assert.equal(first.total, 3);
   assert.ok(fs.existsSync(path.join(root, 'output', 'digest-2026-11-30.html')));
   assert.equal(run('2026-11-30', root).total, 3); // not sent yet: still listed
+  assert.ok(!fs.existsSync(path.join(root, 'output', 'report-sent-2026-11-30.txt')), 'no marker before sending');
   run('2026-11-30', root, { markSent: true });
   assert.equal(run('2026-11-30', root).total, 0); // after sending: nothing new
+  assert.ok(fs.existsSync(path.join(root, 'output', 'report-sent-2026-11-30.txt')), 'sent marker for the backup runs');
 });
 
 test('digest: attachmentRef gives a sha256 file reference with forward slashes', () => {
