@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Member of Technical Staff, Quality Engineering",
+    "company": "micro1",
+    "url": "https://jobs.micro1.ai/post/a46ebe3b-f159-4e54-b892-89fe86b2554b",
+    "where": "Remote (Work from Home) - Worldwide",
+    "source": "Web search",
+    "verdict": "apply",
+    "reason": "AI-native agentic-QA role, listed as remote/worldwide with no country restriction across multiple mirrors (jobs.micro1.ai, himalayas.app, freehire.me)."
+  },
+  {
+    "title": "QA Automation Engineer",
+    "company": "Wazuh",
+    "url": "https://wazuh.com/job/qa-automation-engineer/",
+    "where": "100% Remote",
+    "source": "Web search",
+    "verdict": "check",
+    "reason": "Company careers page says 100% remote with no region statement found, so the eligibility filter returned uncertain. Requires Linux system administration and Python/Pytest, which are skill gaps against the profile."
+  },
+  {
+    "title": "QA Playwright Automation Engineer",
+    "company": "RELQ Technologies",
+    "url": "https://freehire.me/jobs/hiring-qa-playwright-automation-engineer-relq-technologies-relq-technologies-qnw4eccz",
+    "where": "Work from home, India (Bengaluru / Chennai)",
+    "source": "Web search",
+    "verdict": "India-remote",
+    "reason": "Explicitly India-based work-from-home role; passes under the India exception. Candidate is UAE-based, so eligibility outside India is unconfirmed."
+  },
+  {
+    "title": "Principal QA Engineer, GenAI Testing",
+    "company": "State Street",
+    "url": "https://www.remotefront.com/remote-jobs/state-street-principal-qa-engineer-genai-testing-manager-mx2sy",
+    "where": "Mixed signal: one mirror says fully remote, another shows a Hyderabad, India base",
+    "source": "Web search",
+    "verdict": "check",
+    "reason": "Conflicting location signals across mirrors; could not confirm whether remote candidates outside India are eligible."
+  }
+]

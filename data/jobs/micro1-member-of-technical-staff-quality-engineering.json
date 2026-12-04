@@ -1,0 +1,32 @@
+{
+  "id": "micro1-member-of-technical-staff-quality-engineering",
+  "source": "web-search",
+  "sourceName": "Web search (jobs.micro1.ai, cross-checked on himalayas.app and freehire.me)",
+  "title": "Member of Technical Staff, Quality Engineering",
+  "company": "micro1",
+  "url": "https://jobs.micro1.ai/post/a46ebe3b-f159-4e54-b892-89fe86b2554b",
+  "location": "Remote (Work from Home) - Worldwide",
+  "postedAt": null,
+  "description": "Staff-level quality engineering role. You'll own the technical foundations that let the engineering team ship quickly and confidently without scaling QA headcount alongside product complexity. Rather than growing a QA team, micro1 wants a Staff-level engineer to build an automated quality system in which AI agents write tests, run regression suites, investigate failures and find coverage gaps.\nKey responsibilities: make quality continuous by integrating automated quality checks deeply into development workflows, CI/CD pipelines, and release processes; design and implement AI-powered workflows for test generation, automated regression testing, failure analysis, and intelligent bug triage.\nRequirements: deep test automation expertise and strong software engineering fundamentals, with a track record of building systems that make quality an integrated, automated part of software development. AI-native engineering habits: practical experience applying AI to test generation, automation, debugging, or quality workflows, and experience building AI-powered testing systems or agentic QA workflows used in real development environments. Experience establishing engineering quality standards and mentoring developers or QA engineers; ability to independently own quality engineering architecture while remaining deeply hands-on.\nCompensation reported in listings: roughly $180,000-$400,000/yr (figures varied across job board mirrors of this posting).\n(Found via web search across jobs.micro1.ai, himalayas.app and freehire.me mirrors. Listed as fully remote / worldwide with no country or region restriction stated in any mirror. The posting page itself was not fetched in this run; description built from search snippets only.)",
+  "attribution": "Found via web search; multiple mirrors (jobs.micro1.ai, himalayas.app, freehire.me) all list this as remote/work-from-home with no region restriction.",
+  "eligibilityNotes": [
+    "note: remote, worldwide, no country or region restriction found across any of the mirrored listings."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Kaushik Vaghela",
+      "title": "Senior Talent Acquisition Specialist, micro1",
+      "profileUrl": "https://www.linkedin.com/in/kaushikvaghela/",
+      "foundVia": "web search: site:linkedin.com/in micro1 (recruiter OR \"talent acquisition\")"
+    },
+    {
+      "name": "Aaron Lopez",
+      "title": "Core Recruitment Lead, micro1",
+      "profileUrl": "https://ni.linkedin.com/in/aaronlpzg",
+      "foundVia": "web search: site:linkedin.com/in micro1 (recruiter OR \"talent acquisition\")"
+    }
+  ],
+  "queuedOn": "2026-12-04"
+}

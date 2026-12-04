@@ -1,0 +1,19 @@
+{
+  "id": "wazuh-qa-automation-engineer",
+  "source": "web-search",
+  "sourceName": "Web search (wazuh.com careers page)",
+  "title": "QA Automation Engineer",
+  "company": "Wazuh",
+  "url": "https://wazuh.com/job/qa-automation-engineer/",
+  "location": "100% Remote",
+  "postedAt": null,
+  "description": "QA Automation Engineer, full-time, 100% remote. QA Automation engineers at Wazuh support the developer team to design appropriate test environments and testing, ensuring the quality of the delivered software.\nKey requirements: proficiency in software development with Python (3.6+) and Pytest; experience in Linux system management, virtualization tools, and bash/python scripting; strong understanding of Linux environments and experience with test automation and QA processes; abstraction capacity to design tests for complex environments; strong troubleshooting skills; strong interpersonal and communication skills with proficiency in English (verbal and written).\n(Found via web search of wazuh.com/job/qa-automation-engineer/. Listed as 100% remote with no country or region restriction stated. The full posting page was not fetched in this run; description built from search snippets only. Note: candidate profile does not show Linux system administration or Python/Pytest experience - flag as a skill gap for the match score.)",
+  "attribution": "Found via web search; posted on the Wazuh company careers page (wazuh.com/job/qa-automation-engineer/).",
+  "eligibilityNotes": [
+    "note: listed as 100% remote with no country or region restriction found in search snippets."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": "2026-12-04"
+}
