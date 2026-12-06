@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Senior Quality Assurance Automation Engineer",
+    "company": "IgniteTech (via Crossover)",
+    "url": "https://remotive.com/remote/jobs/qa/senior-quality-assurance-automation-engineer-992112",
+    "where": "Remote - open worldwide (per web search; not independently fetched)",
+    "source": "web search",
+    "verdict": "check",
+    "reason": "Looks like Crossover's global-remote req (130+ countries, UAE not embargoed), but the description could only be reconstructed from indirect web-search snippets (WebFetch was unavailable this run) -- open the link and confirm before tailoring."
+  },
+  {
+    "title": "Senior QA Engineer (100% Remote)",
+    "company": "Tether",
+    "url": "https://www.bayt.com/en/switzerland/jobs/senior-qa-engineer-100-remote-74671115/",
+    "where": "100% Remote (Bayt shows Lugano, Switzerland as company HQ, not a residency requirement, per web search; not independently fetched)",
+    "source": "web search",
+    "verdict": "check",
+    "reason": "Posted as 100% remote with no residency requirement found, but the description could only be reconstructed from indirect web-search snippets (WebFetch was unavailable this run) -- open the link and confirm before tailoring."
+  },
+  {
+    "title": "QA Automation Engineer",
+    "company": "RemotePeople",
+    "url": "https://himalayas.app/companies/remote-people/jobs/qa-automation-engineer",
+    "where": "Remote (Work from Home) - team spread across Asia and Europe (per web search; not independently fetched)",
+    "source": "web search",
+    "verdict": "check",
+    "reason": "No country/region restriction found, but the description could only be reconstructed from indirect web-search snippets (WebFetch was unavailable this run) -- open the link and confirm before tailoring. Sourced via Himalayas; per project rules must not be cross-posted to any other job board."
+  }
+]

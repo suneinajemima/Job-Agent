@@ -1,0 +1,20 @@
+{
+  "id": "tether-senior-qa-engineer",
+  "source": "web-search",
+  "sourceName": "Web search (Bayt.com listing)",
+  "title": "Senior QA Engineer (100% Remote)",
+  "company": "Tether",
+  "url": "https://www.bayt.com/en/switzerland/jobs/senior-qa-engineer-100-remote-74671115/",
+  "location": "100% Remote (Bayt lists Tether's Lugano, Switzerland office as the company location, not a residency requirement; multiple other Tether QA roles on other boards, e.g. Himalayas and web3.career, are explicitly posted as '100% Remote - Worldwide')",
+  "postedAt": null,
+  "description": "Senior QA Engineer (100% Remote), Tether. The goal of a Senior QA Engineer is to ensure product quality, reliability, and an exceptional user experience through a balanced combination of manual and automated testing. Senior QA Engineers collaborate closely with development teams to uphold high standards of usability, performance, and reliability, blending the depth of manual validation with the speed and consistency of automation to deliver a seamless and dependable product experience.\nKey Responsibilities:\n- Take ownership of projects & new features, and be responsible for their overall quality\n- Create test plans for new products, and maintain and expand plans for existing products\n- Develop and maintain scalable automation frameworks, integrating them into continuous integration and delivery pipelines to achieve broad coverage across functional, regression, and performance scenarios\n- Continuously analyze working processes; suggest and implement improvements\n- Document issues in bug-tracking software, while communicating the issue effectively\nRequirements (Mandatory):\n- 5+ years of experience in Quality Assurance, including both manual and automation testing\n- Demonstrated experience defining and executing QA strategies for complex software systems\n- 3+ years of experience in JavaScript, TypeScript & Node.js\n- Strong understanding of QA methodologies, test design techniques, and SDLC/Agile/Scrum practices\nRequirements (Preferred): ISTQB Advanced Level or equivalent QA certification.\nPosition is listed as 100% remote.\n(Built from multiple consistent web search results, not a direct verbatim fetch of the original Bayt.com page — WebFetch access was unavailable in this run. Open the URL above for the complete, authoritative job description before applying.)",
+  "attribution": "Source: web search, result from bayt.com (https://www.bayt.com/en/switzerland/jobs/senior-qa-engineer-100-remote-74671115/), corroborated by careers.tether.io and other Tether QA listings describing Tether QA roles as 100% remote worldwide.",
+  "eligibilityNotes": [
+    "note: Bayt displays Tether's Lugano, Switzerland office as the listed location, but the role itself is described as '100% Remote' with no residency requirement found; other Tether QA roles explicitly say 'Remote - Worldwide'. Not independently confirmed by reading the full original posting (WebFetch unavailable this run) — double-check the live page before applying."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": null,
+  "notQueuedReason": "Description reconstructed from indirect web-search snippets, not a verbatim fetch (WebFetch was unavailable this run). Held back from auto-tailoring until a human confirms the live posting; see output/extra-2026-12-06.json (verdict: check)."
+}

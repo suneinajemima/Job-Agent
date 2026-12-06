@@ -1,0 +1,21 @@
+{
+  "id": "remotepeople-qa-automation-engineer",
+  "source": "web-search",
+  "sourceName": "Web search (Himalayas listing, used only as this digest's own record per source terms)",
+  "title": "QA Automation Engineer",
+  "company": "RemotePeople",
+  "url": "https://himalayas.app/companies/remote-people/jobs/qa-automation-engineer",
+  "location": "Remote (Work from Home) - remote-first team spread across Asia and Europe; no country restriction found",
+  "postedAt": null,
+  "description": "QA Automation Engineer, RemotePeople. Intermediate-level position with solid testing fundamentals, a quality-first mindset, and a drive to grow fast in a high-ownership environment.\nResponsibilities: monitor and help reduce the ratio of end-user-found vs QA-found defects; keep QA's impact on the release schedule to a minimum; contribute to requirements review by bringing a QA perspective.\nRequirements: minimum 3 years (36 months) of experience in QA or software development roles; hands-on experience with Playwright or a comparable test automation framework; good coding skills enabling efficient test automation; experience with API testing and automation; familiarity with issue tracking tools (preferably Jira) and version control (preferably Git); ability to communicate effectively in a remote environment with clear written communication and reliable async collaboration; awareness of DevOps practices related to QA infrastructure and CI/CD.\nWork environment: remote-first team spread across Asia and Europe, collaborating asynchronously across time zones. Full-time, remote/work-from-home.\n(Built from multiple consistent web search results, not a direct verbatim fetch of the original Himalayas page — WebFetch access was unavailable in this run. Open the URL above for the complete, authoritative job description before applying.)",
+  "attribution": "Source: web search, result from himalayas.app (https://himalayas.app/companies/remote-people/jobs/qa-automation-engineer). Per project rules, this Himalayas-sourced job record is used only for this digest/application package and must never be passed to or cross-posted on any other job board.",
+  "eligibilityNotes": [
+    "note: no country/region restriction found in any search result for this posting; described as remote-first across Asia and Europe with no residency requirement surfaced. Not independently confirmed by reading the full original posting (WebFetch unavailable this run) — double-check the live page before applying.",
+    "note: this job was sourced via Himalayas; per project rules it must not be passed to or cross-posted on any other job board."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": null,
+  "notQueuedReason": "Description reconstructed from indirect web-search snippets, not a verbatim fetch (WebFetch was unavailable this run). Held back from auto-tailoring until a human confirms the live posting; see output/extra-2026-12-06.json (verdict: check)."
+}
