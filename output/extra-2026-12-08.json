@@ -1,0 +1,92 @@
+[
+  {
+    "title": "QA Engineer (Remote-Worldwide)",
+    "company": "Your Software Supplier",
+    "url": "https://join.com/companies/yoursoftwaresuppliercom/16574001-qa-engineer-remote-worldwide",
+    "where": "Remote - Worldwide (per web search; not independently fetched)",
+    "source": "web search",
+    "verdict": "apply",
+    "reason": "Multiple listings (join.com, Remotive, FreeHire, TestDevJobs) describe this as fully remote, worldwide, no country restriction found."
+  },
+  {
+    "title": "QA Engineer",
+    "company": "JUTEQ",
+    "url": "https://wellfound.com/jobs/3797972-qa-engineer",
+    "where": "Remote, restricted to India (Delhi/Pune/Hyderabad/Mumbai/Noida/Bangalore/Kolkata), EST hours",
+    "source": "web search",
+    "verdict": "India-remote",
+    "reason": "Limited to India, which the candidate chose to try; UAE-based, so check whether they accept candidates outside India. EST working hours not yet confirmed as workable."
+  },
+  {
+    "title": "SDET / QA Automation Engineer",
+    "company": "Bitrefill",
+    "url": "https://cryptojobslist.com/jobs/qa-test-automation-engineer-at-bitrefill",
+    "where": "Remote (Global, one listing adds \"EU/LATAM overlap\")",
+    "source": "web search",
+    "verdict": "check",
+    "reason": "Mixed signal between worldwide-remote and an EU/LATAM timezone-overlap wording; open the link to confirm UAE hours are workable."
+  },
+  {
+    "title": "Windchill PLM Tester",
+    "company": "Savi Technologies",
+    "url": "https://www.naukri.com/jd/job-listings-windchill-plm-tester-savi-technologies-hyderabad-4-to-9-years-041226024922",
+    "where": "Remote (alert does not state a country; job URL mentions Hyderabad)",
+    "source": "Naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only shows \"Remote\" with no country stated; Naukri pages are never fetched, so open the link yourself to confirm."
+  },
+  {
+    "title": "Hiring For MS Fabric QA Tester - Fulltime-Immediate",
+    "company": "Royal Cyber",
+    "url": "https://www.naukri.com/jd/job-listings-hiring-for-ms-fabric-qa-tester-fulltime-immediate-royal-cyber-inc-royal-cyber-bengaluru-5-to-10-years-011226031304",
+    "where": "Remote (alert does not state a country; job URL mentions Bengaluru)",
+    "source": "Naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only shows \"Remote\" with no country stated; Naukri pages are never fetched, so open the link yourself to confirm."
+  },
+  {
+    "title": "Qa Automation Testing Engineer",
+    "company": "Five Data Products and Solutions",
+    "url": "https://www.naukri.com/jd/job-listings-qa-automation-testing-engineer-five-data-products-and-solutions-hyderabad-4-to-6-years-071226006230",
+    "where": "Remote (alert does not state a country; job URL mentions Hyderabad)",
+    "source": "Naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only shows \"Remote\" with no country stated; Naukri pages are never fetched, so open the link yourself to confirm."
+  },
+  {
+    "title": "Automation Test Engineer",
+    "company": "Talentstream",
+    "url": "https://www.naukri.com/jd/job-listings-automation-test-engineer-talentstream-bengaluru-2-to-5-years-011226031456",
+    "where": "Remote (alert does not state a country; job URL mentions Bengaluru)",
+    "source": "Naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only shows \"Remote\" with no country stated; Naukri pages are never fetched, so open the link yourself to confirm."
+  },
+  {
+    "title": "Senior Salesforce QA Engineer",
+    "company": "Trantor",
+    "url": "https://www.naukri.com/jd/job-listings-senior-salesforce-qa-engineer-trantor-bengaluru-6-to-11-years-011226017348",
+    "where": "Remote (alert does not state a country; job URL mentions Bengaluru)",
+    "source": "Naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only shows \"Remote\" with no country stated; Naukri pages are never fetched, so open the link yourself to confirm."
+  },
+  {
+    "title": "QA Automation Lead (Playwright / TypeScript)",
+    "company": "Sapical Consulting Services Private Limited",
+    "url": "https://www.naukri.com/jd/job-listings-qa-automation-lead-playwright-typescript-sapical-consulting-services-private-limited-remote-5-to-10-years-071226507611",
+    "where": "Remote (alert does not state a country; job URL itself says \"remote\" with no city)",
+    "source": "Naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only shows \"Remote\" with no country stated; Naukri pages are never fetched, so open the link yourself to confirm."
+  },
+  {
+    "title": "Software Engineer II, in Test",
+    "company": "Mitratech India LLP",
+    "url": "https://www.naukri.com/jd/job-listings-software-engineer-ii-in-test-mitratech-india-llp-hyderabad-3-to-5-years-041226020502",
+    "where": "Remote (alert does not state a country; job URL mentions Hyderabad)",
+    "source": "Naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only shows \"Remote\" with no country stated; Naukri pages are never fetched, so open the link yourself to confirm. Distinct req from the already-queued Mitratech Software Engineer III, In Test (Greenhouse)."
+  }
+]
