@@ -1,0 +1,32 @@
+{
+  "id": "netomi-sdet-ii",
+  "source": "naukri alert email",
+  "sourceName": "Naukri job alert email",
+  "title": "SDET II",
+  "company": "Netomi",
+  "url": "https://www.naukri.com/jd/job-listings-sdet-ii-netomi-remote-4-to-6-years-081226503543",
+  "location": "Remote (no country stated in the alert)",
+  "postedAt": "2026-12-09",
+  "description": "From Naukri alert email only: SDET II, Netomi, marked \"Remote\", 4 to 6 years experience. Full description was not read; the Naukri job page is never fetched per policy. Open the link to confirm country eligibility, remote scope and skill match before applying.",
+  "attribution": "Source: Naukri job alert email (2026-12-09)",
+  "eligibilityNotes": [
+    "check: alert only says \"Remote\" with no country stated, and the job-listing URL itself includes \"remote\" (no city) - open the link to confirm whether this is worldwide or India-only before applying."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Shubham Jain",
+      "title": "Talent Acquisition Specialist, Netomi",
+      "profileUrl": "https://in.linkedin.com/in/shubham-jain-351b4a159",
+      "foundVia": "site:linkedin.com/in \"Netomi\" (recruiter OR \"talent acquisition\")"
+    },
+    {
+      "name": "Archana Sharma",
+      "title": "Principal Talent Acquisition Partner, Netomi",
+      "profileUrl": "https://ca.linkedin.com/in/archana-sharma-5a97738b",
+      "foundVia": "site:linkedin.com/in \"Netomi\" (recruiter OR \"talent acquisition\")"
+    }
+  ],
+  "queuedOn": "2026-12-09"
+}

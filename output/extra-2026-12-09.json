@@ -1,0 +1,65 @@
+[
+  {
+    "title": "AI-First QA Automation Engineer",
+    "company": "Trilogy (via Crossover)",
+    "url": "https://www.crossover.com/jobs/5384/trilogy/ai-first-qa-automation-engineer",
+    "where": "Remote - open worldwide (Crossover excludes only US-embargoed countries)",
+    "source": "web search",
+    "verdict": "apply",
+    "reason": "Already queued 2026-11-30; re-confirmed via web search today. $60,000/year, remote worldwide."
+  },
+  {
+    "title": "QA Automation Engineer",
+    "company": "Trilogy (via Crossover)",
+    "url": "https://www.crossover.com/jobs/3368/trilogy/qa-automation-engineer",
+    "where": "Remote - open worldwide (Crossover excludes only US-embargoed countries)",
+    "source": "web search",
+    "verdict": "apply",
+    "reason": "Already queued 2026-11-30; re-confirmed via web search today. $30,000/year, remote worldwide."
+  },
+  {
+    "title": "Senior AI Test Engineer",
+    "company": "Vanguard HR Associates (client: Gurgaon-based IT company)",
+    "url": "https://www.naukri.com/jd?f=021226825968&mid=021226825968",
+    "where": "Remote/WFH, UK shift hours (1 PM-9 PM IST), no country restriction stated",
+    "source": "naukri alert email",
+    "verdict": "check",
+    "reason": "Same recruiter/job already queued 2026-12-03; recruiter re-sent the same outreach today. Strong skill match (Playwright, AI evals, MCP) but country eligibility beyond India was never confirmed."
+  },
+  {
+    "title": "QA Automation Lead (Playwright / TypeScript)",
+    "company": "Sapical Consulting Services Private Limited",
+    "url": "https://www.naukri.com/jd/job-listings-qa-automation-lead-playwright-typescript-sapical-consulting-services-private-limited-remote-5-to-10-years-071226507611",
+    "where": "Remote (no country stated)",
+    "source": "naukri alert email",
+    "verdict": "check",
+    "reason": "Already queued 2026-12-08 from a prior alert; appeared again today. Alert only says Remote, no country stated."
+  },
+  {
+    "title": "SDET II",
+    "company": "Netomi",
+    "url": "https://www.naukri.com/jd/job-listings-sdet-ii-netomi-remote-4-to-6-years-081226503543",
+    "where": "Remote (no country stated)",
+    "source": "naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only says Remote, no country stated; Naukri page not fetched per policy."
+  },
+  {
+    "title": "QA Tester",
+    "company": "Akiyam Solutions Private Limited",
+    "url": "https://www.naukri.com/jd/job-listings-qa-tester-akiyam-solutions-private-limited-remote-1-to-6-years-081226503881",
+    "where": "Remote (no country stated)",
+    "source": "naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only says Remote, no country stated; Naukri page not fetched per policy."
+  },
+  {
+    "title": "QA Engineer",
+    "company": "Ziff Davis",
+    "url": "https://www.naukri.com/jd/job-listings-qa-engineer-ziff-davis-remote-3-to-8-years-081226503595",
+    "where": "Remote (no country stated)",
+    "source": "naukri alert email",
+    "verdict": "check",
+    "reason": "Alert only says Remote, no country stated; Naukri page not fetched per policy."
+  }
+]
