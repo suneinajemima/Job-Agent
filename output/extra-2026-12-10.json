@@ -1,0 +1,47 @@
+[
+  {
+    "title": "QA Automation Engineer (6+ Yrs)",
+    "company": "Ngmtech",
+    "url": "https://qajobsindia.com/job/qa-automation-engineer-remote-job-in-india-6-years-dec-5/",
+    "where": "Remote - India",
+    "source": "Web search",
+    "verdict": "India-remote",
+    "reason": "Remote but restricted to India; Playwright/JavaScript automation role, 6+ years"
+  },
+  {
+    "title": "Senior AI Test Engineer",
+    "company": "Alternative Path",
+    "url": "https://freehire.me/jobs/senior-ai-test-engineer-alternative-path-omtsljdp",
+    "where": "Remote - India",
+    "source": "Web search",
+    "verdict": "India-remote",
+    "reason": "India-based team hiring QA lead for a client's AI-agent evaluation engagement"
+  },
+  {
+    "title": "Senior QA Engineer (100% Remote)",
+    "company": "Tether",
+    "url": "https://www.bayt.com/en/switzerland/jobs/senior-qa-engineer-100-remote-74671115/",
+    "where": "Listed as 100% Remote, geo-tagged Lugano, Switzerland",
+    "source": "Web search",
+    "verdict": "check",
+    "reason": "Mixed signal: title says 100% Remote but the listing is geo-tagged to Lugano; other Tether QA roles are open to all countries, but this one was not confirmed"
+  },
+  {
+    "title": "Founding QA Engineer (AI-Native)",
+    "company": "Manif AI",
+    "url": "https://qatestingjobs.com/jobs/488304-founding-qa-engineer-ai-native",
+    "where": "Bengaluru, India (remote work available)",
+    "source": "Web search",
+    "verdict": "check",
+    "reason": "Location given as Bengaluru with 'remote work available' wording; unclear if fully remote or hybrid, and unclear if open outside India"
+  },
+  {
+    "title": "QA Tester And QA Lead",
+    "company": "Apidel Technologies",
+    "url": "https://www.naukri.com/jd/job-listings-qa-tester-and-qa-lead-apidel-technologies-ahmedabad-3-to-8-years-081226031142",
+    "where": "Ahmedabad (tagged Remote in the alert email)",
+    "source": "Naukri job alert email",
+    "verdict": "check",
+    "reason": "Alert email tags it Remote but also names Ahmedabad; Naukri pages are not fetched, so scope could not be confirmed from the email alone"
+  }
+]
