@@ -15,11 +15,13 @@ Out: manufacturing, lab, clinical, supplier or food quality; call-centre or cont
 Write `"roleCheck": { "testing": true }` or `"roleCheck": { "testing": false, "reason": "<one line>" }`. A `false` job is dropped from the list and never tailored.
 
 ## 3. Write `cvRewrite` (only for testing jobs)
-Goal: an ATS and a recruiter reading the CV should find every job requirement the candidate really meets, in the job's own words. Sources: `cv/cv-content.json` (the wording you rewrite) and `data/candidate-profile.json` (the facts).
+Goal: 100% exact-wording match (user, 2026-12-12). Every skill in the job description that the candidate really has (technical and soft) must appear in the CV word for word as the job writes it, so ATS keyword matching finds all of them. Sources: `cv/cv-content.json` (the wording you rewrite) and `data/candidate-profile.json` (the facts).
 
-1. List every point of the job description in `jdPoints`: technical skills, tools, testing types, responsibilities, domain, AND soft skills (communication, collaboration, ownership, mentoring, attention to detail, working with developers/product, etc.). For each, `coveredBy` names where the CV proves it (for example `"Infosys Software Quality Engineer: Jira defects bullet"`), or `null` when the CV cannot prove it. A `null` point is a gap: never write it into the CV.
-2. For each covered point, reword the bullet that proves it so it uses the job's exact phrases (for example the job says "RESTful web services" and "cross-functional teams"; the bullet says "APIs" and "Product, Development, and QA teams"). Spread the job's points across bullets; several points may land in one bullet.
-3. Optionally reword `summary` the same way, leading with the job's focus.
+1. List every skill of the job description in `jdPoints`, one skill per entry: technical skills, tools, testing types, responsibilities, domain, AND soft skills (communication, collaboration, ownership, mentoring, attention to detail, working with developers/product, etc.). `point` is the short skill phrase COPIED EXACTLY from the job description (2 to 6 words, same spelling, hyphens and plurals; for example "contract tests", "SQL", "data-validation skills", "cross-functional development team", "CI/CD pipelines"), never a paraphrase: the report flags points that are not verbatim job text. For each, `coveredBy` names where the CV proves it (for example `"Infosys Software Quality Engineer: Jira defects bullet"`), or `null` when the CV cannot prove it. A `null` point is a gap: never write it into the CV.
+2. For each covered point, put its exact phrase into the bullet that proves it (for example the job says "RESTful web services" and "cross-functional teams"; the bullet says "APIs" and "Product, Development, and QA teams"). Spread the job's points across bullets; several points may land in one bullet.
+3. Reword `summary` the same way, leading with the job's focus and its most important exact phrases.
+4. Any covered phrase that does not fit naturally into a bullet or the summary goes into `keySkills` (a list of exact job phrases, one skill each, no commas or numbers). The code adds them to the "Key Skills" line, after checking that each is verbatim job text, names no technology outside the profile and is not a gap.
+5. Gaps (`coveredBy: null`) never go into bullets, summary or `keySkills`.
 
 Hard rules (the code refuses any bullet that breaks them and keeps the original wording):
 - `role` is the index in `experience` of `cv/cv-content.json`; `from` is the exact original bullet text, copied character for character. One rewrite per original bullet.
@@ -38,12 +40,16 @@ Shape:
   "bullets": [
     { "role": 2, "from": "<exact original bullet>", "text": "<same facts, job's words>" }
   ],
+  "keySkills": ["contract tests", "release gates"],
   "jdPoints": [
-    { "point": "Experience testing RESTful web services", "coveredBy": "Infosys Software Quality Engineer: Postman API bullet" },
-    { "point": "AWS experience", "coveredBy": null }
+    { "point": "RESTful web services", "coveredBy": "Infosys Software Quality Engineer: Postman API bullet" },
+    { "point": "contract tests", "coveredBy": "keySkills (API chaining bullet shows it)" },
+    { "point": "AWS", "coveredBy": null }
   ]
 }
 ```
 
 ## 4. Check
-After `npm run tailor` (or `npm run prepare-apps`), read the "Rewritten for this job" section of `output/applications/<id>/report.md`. If a rewrite was refused, fix that bullet once following the reason and re-run; otherwise leave the original wording.
+After `npm run tailor` (or `npm run prepare-apps`), read the "Rewritten for this job" section of `output/applications/<id>/report.md` (the tailor command also prints `Exact JD wording: X/Y`).
+- "Exact JD wording" must be 100%. For each phrase listed as "Not yet word for word", add it to a bullet or `keySkills`; for each "Not copied exactly", copy the phrase from the job text. Re-run until it reads 100%.
+- If a rewrite or key skill was refused, fix it following the reason and re-run. If it cannot be fixed without breaking a rule, mark that point `coveredBy: null` (it is not something the CV can claim) rather than bending the rule.

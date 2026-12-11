@@ -15,7 +15,7 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function checkCv(original, tailored, { job = null, profile = null } = {}) {
   // The job's vetted rewrite (summary and bullets in the job's language) is the baseline; anything else
   // that differs from the master CV is a violation.
-  const master = require('../tailoring/rewrite').rewrittenMaster(original, job, profile).cv;
+  const { cv: master, vetted } = require('../tailoring/rewrite').rewrittenMaster(original, job, profile);
   const { KEY_SKILLS_LABEL, HEADLINE_SEP } = require('../tailoring/tailor');
   const { cleanTitle, safePhrase, word, jobKeywords } = require('../tailoring/keywords');
   const v = [];
@@ -30,7 +30,7 @@ function checkCv(original, tailored, { job = null, profile = null } = {}) {
   if (key) {
     const corpus = profile ? profileText(profile) : '';
     const desc = job ? String(job.description || '') : '';
-    const backed = new Set(jobKeywords(desc, corpus).supported.map((k) => k.toLowerCase()));
+    const backed = new Set([...jobKeywords(desc, corpus).supported, ...vetted.accepted.keySkills].map((k) => k.toLowerCase()));
     key.text.replace(/^:\s*/, '').split(/,\s*/).filter(Boolean).forEach((p) => {
       if (!job || !profile) v.push(`"${KEY_SKILLS_LABEL}" line is only allowed when tailoring for a job`);
       else if (!word(p).test(desc)) v.push(`"${KEY_SKILLS_LABEL}": "${p}" is not wording from the job description`);

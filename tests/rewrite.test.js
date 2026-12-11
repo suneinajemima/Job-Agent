@@ -78,3 +78,42 @@ test('rewrite: a hand-edited bullet that skipped the vetting is still caught by 
   tailored.experience[R].bullets[i] = API_REWORDED.replace('50+', '90+');
   assert.ok(checkCv(master, tailored, { job, profile }).some((m) => /reworded/.test(m)));
 });
+
+// Exact JD wording (user, 2026-12-12)
+const { exactCoverage } = require('../src/tailoring/rewrite');
+const jdJob = (cvRewrite) => ({ ...baseJob, description: `${baseJob.description}\nBuild contract tests for the SDK.\nTest RESTful web services.\nExperience with Temporal workflows.`, cvRewrite });
+
+test('exact wording: vetted keySkills phrases from the JD go into the Key Skills line and pass the check', () => {
+  const job = jdJob({ keySkills: ['RESTful web services'], jdPoints: [{ point: 'RESTful web services', coveredBy: 'Postman API bullet' }] });
+  const tailored = tailorCv(master, scoreJob(job, profile).wanted, { job, profile });
+  assert.match(tailored.skills[0].text, /RESTful web services/);
+  assert.deepEqual(checkCv(master, tailored, { job, profile }), []);
+  const v = require('../src/tailoring/rewrite').rewrittenMaster(master, job, profile).vetted;
+  assert.deepEqual(exactCoverage(tailored, v).missing, []);
+});
+
+test('exact wording: keySkills that are not JD text, gaps, unknown tools or contain numbers are refused', () => {
+  const job = jdJob({
+    keySkills: ['REST web services testing', 'Temporal workflows', 'Kafka', '5 years', 'contract tests'],
+    jdPoints: [{ point: 'Temporal workflows', coveredBy: null }],
+  });
+  const v = vetRewrite(master, job.cvRewrite, profile, job.description);
+  assert.deepEqual(v.accepted.keySkills, ['contract tests']);
+  assert.equal(v.rejected.length, 4);
+});
+
+test('exact wording: coverage lists covered points the CV does not say word for word, and points not copied from the JD', () => {
+  const job = jdJob({ jdPoints: [
+    { point: 'contract tests', coveredBy: 'framework bullet' },
+    { point: 'Playwright', coveredBy: 'skills' },
+    { point: 'Strong skills in automated web checks', coveredBy: 'skills' },
+    { point: 'Temporal workflows', coveredBy: null },
+  ] });
+  const tailored = tailorCv(master, scoreJob(job, profile).wanted, { job, profile });
+  const v = require('../src/tailoring/rewrite').rewrittenMaster(master, job, profile).vetted;
+  const c = exactCoverage(tailored, v);
+  assert.equal(c.total, 3);
+  assert.ok(c.present.includes('Playwright'));
+  assert.ok(c.missing.includes('contract tests'));
+  assert.deepEqual(c.notExact, ['Strong skills in automated web checks']);
+});

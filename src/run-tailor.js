@@ -14,10 +14,10 @@ const { convertToPdf } = require('./tailoring/pdf');
 const { coverLetterFileName } = require('./tailoring/cover-letter');
 const { jobKeywords, keywordCoverage } = require('./tailoring/keywords');
 const { profileText } = require('./scoring/score');
-const { rewrittenMaster } = require('./tailoring/rewrite');
+const { rewrittenMaster, exactCoverage } = require('./tailoring/rewrite');
 
 /** report.md section: which bullets were reworded for this job, which were refused, and the JD points covered. */
-function rewriteSection(job, vetted) {
+function rewriteSection(job, vetted, exact) {
   if (!job.cvRewrite) return ['### Rewritten for this job', '- No rewrite yet: the CV uses the master wording (reordered). /tailor writes one after reading the full description.', ''];
   const a = vetted.accepted;
   const covered = vetted.jdPoints.filter((p) => p.coveredBy);
@@ -26,6 +26,12 @@ function rewriteSection(job, vetted) {
     '### Rewritten for this job',
     `- Summary: ${a.summary ? 'reworded in the language of the job' : 'master wording'}`,
     `- Bullets reworded: ${a.bullets.length}`,
+    `- Key Skills phrases copied from the job description: ${a.keySkills.length ? a.keySkills.join(', ') : 'none'}`,
+    ...(exact.total ? [
+      `- Exact JD wording: ${exact.present.length} of ${exact.total} skills you have appear word for word in the CV (${Math.round((100 * exact.present.length) / exact.total)}%, target 100%)`,
+      ...(exact.missing.length ? [`  - Not yet word for word: ${exact.missing.join('; ')}`] : []),
+      ...(exact.notExact.length ? [`  - Not copied exactly from the job description (fix the jdPoint): ${exact.notExact.join('; ')}`] : []),
+    ] : []),
     ...(vetted.rejected.length
       ? ['- Rewrites refused (original wording kept):', ...vetted.rejected.map((r) => `  - ${r.what}: ${r.problems.join('; ')}`)]
       : ['- Rewrites refused: none']),
@@ -77,6 +83,7 @@ function run(jobFile) {
   const result = scoreJob(job, profile);
   const tailored = tailorCv(master, result.wanted, { job, profile });
   const { vetted } = rewrittenMaster(master, job, profile);
+  const exact = exactCoverage(tailored, vetted);
   const keywords = jobKeywords(job.description, profileText(profile));
   const coverage = keywordCoverage(tailored, keywords.supported);
   const letter = coverLetter(profile, job, result);
@@ -151,7 +158,7 @@ function run(jobFile) {
     `- Job keywords you do not have (never added): ${keywords.unsupported.length ? keywords.unsupported.join(', ') : 'none'}`,
     '- Format: single column, standard headings, contact details in the body, real text in .docx and .pdf (upload the .docx unless the site asks for PDF)',
     '',
-    ...rewriteSection(job, vetted),
+    ...rewriteSection(job, vetted, exact),
     '### Faithfulness check: passed',
     `- CV is the master CV ${vetted.accepted.bullets.length || vetted.accepted.summary ? 'with checked job-language rewording (same facts, same numbers, technologies only where that role used them), ' : ''}reordered, with the job title as headline and a Key Skills line of job wording the profile supports (no number, date, employer or past job title changed)`,
     '- Cover letter, email and LinkedIn note mention only technologies and numbers found in the profile', '',
@@ -182,8 +189,9 @@ function run(jobFile) {
     if (pdf.ok) console.log(`PDF cover letter written (${pdf.via}): ${pdf.pdf}`);
     else console.log(`WARNING: could not convert the cover letter to PDF.\n  ${pdf.errors.join('\n  ')}`);
   }
+  if (exact.total) console.log(`Exact JD wording: ${exact.present.length}/${exact.total}${exact.missing.length ? ` (not yet word for word: ${exact.missing.join('; ')})` : ''}`);
   console.log(`Match score ${result.score}/100. Files written to ${dir}`);
-  return { blocked, problems, result, tailored, letter, email, note, dir, recruiters, rewrite: vetted };
+  return { blocked, problems, result, tailored, letter, email, note, dir, recruiters, rewrite: vetted, exact };
 }
 
 if (require.main === module) {

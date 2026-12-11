@@ -43,7 +43,8 @@ const HEADLINE_SEP = ' — ';
 function tailorCv(master, wanted, { job = null, profile = null } = {}) {
   // JD-aligned rewording (job.cvRewrite), vetted bullet by bullet; rejected rewrites keep the original wording.
   const { rewrittenMaster } = require('./rewrite');
-  const cv = tailorOrder(rewrittenMaster(master, job, profile).cv, wanted);
+  const { cv: base, vetted } = rewrittenMaster(master, job, profile);
+  const cv = tailorOrder(base, wanted);
   if (!job) return cv;
   const { jobKeywords, cvText, cleanTitle, word } = require('./keywords');
   const { profileText } = require('../scoring/score');
@@ -56,7 +57,11 @@ function tailorCv(master, wanted, { job = null, profile = null } = {}) {
   }
   if (profile) {
     const already = cvText(cv);
-    const add = jobKeywords(job.description, profileText(profile)).supported.filter((k) => !word(k).test(already));
+    // Job wording the CV does not say yet: detected keywords, then Claude's vetted exact JD phrases (cvRewrite.keySkills).
+    const add = [];
+    [...jobKeywords(job.description, profileText(profile)).supported, ...vetted.accepted.keySkills].forEach((k) => {
+      if (!word(k).test(already) && !add.some((a) => a.toLowerCase() === k.toLowerCase())) add.push(k);
+    });
     if (add.length) cv.skills.unshift({ label: KEY_SKILLS_LABEL, text: `: ${add.join(', ')}` });
   }
   return cv;
