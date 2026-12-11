@@ -7,12 +7,15 @@ const same = (a, b) => JSON.stringify(sorted(a)) === JSON.stringify(sorted(b));
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /**
- * A tailored CV may only be a reordering of the master CV, with two job-targeting exceptions when
- * { job, profile } is given: the headline may lead with the job's title, and one "Key Skills" line may
+ * A tailored CV may only be a reordering of the master CV, with three job-targeting exceptions when
+ * { job, profile } is given: the job's vetted cvRewrite (src/tailoring/rewrite.js) rewords the summary and bullets, the headline may lead with the job's title, and one "Key Skills" line may
  * repeat phrases from the job description whose technologies are all in the profile.
  * Returns a list of violations.
  */
-function checkCv(master, tailored, { job = null, profile = null } = {}) {
+function checkCv(original, tailored, { job = null, profile = null } = {}) {
+  // The job's vetted rewrite (summary and bullets in the job's language) is the baseline; anything else
+  // that differs from the master CV is a violation.
+  const master = require('../tailoring/rewrite').rewrittenMaster(original, job, profile).cv;
   const { KEY_SKILLS_LABEL, HEADLINE_SEP } = require('../tailoring/tailor');
   const { cleanTitle, safePhrase, word, jobKeywords } = require('../tailoring/keywords');
   const v = [];

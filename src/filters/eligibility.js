@@ -44,6 +44,8 @@ const ONSITE = [/\bhybrid\b/, /\bon[\s-]?site\b/, /\bin[\s-]?office\b/, /\boffic
 const NEGATED_ONSITE = /\b(no|not|without|never)\s+(a\s+)?(hybrid|on[\s-]?site|in[\s-]?office|office)\b/g;
 const REMOTE_SIGNAL = [/\bremote\b/, /\bwork from home\b/, /\bhome[\s-]based\b/, /\bwfh\b/, /\bfully distributed\b/, /\bdistributed team\b/, /\banywhere\b/];
 
+const { checkTestingRole } = require('./role');
+
 const TITLE_MATCH = [
   /\bqa\b/, /\bq\.a\.\b/, /\bquality (assurance|engineer|analyst|professional|engineering)\b/,
   /\btest(er|ers|ing)?\b/, /\bsdet\b/, /\bautomation (engineer|tester|qa|specialist|developer)\b/,
@@ -214,6 +216,7 @@ function evaluateJob(job, rules = {}, now = new Date()) {
   const text = norm(`${job.title} ${job.location} ${job.description}`);
   const outcomes = [
     checkTitle(job, reasons),
+    checkTestingRole(job, reasons),
     checkRemote(job, text, reasons),
     checkRegionWithExtras(job, text, reasons, rules),
     checkFreshness(job, rules, now, reasons),

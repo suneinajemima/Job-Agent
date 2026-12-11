@@ -43,6 +43,14 @@ const TECH_TERMS = [
   'Jira', 'Jenkins', 'Docker', 'Kubernetes', 'AWS', 'Azure', 'GCP', 'Linux', 'Unix', 'JMeter', 'Gatling', 'k6',
   'Maven', 'Gradle', 'DeepEval', 'MCP', 'Ruby', 'Kotlin', 'Swift', 'Terraform', 'Ansible', 'Robot Framework',
   'Tosca', 'SoapUI', 'SOAP UI', 'ReadyAPI', 'Ready API',
+  // Added 2026-12-11 for JD-language rewrites: more tools a job may name, so a rewrite cannot slip one in.
+  'WebdriverIO', 'Puppeteer', 'Jest', 'Mocha', 'Chai', 'Vitest', 'Karate', 'Pact', 'Allure', 'TestRail', 'Zephyr',
+  'qTest', 'BrowserStack', 'Sauce Labs', 'LambdaTest', 'Espresso', 'XCUITest', 'Detox', 'LoadRunner', 'Locust',
+  'Burp Suite', 'OWASP ZAP', 'CircleCI', 'Travis CI', 'Azure DevOps', 'Bitbucket', 'Bamboo', 'TeamCity', 'Helm',
+  'OpenShift', 'Kafka', 'RabbitMQ', 'GraphQL', 'gRPC', 'MongoDB', 'PostgreSQL', 'Oracle', 'Redis', 'Elasticsearch',
+  'Snowflake', 'ReactJS', 'React.js', 'Angular', 'Vue.js', 'Node.js', 'C#', '.NET', 'Golang', 'PHP', 'Scala',
+  'Splunk', 'Datadog', 'Grafana', 'Prometheus', 'New Relic', 'Kibana', 'LangChain', 'LangSmith', 'Ragas',
+  'Promptfoo', 'TensorFlow', 'PyTorch', 'Hugging Face',
 ];
 
 module.exports = { CONCEPTS, TECH_TERMS };
