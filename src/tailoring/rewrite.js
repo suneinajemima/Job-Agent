@@ -6,8 +6,14 @@
 //   "cvRewrite": {
 //     "summary": "<new summary>",                                  (optional)
 //     "bullets": [{ "role": 0, "from": "<exact master bullet>", "text": "<reworded bullet>" }],
-//     "jdPoints": [{ "point": "<JD requirement>", "coveredBy": "<where the CV shows it>" | null }]
+//     "keySkills": ["<exact JD phrase>", ...],                     (optional, added to the Key Skills line)
+//     "jdPoints": [{ "point": "<exact JD phrase>", "coveredBy": "<where the CV shows it>" | null }]
 //   }
+//
+// Exact wording (user, 2026-12-12): every JD skill the candidate has must appear in the CV in the JD's own
+// words. Each jdPoint's "point" is copied verbatim from the JD; exactCoverage() reports which covered points
+// the tailored CV does not yet say word for word. keySkills phrases are verbatim JD text, name no technology
+// outside the profile, and are never a gap.
 //
 // This module checks every rewrite against the master CV and only uses the ones that pass. A rewrite may
 // change wording, never facts:
@@ -74,10 +80,13 @@ function summaryProblems(master, text, profile) {
  * Splits a job's cvRewrite into the parts that are safe to use and the parts that are not.
  * Returns { accepted: { summary?, bullets: [] }, rejected: [{ what, problems }], jdPoints }.
  */
-function vetRewrite(master, rewrite, profile) {
-  const out = { accepted: { bullets: [] }, rejected: [], jdPoints: [] };
+function vetRewrite(master, rewrite, profile, description = '') {
+  const out = { accepted: { bullets: [], keySkills: [] }, rejected: [], jdPoints: [] };
   if (!rewrite || typeof rewrite !== 'object') return out;
-  out.jdPoints = Array.isArray(rewrite.jdPoints) ? rewrite.jdPoints.filter((x) => x && x.point) : [];
+  const desc = flat(description);
+  out.jdPoints = (Array.isArray(rewrite.jdPoints) ? rewrite.jdPoints : []).filter((x) => x && x.point)
+    .map((x) => ({ ...x, point: String(x.point).trim(), exact: desc.includes(flat(x.point)) }));
+  out.accepted.keySkills = vetKeySkills(rewrite.keySkills, out, profile, description);
 
   if (rewrite.summary) {
     const problems = summaryProblems(master, String(rewrite.summary), profile);
@@ -102,6 +111,51 @@ function vetRewrite(master, rewrite, profile) {
   return out;
 }
 
+const flat = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+/** Exact JD phrases for the Key Skills line. Refused ones go to out.rejected. */
+function vetKeySkills(list, out, profile, description) {
+  if (!Array.isArray(list)) return [];
+  const { safePhrase, jobKeywords } = require('./keywords');
+  const { profileText } = require('../scoring/score');
+  const corpus = profileText(profile);
+  const desc = flat(description);
+  const unsupported = new Set(jobKeywords(description, corpus).unsupported.map(flat));
+  const gaps = new Set(out.jdPoints.filter((p) => !p.coveredBy).map((p) => flat(p.point)));
+  const seen = new Set();
+  return list.map((p) => String(p || '').replace(/\s+/g, ' ').trim()).filter((p) => {
+    const problems = [];
+    if (!p) return false;
+    if (!desc.includes(flat(p))) problems.push('is not word-for-word text from the job description');
+    if (/,/.test(p)) problems.push('contains a comma (give one skill per entry)');
+    if (/\d/.test(p)) problems.push('contains a number');
+    if (p.length > 60) problems.push('is longer than 60 characters (use the short skill phrase)');
+    if (!safePhrase(p, corpus)) problems.push('names a technology that is not in the profile');
+    if (unsupported.has(flat(p)) || gaps.has(flat(p))) problems.push('is a gap: the profile does not show it');
+    if (seen.has(flat(p))) return false;
+    if (problems.length) { out.rejected.push({ what: `key skill "${p}"`, problems }); return false; }
+    seen.add(flat(p));
+    return true;
+  });
+}
+
+/**
+ * Which covered JD points the CV says word for word. Target: all of them.
+ * Returns { total, present: [point], missing: [point], notExact: [point] (point is not verbatim JD text) }.
+ */
+function exactCoverage(cv, vetted) {
+  const { cvText } = require('./keywords');
+  const text = flat(cvText(cv));
+  const covered = (vetted.jdPoints || []).filter((p) => p.coveredBy);
+  const present = covered.filter((p) => text.includes(flat(p.point))).map((p) => p.point);
+  return {
+    total: covered.length,
+    present,
+    missing: covered.filter((p) => !present.includes(p.point)).map((p) => p.point),
+    notExact: covered.filter((p) => !p.exact).map((p) => p.point),
+  };
+}
+
 /** The master CV with the accepted rewrites applied in place (same roles, same number of bullets). */
 function applyRewrite(master, accepted) {
   const cv = JSON.parse(JSON.stringify(master));
@@ -117,8 +171,8 @@ function applyRewrite(master, accepted) {
 /** The master CV as the job's vetted rewrite changes it. Used by tailoring and by the faithfulness check alike. */
 function rewrittenMaster(master, job, profile) {
   if (!job || !job.cvRewrite || !profile) return { cv: master, vetted: vetRewrite(master, null, profile) };
-  const vetted = vetRewrite(master, job.cvRewrite, profile);
+  const vetted = vetRewrite(master, job.cvRewrite, profile, job.description);
   return { cv: applyRewrite(master, vetted.accepted), vetted };
 }
 
-module.exports = { vetRewrite, applyRewrite, rewrittenMaster, bulletProblems, LEADERSHIP };
+module.exports = { vetRewrite, applyRewrite, rewrittenMaster, exactCoverage, bulletProblems, LEADERSHIP };
