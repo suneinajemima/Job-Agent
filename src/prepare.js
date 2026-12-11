@@ -12,6 +12,7 @@ const { scoreJob } = require('./scoring/score');
 const { currentResults } = require('./current-results');
 const { packagePdfs } = require('./tailoring/cover-letter');
 const { jobKeys, seenSetOf } = require('./digest');
+const { checkTestingRole } = require('./filters/role');
 
 const ROOT = path.resolve(__dirname, '..');
 const today = () => new Date().toISOString().slice(0, 10);
@@ -45,6 +46,7 @@ function selectJobs(candidates, { profile, alreadyTailored = new Set(), alreadyS
   const seen = new Set();
   return candidates
     .filter((j) => j && j.id && j.description && !alreadyTailored.has(j.id))
+    .filter((j) => checkTestingRole(j, []) === 'pass') // not a software testing job (description, or Claude's roleCheck)
     .filter((j) => !jobKeys(j).some((k) => alreadySent.has(k))) // already in an earlier report email
     .filter((j) => { const k = `${j.company}|${j.title}`.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
     .map((j) => ({ job: j, score: scoreJob(j, profile).score }))

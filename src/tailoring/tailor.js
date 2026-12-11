@@ -31,16 +31,19 @@ const KEY_SKILLS_LABEL = 'Key Skills';
 const HEADLINE_SEP = ' — ';
 
 /**
- * Reorders (never rewrites): skill lines, items inside each line, and bullets inside each role,
- * most relevant first. Wording, numbers, dates and layout are untouched.
+ * Reorders skill lines, items inside each line, and bullets inside each role, most relevant first.
+ * With a job that carries a vetted cvRewrite, the summary and bullets use the job's language first
+ * (src/tailoring/rewrite.js); numbers, technologies per role, dates and layout are untouched.
  * With { job, profile } it also targets the job for ATS screening:
  *   - headline: the job's exact title, then the master headline keywords (reordered);
  *   - a "Key Skills" line first, with the job's own wording for skills the profile already proves
  *     and the CV does not yet say word for word.
- * Past job titles, employers, dates, bullets and numbers are never changed.
+ * Past job titles, employers, dates and numbers are never changed.
  */
 function tailorCv(master, wanted, { job = null, profile = null } = {}) {
-  const cv = tailorOrder(master, wanted);
+  // JD-aligned rewording (job.cvRewrite), vetted bullet by bullet; rejected rewrites keep the original wording.
+  const { rewrittenMaster } = require('./rewrite');
+  const cv = tailorOrder(rewrittenMaster(master, job, profile).cv, wanted);
   if (!job) return cv;
   const { jobKeywords, cvText, cleanTitle, word } = require('./keywords');
   const { profileText } = require('../scoring/score');

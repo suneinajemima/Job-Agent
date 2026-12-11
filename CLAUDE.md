@@ -2,12 +2,13 @@
 
 ## Source of truth (never invent, never overwrite)
 - `data/candidate-profile.json` is the only source for anything said about the candidate.
-- `cv/cv-content.json` is the master CV text. Tailoring may only REORDER it (see `src/tailoring/tailor.js`), with two ATS exceptions the user asked for on 2026-11-30: the headline leads with the job's exact title, and a "Key Skills" line repeats the job description's own wording for skills the profile already proves (`src/tailoring/keywords.js`). Past job titles, employers, dates, bullets and numbers never change.
+- `cv/cv-content.json` is the master CV text. Tailoring reorders it (see `src/tailoring/tailor.js`), with ATS exceptions the user asked for: the headline leads with the job's exact title and a "Key Skills" line repeats the job description's own wording for skills the profile already proves (2026-11-30, `src/tailoring/keywords.js`); and the summary and bullets may be reworded in the job description's language (2026-12-11, `cvRewrite` in the job file, vetted by `src/tailoring/rewrite.js`, procedure in `.claude/skills/tailor/jd-rewrite.md`). A reworded bullet keeps the same facts: same numbers, only tools that role used, no new skill or management claim. Past job titles, employers, dates and numbers never change.
 - A hook blocks edits to these two files. Do not work around it: tell the user and let them edit or unlock.
 - Never claim a skill, tool, number, employer or date that is not in the profile (gaps such as Cucumber, AWS, Linux, SOAP, Python stay unclaimed).
 - Salary: never fill it in. Leave it for the user.
 
 ## Job rules
+- Software testing roles only (QA, SDET, test automation, AI/LLM evaluation of software). Read the job description: drop manufacturing/lab/clinical quality, call-centre QA, pen-testing, data annotation and roles where testing is a side duty (`src/filters/role.js`, or `roleCheck` in the job file; user, 2026-12-11).
 - Remote only. Open to candidates working from anywhere. Do NOT put the UAE in search queries.
 - Reject jobs limited to one country or region that excludes the UAE, hybrid or on-site, internships.
 - Exception (user, 2026-11-29): remote jobs limited to India are also tried. They pass with a note (`config/rules.json` eligibility.regionPass). Never claim Indian work authorisation or an Indian address; the profile says UAE-based.
@@ -20,6 +21,7 @@
 - The daily digest (`/daily-digest`, 9:00 AM via Windows Task Scheduler) may email the job list to the candidate's own address (`contact.email` in the profile) and to no one else.
 - No bots, scrapers or stealth browsing on LinkedIn, Indeed, Naukri or Glassdoor. No CAPTCHA bypass.
 - Use official feeds, the Indeed and ZipRecruiter connectors, web search results, and pages the user pastes or opens.
+- Playwright MCP (`.mcp.json`, user, 2026-12-11) may read job description pages on company careers sites, ATS boards and feed sites, read-only. `.claude/hooks/guard-browser.js` blocks LinkedIn, Indeed, Naukri and Glassdoor pages and any typing, form filling or uploads.
 - Every feed has limits and terms in `config/sources.json`. Respect them, credit the source and link back. Never retry past a cap.
 - We Work Remotely: RSS feed only (enabled by the user on 2026-11-29). Himalayas jobs must never be passed to other job boards.
 - Web search (Google-indexed results) may find jobs on any site, including LinkedIn posts, Naukri Gulf, Instahyre, Wellfound, Jobgether, Bayt, GulfTalent, Dice, Glassdoor and FlexJobs. Use the search results only, and do not fetch or crawl LinkedIn, Indeed, Naukri or Glassdoor pages. Give the user the links to open.

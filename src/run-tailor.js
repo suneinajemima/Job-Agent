@@ -1,6 +1,6 @@
 'use strict';
 // Usage: node src/run-tailor.js data/jobs/<job>.json
-// Scores the job, tailors the CV (reorder only), drafts the cover letter / email / LinkedIn note,
+// Scores the job, tailors the CV (vetted job-language rewording from job.cvRewrite, then reorder), drafts the cover letter / email / LinkedIn note,
 // runs the faithfulness check, and writes everything to output/applications/<job id>/.
 const fs = require('node:fs');
 const path = require('node:path');
@@ -14,6 +14,29 @@ const { convertToPdf } = require('./tailoring/pdf');
 const { coverLetterFileName } = require('./tailoring/cover-letter');
 const { jobKeywords, keywordCoverage } = require('./tailoring/keywords');
 const { profileText } = require('./scoring/score');
+const { rewrittenMaster } = require('./tailoring/rewrite');
+
+/** report.md section: which bullets were reworded for this job, which were refused, and the JD points covered. */
+function rewriteSection(job, vetted) {
+  if (!job.cvRewrite) return ['### Rewritten for this job', '- No rewrite yet: the CV uses the master wording (reordered). /tailor writes one after reading the full description.', ''];
+  const a = vetted.accepted;
+  const covered = vetted.jdPoints.filter((p) => p.coveredBy);
+  const gaps = vetted.jdPoints.filter((p) => !p.coveredBy);
+  return [
+    '### Rewritten for this job',
+    `- Summary: ${a.summary ? 'reworded in the language of the job' : 'master wording'}`,
+    `- Bullets reworded: ${a.bullets.length}`,
+    ...(vetted.rejected.length
+      ? ['- Rewrites refused (original wording kept):', ...vetted.rejected.map((r) => `  - ${r.what}: ${r.problems.join('; ')}`)]
+      : ['- Rewrites refused: none']),
+    ...(vetted.jdPoints.length ? [
+      `- Job description points answered by the CV: ${covered.length} of ${vetted.jdPoints.length}`,
+      ...covered.map((p) => `  - ${p.point} -> ${p.coveredBy}`),
+      ...(gaps.length ? ['- Job description points the CV cannot claim (left out on purpose):', ...gaps.map((p) => `  - ${p.point}`)] : []),
+    ] : []),
+    '',
+  ];
+}
 
 const emailFileName = (address) => `${String(address).toLowerCase().replace(/[^a-z0-9@._-]/g, '_')}.md`;
 /** "Acme Corp (partners)" -> "Suneina-Jemima-Cheeran-CV-Acme-Corp-partners.docx" */
@@ -53,6 +76,7 @@ function run(jobFile) {
 
   const result = scoreJob(job, profile);
   const tailored = tailorCv(master, result.wanted, { job, profile });
+  const { vetted } = rewrittenMaster(master, job, profile);
   const keywords = jobKeywords(job.description, profileText(profile));
   const coverage = keywordCoverage(tailored, keywords.supported);
   const letter = coverLetter(profile, job, result);
@@ -127,8 +151,9 @@ function run(jobFile) {
     `- Job keywords you do not have (never added): ${keywords.unsupported.length ? keywords.unsupported.join(', ') : 'none'}`,
     '- Format: single column, standard headings, contact details in the body, real text in .docx and .pdf (upload the .docx unless the site asks for PDF)',
     '',
+    ...rewriteSection(job, vetted),
     '### Faithfulness check: passed',
-    '- CV is the master CV reordered, with the job title as headline and a Key Skills line of job wording the profile supports (no bullet, number, date, employer or past job title changed)',
+    `- CV is the master CV ${vetted.accepted.bullets.length || vetted.accepted.summary ? 'with checked job-language rewording (same facts, same numbers, technologies only where that role used them), ' : ''}reordered, with the job title as headline and a Key Skills line of job wording the profile supports (no number, date, employer or past job title changed)`,
     '- Cover letter, email and LinkedIn note mention only technologies and numbers found in the profile', '',
   ].join('\n'));
 
@@ -158,7 +183,7 @@ function run(jobFile) {
     else console.log(`WARNING: could not convert the cover letter to PDF.\n  ${pdf.errors.join('\n  ')}`);
   }
   console.log(`Match score ${result.score}/100. Files written to ${dir}`);
-  return { blocked, problems, result, tailored, letter, email, note, dir, recruiters };
+  return { blocked, problems, result, tailored, letter, email, note, dir, recruiters, rewrite: vetted };
 }
 
 if (require.main === module) {

@@ -13,9 +13,24 @@
       {
         "matcher": "Write|Edit",
         "hooks": [
-          { "type": "command", "command": "node .claude/hooks/guard-source-of-truth.js" }
+          {
+            "type": "command",
+            "command": "node .claude/hooks/guard-source-of-truth.js"
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__playwright__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/hooks/guard-browser.js"
+          }
         ]
       }
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "playwright"
+  ]
 }
