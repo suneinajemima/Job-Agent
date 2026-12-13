@@ -1,0 +1,1 @@
+Hi [Name], I have applied for the Principal QA Engineer, GenAI Testing role at State Street. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Happy to share my CV. Thanks, Suneina

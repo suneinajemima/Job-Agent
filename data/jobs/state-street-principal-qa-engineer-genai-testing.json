@@ -1,0 +1,32 @@
+{
+  "id": "state-street-principal-qa-engineer-genai-testing",
+  "source": "web-search",
+  "sourceName": "Web search (remotefront.com, talent.com mirrors of State Street careers page)",
+  "title": "Principal QA Engineer, GenAI Testing",
+  "company": "State Street",
+  "url": "https://www.remotefront.com/remote-jobs/state-street-principal-qa-engineer-genai-testing-manager-mx2sy",
+  "location": "Remote / mixed signal - one mirror lists it as fully remote, another shows it based in Hyderabad, India",
+  "postedAt": null,
+  "description": "Principal/Manager-level QA role at State Street. Looking for Software QA testers with 8+ years of experience specializing in LLM (Large Language Model) testing and Agents testing. Hands-on experience in LLM testing and Agents testing highly preferred.\n(Found via web search; one mirror (remotefront.com) describes this as fully remote, another (talent.com, India edition) shows a Hyderabad, Telangana base, so the location signal is mixed/unclear. The State Street careers page itself was not fetched in this run (also not on the disallowed-fetch list, but no direct posting link was found to confirm). Description built from search snippets only - treat as unconfirmed until the user opens the listing.)",
+  "attribution": "Found via web search; mirrored on remotefront.com and talent.com, apparently sourced from the State Street careers page.",
+  "eligibilityNotes": [
+    "note: mixed signals - one mirror says fully remote, another ties it to a Hyderabad, India base. Could not confirm whether non-India remote candidates are eligible."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Preeti Karnani",
+      "title": "Talent Acquisition Transformation & Enablement, State Street (Bengaluru)",
+      "profileUrl": "https://www.linkedin.com/in/preeti-karnani-31a50221/",
+      "foundVia": "web search: site:linkedin.com/in \"State Street\" \"GenAI\" OR \"quality assurance\" recruiter talent acquisition"
+    },
+    {
+      "name": "Neha Srivastava",
+      "title": "Talent Acquisition Partner, Technical, State Street (Dublin)",
+      "profileUrl": "https://ie.linkedin.com/in/neha-srivastava-8112935",
+      "foundVia": "web search: site:linkedin.com/in \"State Street\" \"GenAI\" OR \"quality assurance\" recruiter talent acquisition"
+    }
+  ],
+  "queuedOn": "2026-12-04"
+}

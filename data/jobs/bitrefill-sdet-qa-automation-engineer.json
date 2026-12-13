@@ -1,0 +1,19 @@
+{
+  "id": "bitrefill-sdet-qa-automation-engineer",
+  "source": "web search",
+  "sourceName": "Web search (Google-indexed results)",
+  "title": "SDET / QA Automation Engineer",
+  "company": "Bitrefill",
+  "url": "https://cryptojobslist.com/jobs/qa-test-automation-engineer-at-bitrefill",
+  "location": "Remote (Global, EU/LATAM overlap mentioned in one listing)",
+  "postedAt": null,
+  "description": "Bitrefill (lets people spend crypto on everyday needs worldwide, remote-first company) is hiring an SDET/QA Automation Engineer; the QA team is shifting from manual testing toward automated, AI-augmented workflows. Responsibilities per search snippets: build and maintain E2E automation with Playwright/Maestro, CI/CD integration, regression suites. Requirements: proven experience in product, development or test automation; comfort with JavaScript/TypeScript; mobile test automation experience or genuine interest (Maestro, Appium, Detox or similar); API testing experience; familiarity with CI/CD concepts. Full description was not read (only Google web-search snippets from cryptojobslist.com, crypto-careers.com and an X/Twitter post); open the link to confirm whether the 'EU/LATAM overlap' wording excludes UAE hours before applying.",
+  "attribution": "Source: web search (cryptojobslist.com / crypto-careers.com listings for Bitrefill)",
+  "eligibilityNotes": [
+    "uncertain: one listing says 'Remote (Global, EU/LATAM overlap)' - mixed signal between worldwide and a timezone-overlap restriction; verify before applying whether UAE hours are workable."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": "2026-12-08"
+}

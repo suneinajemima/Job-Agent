@@ -117,14 +117,3 @@ test('exact wording: coverage lists covered points the CV does not say word for 
   assert.ok(c.missing.includes('contract tests'));
   assert.deepEqual(c.notExact, ['Strong skills in automated web checks']);
 });
-
-test('jdStatus: an alert snippet or blocked page is "jd-not-read"; a full description without a rewrite is "no-rewrite"', () => {
-  const { jdStatus } = require('../src/tailoring/rewrite');
-  const snippet = 'QA Automation Engineer at JoVE. Remote (fully remote). Found in a JobLeads alert. The full description was not read; open the link.';
-  assert.equal(jdStatus({ description: snippet }), 'jd-not-read');
-  assert.equal(jdStatus({ description: 'Remote QA role. Playwright.' }), 'jd-not-read');
-  assert.equal(jdStatus({}), 'jd-not-read');
-  const full = 'We are looking for a QA Automation Engineer to build Playwright tests. '.repeat(15);
-  assert.equal(jdStatus({ description: full }), 'no-rewrite');
-  assert.equal(jdStatus({ description: snippet, cvRewrite: { bullets: [] } }), 'rewritten');
-});

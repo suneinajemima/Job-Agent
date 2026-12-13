@@ -1,0 +1,1 @@
+Hi [Name], I have applied for the SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sa role at BrowserStack. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Happy to share my CV. Thanks, Suneina

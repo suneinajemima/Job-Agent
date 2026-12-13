@@ -1,0 +1,95 @@
+[
+  {
+    "jobId": "akiyam-solutions-qa-tester",
+    "title": "QA Tester",
+    "company": "Akiyam Solutions Private Limited",
+    "url": "https://www.naukri.com/jd/job-listings-qa-tester-akiyam-solutions-private-limited-remote-1-to-6-years-081226503881",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated, and the job-listing URL itself includes \"remote\" (no city) - open the link to confirm whether this is worldwide or India-only before applying."
+    ],
+    "blocked": false,
+    "score": 11,
+    "gaps": [],
+    "cvPdf": "output/applications/akiyam-solutions-qa-tester/Suneina-Jemima-Cheeran-CV-Akiyam-Solutions-Private-Limited.pdf",
+    "coverLetterPdf": "output/applications/akiyam-solutions-qa-tester/Suneina-Jemima-Cheeran-Cover-Letter-Akiyam-Solutions-Private-Limited.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "netomi-sdet-ii",
+    "title": "SDET II",
+    "company": "Netomi",
+    "url": "https://www.naukri.com/jd/job-listings-sdet-ii-netomi-remote-4-to-6-years-081226503543",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated, and the job-listing URL itself includes \"remote\" (no city) - open the link to confirm whether this is worldwide or India-only before applying."
+    ],
+    "blocked": false,
+    "score": 11,
+    "gaps": [],
+    "cvPdf": "output/applications/netomi-sdet-ii/Suneina-Jemima-Cheeran-CV-Netomi.pdf",
+    "coverLetterPdf": "output/applications/netomi-sdet-ii/Suneina-Jemima-Cheeran-Cover-Letter-Netomi.pdf",
+    "recruiters": [
+      {
+        "name": "Shubham Jain",
+        "title": "Talent Acquisition Specialist, Netomi",
+        "profileUrl": "https://in.linkedin.com/in/shubham-jain-351b4a159",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Shubham, I saw the SDET II role at Netomi. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Archana Sharma",
+        "title": "Principal Talent Acquisition Partner, Netomi",
+        "profileUrl": "https://ca.linkedin.com/in/archana-sharma-5a97738b",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Archana, I saw the SDET II role at Netomi. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "ziff-davis-qa-engineer",
+    "title": "QA Engineer",
+    "company": "Ziff Davis",
+    "url": "https://www.naukri.com/jd/job-listings-qa-engineer-ziff-davis-remote-3-to-8-years-081226503595",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated, and the job-listing URL itself includes \"remote\" (no city) - open the link to confirm whether this is worldwide or India-only before applying."
+    ],
+    "blocked": false,
+    "score": 8,
+    "gaps": [],
+    "cvPdf": "output/applications/ziff-davis-qa-engineer/Suneina-Jemima-Cheeran-CV-Ziff-Davis.pdf",
+    "coverLetterPdf": "output/applications/ziff-davis-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Ziff-Davis.pdf",
+    "recruiters": [
+      {
+        "name": "Cesar Chavez",
+        "title": "Talent Acquisition, Ziff Davis",
+        "profileUrl": "https://www.linkedin.com/in/chavez23/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Cesar, I saw the QA Engineer role at Ziff Davis. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Kaushiki K.",
+        "title": "Sr. Talent Acquisition Recruiter, Spiceworks Ziff Davis",
+        "profileUrl": "https://www.linkedin.com/in/kaushiki-k-33232020/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Kaushiki, I saw the QA Engineer role at Ziff Davis. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  }
+]

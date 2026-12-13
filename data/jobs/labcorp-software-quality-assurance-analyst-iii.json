@@ -14,6 +14,19 @@
   ],
   "confirmedStatements": [],
   "applicationAnswers": {},
-  "recruiters": [],
+  "recruiters": [
+    {
+      "name": "Aaron Boyd",
+      "title": "Technical Recruiter at Labcorp",
+      "profileUrl": "https://www.linkedin.com/in/aaron-boyd-bb53b21b5/",
+      "foundVia": "site:linkedin.com/in \"Labcorp\" \"technical recruiter\" software QA"
+    },
+    {
+      "name": "Dawn Moews-Johnson",
+      "title": "Talent Acquisition Specialist / Labs Talent Acquisition Manager at Labcorp",
+      "profileUrl": "https://www.linkedin.com/in/dawn-moews-johnson-0b031a9/",
+      "foundVia": "site:linkedin.com/in \"Labcorp\" (recruiter OR \"talent acquisition\") software"
+    }
+  ],
   "queuedOn": "2026-11-29"
 }

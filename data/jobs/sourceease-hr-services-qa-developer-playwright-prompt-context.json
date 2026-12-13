@@ -1,0 +1,27 @@
+{
+  "id": "sourceease-hr-services-qa-developer-playwright-prompt-context",
+  "source": "naukri-alert",
+  "sourceName": "Naukri job alert email",
+  "title": "QA Developer - Playwright, Prompt & Context Engineering",
+  "company": "Sourceease HR Services",
+  "url": "https://www.naukri.com/jd/job-listings-qa-developer-playwright-prompt-context-engineering-sourceease-hr-services-delhi-ncr-4-to-8-years-271126019888",
+  "location": "Remote (listing URL references Delhi NCR)",
+  "postedAt": null,
+  "description": "QA Developer-Playwright, Prompt & Context Engineering\nRemote\nExperience: 4-8 years\n(Built from the Naukri job alert email of 2026-11-30. The full job description was not available to the agent: Naukri pages are not opened. Paste the description into this file and re-run tailor for a sharper CV.)",
+  "attribution": "Source: Naukri job alert (https://www.naukri.com/jd/job-listings-qa-developer-playwright-prompt-context-engineering-sourceease-hr-services-delhi-ncr-4-to-8-years-271126019888)",
+  "eligibilityNotes": [
+    "uncertain: mixed signal - alert shows \"Remote\" but the listing URL names Delhi NCR, suggesting it may be a Delhi NCR-based hybrid/onsite role (or a staffing agency based there placing a remote role). Not confirmed since Naukri pages are not opened.",
+    "note: CV tailored from the job title only; full description not read. Strong title/skills match (Playwright, prompt and context engineering) for the candidate's GenAI QA background."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Sandesh Jaikrishan",
+      "title": "Director, Sourceease HR Services Pvt. Ltd.",
+      "profileUrl": "https://in.linkedin.com/in/sandesh-jaikrishan-6814932b0",
+      "foundVia": "\"Sourceease HR Services\" linkedin company"
+    }
+  ],
+  "queuedOn": "2026-11-30"
+}

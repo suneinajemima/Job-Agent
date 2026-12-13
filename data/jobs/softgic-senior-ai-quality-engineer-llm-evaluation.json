@@ -1,0 +1,21 @@
+{
+  "id": "softgic-senior-ai-quality-engineer-llm-evaluation",
+  "source": "web-search",
+  "sourceName": "Web search (freehire.me)",
+  "title": "Senior AI Quality Engineer (LLM Evaluation & Automation)",
+  "company": "Softgic",
+  "url": "https://freehire.me/jobs/senior-ai-quality-engineer-llm-evaluation-automation-1754-softgic-ez7kwk7i",
+  "location": "Remote (region not confirmed; Softgic is a Latin America-headquartered company)",
+  "postedAt": null,
+  "description": "Senior AI Quality Engineer (LLM Evaluation & Automation) at Softgic. Builds and maintains automated evaluation harnesses for AI agents, integrating quality gates into CI, as a remote position.\n(Found via web search snippet; Softgic is headquartered in Latin America so the role may be restricted to that region, which was not confirmed. The full posting was not fetched in this run. Open the link and check eligibility before applying.)",
+  "attribution": "Found via web search, listed on freehire.me; apply at the source link.",
+  "eligibilityNotes": [
+    "note: uncertain - employer is Latin America-headquartered, region eligibility not confirmed. Check the posting directly."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "rejected": true,
+  "rejectedReason": "npm run check-job: REJECT - hiring appears restricted to regions that exclude the UAE",
+  "queuedOn": null
+}

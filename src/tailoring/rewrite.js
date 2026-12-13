@@ -175,19 +175,4 @@ function rewrittenMaster(master, job, profile) {
   return { cv: applyRewrite(master, vetted.accepted), vetted };
 }
 
-// A description shorter than this, or one that says it was not read, is an alert snippet or title-only listing:
-// there is no job wording to match, so the CV cannot be tailored to it (user, 2026-12-13).
-const MIN_FULL_DESCRIPTION = 600;
-const NOT_READ = /description (?:was )?not read|full description not read/i;
-
-/** Whether the CV was tailored to the job description in its own words.
- * 'rewritten': a cvRewrite exists. 'jd-not-read': only a snippet (blocked page, alert email).
- * 'no-rewrite': the full description is there but no rewrite was written yet. */
-function jdStatus(job) {
-  if (job && job.cvRewrite) return 'rewritten';
-  const d = String((job && job.description) || '');
-  if (NOT_READ.test(d) || d.trim().length < MIN_FULL_DESCRIPTION) return 'jd-not-read';
-  return 'no-rewrite';
-}
-
-module.exports = { vetRewrite, applyRewrite, rewrittenMaster, exactCoverage, bulletProblems, jdStatus, LEADERSHIP };
+module.exports = { vetRewrite, applyRewrite, rewrittenMaster, exactCoverage, bulletProblems, LEADERSHIP };

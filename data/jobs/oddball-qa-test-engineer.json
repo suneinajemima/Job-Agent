@@ -1,0 +1,32 @@
+{
+  "id": "oddball-qa-test-engineer",
+  "source": "naukri-alert",
+  "sourceName": "Naukri job alert email",
+  "title": "QA/Test Engineer",
+  "company": "Oddball",
+  "url": "https://www.naukri.com/jd/job-listings-qa-test-engineer-oddball-remote-2-to-5-years-261126501008",
+  "location": "Remote",
+  "postedAt": null,
+  "description": "QA/Test Engineer\nRemote\nExperience: 2-5 years\n(Built from the Naukri job alert email of 2026-11-30. The full job description was not available to the agent: Naukri pages are not opened. Paste the description into this file and re-run tailor for a sharper CV.)",
+  "attribution": "Source: Naukri job alert (https://www.naukri.com/jd/job-listings-qa-test-engineer-oddball-remote-2-to-5-years-261126501008)",
+  "eligibilityNotes": [
+    "note: CV tailored from the job title only; full description not read. Naukri pages are never fetched, so eligibility (country, hybrid/onsite, and whether this US-government-adjacent contractor requires US work authorization) could not be confirmed."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Kyle Rivers",
+      "title": "Technical Recruiter, Oddball",
+      "profileUrl": "https://www.linkedin.com/in/krivers88/",
+      "foundVia": "site:linkedin.com/in \"Oddball\" (recruiter OR \"talent acquisition\")"
+    },
+    {
+      "name": "Caley Somerville",
+      "title": "Senior Technical Recruiter, Oddball",
+      "profileUrl": "https://theorg.com/org/oddball/teams/recruitment-team",
+      "foundVia": "\"Oddball\" company QA hiring manager recruiter"
+    }
+  ],
+  "queuedOn": "2026-11-30"
+}

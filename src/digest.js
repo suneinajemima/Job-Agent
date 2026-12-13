@@ -243,7 +243,12 @@ function run(date = new Date().toISOString().slice(0, 10), root = path.resolve(_
   fs.mkdirSync(out, { recursive: true });
   fs.writeFileSync(path.join(out, `digest-${date}.md`), toMarkdown(d));
   fs.writeFileSync(path.join(out, `digest-${date}.html`), toHtml(d));
-  if (markSent) fs.writeFileSync(seenFile, JSON.stringify([...new Set([...seen, ...d.newKeys])], null, 2));
+  if (markSent) {
+    fs.writeFileSync(seenFile, JSON.stringify([...new Set([...seen, ...d.newKeys])], null, 2));
+    // Marker that today's report really went out; the backup GitHub runs skip when it exists.
+    fs.writeFileSync(path.join(out, `report-sent-${date}.txt`), `${new Date(now).toISOString()}
+`);
+  }
   const attachments = d.applications.flatMap((a) => [a.cvPdf, a.coverLetterPdf]).filter(Boolean).map((p) => path.join(root, p));
   return { ...d, attachments, files: [path.join(out, `digest-${date}.md`), path.join(out, `digest-${date}.html`)] };
 }

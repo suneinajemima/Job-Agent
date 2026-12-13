@@ -1,0 +1,18 @@
+{
+  "id": "scopic-remote-ai-evaluation-engineer",
+  "source": "websearch",
+  "sourceName": "Web search",
+  "title": "Remote AI Evaluation Engineer",
+  "company": "Scopic",
+  "url": "https://scopicsoftware.zohorecruit.com/jobs/careers/741923000044464168/Remote-AI-Evaluation-Engineer",
+  "location": "Remote, worldwide (contractor; needs 3 hours/day overlap with US Central Time)",
+  "postedAt": null,
+  "description": "Found via web search; the full posting was not read. Search snippets describe: a remote, independent-contractor AI Evaluation Engineer role to create evaluation, testing and observability infrastructure for production-grade AI agents. Open worldwide (pick your own timezone/location) but needs at least 3 hours/day overlap with US Central Time business hours. Key requirements mentioned: proficiency in Python or TypeScript, API testing, headless execution and asynchronous systems, and hands-on experience building LLM evaluation pipelines or statistical testing frameworks. Strong written and spoken English required.",
+  "attribution": "Found via web search (Google-indexed results).",
+  "eligibilityNotes": [],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": null,
+  "notQueuedReason": "Near-duplicate of a Scopic AI Evaluation Engineer role already reported in an earlier digest (data/digest-seen.json has \"scopic|ai evaluation engineer\" from a remotive.com listing); this is the company's own careers-page posting for what looks like the same opening, titled slightly differently (\"Remote AI Evaluation Engineer\"), so held back to avoid a duplicate application package."
+}

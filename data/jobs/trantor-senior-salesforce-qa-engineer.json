@@ -1,0 +1,32 @@
+{
+  "id": "trantor-senior-salesforce-qa-engineer",
+  "source": "naukri alert email",
+  "sourceName": "Naukri job alert email",
+  "title": "Senior Salesforce QA Engineer",
+  "company": "Trantor",
+  "url": "https://www.naukri.com/jd/job-listings-senior-salesforce-qa-engineer-trantor-bengaluru-6-to-11-years-011226017348",
+  "location": "Remote (no country stated in the alert)",
+  "postedAt": "2026-12-08",
+  "description": "From Naukri alert email only: Senior Salesforce QA Engineer, Trantor, marked \"Remote\", 6 to 11 years experience. Full description was not read; the Naukri job page is never fetched per policy. Open the link to confirm country eligibility, remote scope and skill match before applying.",
+  "attribution": "Source: Naukri job alert email (2026-12-08)",
+  "eligibilityNotes": [
+    "check: alert only says \"Remote\" with no country stated; the job-listing URL includes \"bengaluru\", so this may be India-based remote or hybrid - open the link to confirm before applying."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Neeraj Kumar Khatri",
+      "title": "Talent Acquisition, Trantor",
+      "profileUrl": "https://www.linkedin.com/in/neerajkumarkhatri/",
+      "foundVia": "site:linkedin.com/in Trantor recruiter OR \"talent acquisition\" Salesforce QA (posted about hiring a Senior Salesforce QA Automation Engineer)"
+    },
+    {
+      "name": "Devendra Singh",
+      "title": "Talent Acquisition Lead, Trantor",
+      "profileUrl": "https://www.linkedin.com/in/devendra-singh-0a65569a/",
+      "foundVia": "site:linkedin.com/in Trantor recruiter OR \"talent acquisition\" Salesforce QA (posted about hiring a Senior Salesforce QA Engineer with Playwright)"
+    }
+  ],
+  "queuedOn": "2026-12-08"
+}

@@ -1,0 +1,379 @@
+[
+  {
+    "jobId": "your-software-supplier-qa-engineer-remote-worldwide",
+    "title": "QA Engineer (Remote-Worldwide)",
+    "company": "Your Software Supplier",
+    "url": "https://join.com/companies/yoursoftwaresuppliercom/16574001-qa-engineer-remote-worldwide",
+    "location": "Remote - Worldwide",
+    "source": "Web search (Google-indexed results)",
+    "notes": [],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/your-software-supplier-qa-engineer-remote-worldwide/Suneina-Jemima-Cheeran-CV-Your-Software-Supplier.pdf",
+    "coverLetterPdf": "output/applications/your-software-supplier-qa-engineer-remote-worldwide/Suneina-Jemima-Cheeran-Cover-Letter-Your-Software-Supplier.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-marketing-automation-specialist-salesforce-sfmc",
+    "title": "Marketing Automation Specialist (Salesforce/SFMC)",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/a1d021da-5e29-428f-9989-e6ccf5b8eb80",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/jobgether-marketing-automation-specialist-salesforce-sfmc/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-marketing-automation-specialist-salesforce-sfmc/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": [
+      {
+        "name": "Isabel Lambert",
+        "title": "Talent Acquisition Specialist, Jobgether",
+        "profileUrl": "https://www.linkedin.com/in/isabel-lambert-8726b1186/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Isabel, I saw the Marketing Automation Specialist (Salesforce/SFMC) role at Jobgether. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "sapical-consulting-services-qa-automation-lead-playwright-typescript",
+    "title": "QA Automation Lead (Playwright / TypeScript)",
+    "company": "Sapical Consulting Services Private Limited",
+    "url": "https://www.naukri.com/jd/job-listings-qa-automation-lead-playwright-typescript-sapical-consulting-services-private-limited-remote-5-to-10-years-071226507611",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated, and the job-listing URL itself includes \"remote\" (no city) - open the link to confirm whether this is worldwide or India-only before applying."
+    ],
+    "blocked": false,
+    "score": 92,
+    "gaps": [],
+    "cvPdf": "output/applications/sapical-consulting-services-qa-automation-lead-playwright-typescript/Suneina-Jemima-Cheeran-CV-Sapical-Consulting-Services-Private-Limited.pdf",
+    "coverLetterPdf": "output/applications/sapical-consulting-services-qa-automation-lead-playwright-typescript/Suneina-Jemima-Cheeran-Cover-Letter-Sapical-Consulting-Services-Private-Limited.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "bitrefill-sdet-qa-automation-engineer",
+    "title": "SDET / QA Automation Engineer",
+    "company": "Bitrefill",
+    "url": "https://cryptojobslist.com/jobs/qa-test-automation-engineer-at-bitrefill",
+    "location": "Remote (Global, EU/LATAM overlap mentioned in one listing)",
+    "source": "Web search (Google-indexed results)",
+    "notes": [
+      "uncertain: one listing says 'Remote (Global, EU/LATAM overlap)' - mixed signal between worldwide and a timezone-overlap restriction; verify before applying whether UAE hours are workable."
+    ],
+    "blocked": false,
+    "score": 88,
+    "gaps": [
+      "Mobile test automation"
+    ],
+    "cvPdf": "output/applications/bitrefill-sdet-qa-automation-engineer/Suneina-Jemima-Cheeran-CV-Bitrefill.pdf",
+    "coverLetterPdf": "output/applications/bitrefill-sdet-qa-automation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Bitrefill.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-qa-engineer",
+    "title": "QA Engineer",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/67fcb645-c9b1-4de8-8523-fe0640d72bd9",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 80,
+    "gaps": [
+      "Cypress",
+      "Python",
+      "Jenkins",
+      "Mobile test automation"
+    ],
+    "cvPdf": "output/applications/jobgether-qa-engineer/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": [
+      {
+        "name": "Isabel Lambert",
+        "title": "Talent Acquisition Specialist, Jobgether",
+        "profileUrl": "https://www.linkedin.com/in/isabel-lambert-8726b1186/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Isabel, I saw the QA Engineer role at Jobgether. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "tjx-sr-engineer-test-automation",
+    "title": "Sr Engineer - Test Automation",
+    "company": "TJX",
+    "url": "https://himalayas.app/companies/tjx/jobs/sr-engineer-test-automation",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 70,
+    "gaps": [
+      "Cucumber / BDD",
+      "Python",
+      "SoapUI / ReadyAPI",
+      "Tricentis Tosca",
+      "Mobile test automation"
+    ],
+    "cvPdf": "output/applications/tjx-sr-engineer-test-automation/Suneina-Jemima-Cheeran-CV-TJX.pdf",
+    "coverLetterPdf": "output/applications/tjx-sr-engineer-test-automation/Suneina-Jemima-Cheeran-Cover-Letter-TJX.pdf",
+    "recruiters": [
+      {
+        "name": "Antonio Monteiro",
+        "title": "Talent Acquisition Specialist, TJX (Boston)",
+        "profileUrl": "https://www.linkedin.com/in/antonio-monteiro-76b5a762/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Antonio, I saw the Sr Engineer - Test Automation role at TJX. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "jobgether-quality-assurance-engineer-enterprise-solutions",
+    "title": "Quality Assurance Engineer (Enterprise Solutions)",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/b65bd978-827b-4729-9f19-6fc7cbd15476",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 58,
+    "gaps": [
+      "Cucumber / BDD",
+      "SoapUI / ReadyAPI",
+      "Jenkins",
+      "AWS / Azure / cloud",
+      "Performance / load testing",
+      "Security testing"
+    ],
+    "cvPdf": "output/applications/jobgether-quality-assurance-engineer-enterprise-solutions/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-quality-assurance-engineer-enterprise-solutions/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": [
+      {
+        "name": "Isabel Lambert",
+        "title": "Talent Acquisition Specialist, Jobgether",
+        "profileUrl": "https://www.linkedin.com/in/isabel-lambert-8726b1186/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Isabel, I saw the Quality Assurance Engineer (Enterprise Solutions) role at Jobgether. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "juteq-qa-engineer",
+    "title": "QA Engineer",
+    "company": "JUTEQ",
+    "url": "https://wellfound.com/jobs/3797972-qa-engineer",
+    "location": "Remote (India) - Delhi, Pune, Hyderabad, Mumbai, Noida, Bangalore Urban, Kolkata; EST hours",
+    "source": "Web search (Google-indexed results)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India.",
+      "Role requires working EST hours - confirm this is workable before applying; this has not been confirmed in chat."
+    ],
+    "blocked": false,
+    "score": 57,
+    "gaps": [
+      "Security testing"
+    ],
+    "cvPdf": "output/applications/juteq-qa-engineer/Suneina-Jemima-Cheeran-CV-JUTEQ.pdf",
+    "coverLetterPdf": "output/applications/juteq-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-JUTEQ.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "mitratech-india-llp-software-engineer-ii-in-test",
+    "title": "Software Engineer II, in Test",
+    "company": "Mitratech India LLP",
+    "url": "https://www.naukri.com/jd/job-listings-software-engineer-ii-in-test-mitratech-india-llp-hyderabad-3-to-5-years-041226020502",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated; the job-listing URL includes \"hyderabad\", so this may be India-based remote or hybrid - open the link to confirm before applying."
+    ],
+    "blocked": false,
+    "score": 14,
+    "gaps": [],
+    "cvPdf": "output/applications/mitratech-india-llp-software-engineer-ii-in-test/Suneina-Jemima-Cheeran-CV-Mitratech-India-LLP.pdf",
+    "coverLetterPdf": "output/applications/mitratech-india-llp-software-engineer-ii-in-test/Suneina-Jemima-Cheeran-Cover-Letter-Mitratech-India-LLP.pdf",
+    "recruiters": [
+      {
+        "name": "KanakaValli Kosuri",
+        "title": "Recruiting Team Lead, Mitratech (Hyderabad)",
+        "profileUrl": "https://www.linkedin.com/in/kanakavalli-kosuri-78a022b7/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi KanakaValli, I saw the Software Engineer II, in Test role at Mitratech India LLP. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Shivani Gupta",
+        "title": "Recruiter, Mitratech India LLP (Hyderabad)",
+        "profileUrl": "https://www.linkedin.com/in/shivani-gupta-b8949853/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Shivani, I saw the Software Engineer II, in Test role at Mitratech India LLP. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "talentstream-automation-test-engineer",
+    "title": "Automation Test Engineer",
+    "company": "Talentstream",
+    "url": "https://www.naukri.com/jd/job-listings-automation-test-engineer-talentstream-bengaluru-2-to-5-years-011226031456",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated; the job-listing URL includes \"bengaluru\", so this may be India-based remote or hybrid - open the link to confirm before applying."
+    ],
+    "blocked": false,
+    "score": 14,
+    "gaps": [],
+    "cvPdf": "output/applications/talentstream-automation-test-engineer/Suneina-Jemima-Cheeran-CV-Talentstream.pdf",
+    "coverLetterPdf": "output/applications/talentstream-automation-test-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Talentstream.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "five-data-products-and-solutions-qa-automation-testing-engineer",
+    "title": "Qa Automation Testing Engineer",
+    "company": "Five Data Products and Solutions",
+    "url": "https://www.naukri.com/jd/job-listings-qa-automation-testing-engineer-five-data-products-and-solutions-hyderabad-4-to-6-years-071226006230",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated; the job-listing URL includes \"hyderabad\", so this may be India-based remote or hybrid - open the link to confirm before applying."
+    ],
+    "blocked": false,
+    "score": 11,
+    "gaps": [],
+    "cvPdf": "output/applications/five-data-products-and-solutions-qa-automation-testing-engineer/Suneina-Jemima-Cheeran-CV-Five-Data-Products-and-Solutions.pdf",
+    "coverLetterPdf": "output/applications/five-data-products-and-solutions-qa-automation-testing-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Five-Data-Products-and-Solutions.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "savi-technologies-windchill-plm-tester",
+    "title": "Windchill PLM Tester",
+    "company": "Savi Technologies",
+    "url": "https://www.naukri.com/jd/job-listings-windchill-plm-tester-savi-technologies-hyderabad-4-to-9-years-041226024922",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated; the job-listing URL includes \"hyderabad\", so this may be India-based remote or hybrid - open the link to confirm before applying."
+    ],
+    "blocked": false,
+    "score": 8,
+    "gaps": [],
+    "cvPdf": "output/applications/savi-technologies-windchill-plm-tester/Suneina-Jemima-Cheeran-CV-Savi-Technologies.pdf",
+    "coverLetterPdf": "output/applications/savi-technologies-windchill-plm-tester/Suneina-Jemima-Cheeran-Cover-Letter-Savi-Technologies.pdf",
+    "recruiters": [
+      {
+        "name": "Pranay Pratyush",
+        "title": "IT Technical Recruiter, Savi Technologies, Inc",
+        "profileUrl": "https://www.linkedin.com/in/pranay-pratyush-06637b245/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Pranay, I saw the Windchill PLM Tester role at Savi Technologies. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "royal-cyber-ms-fabric-qa-tester",
+    "title": "Hiring For MS Fabric QA Tester - Fulltime-Immediate",
+    "company": "Royal Cyber",
+    "url": "https://www.naukri.com/jd/job-listings-hiring-for-ms-fabric-qa-tester-fulltime-immediate-royal-cyber-inc-royal-cyber-bengaluru-5-to-10-years-011226031304",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated; the job-listing URL includes \"bengaluru\", so this may be India-based remote or hybrid - open the link to confirm before applying."
+    ],
+    "blocked": false,
+    "score": 7,
+    "gaps": [],
+    "cvPdf": "output/applications/royal-cyber-ms-fabric-qa-tester/Suneina-Jemima-Cheeran-CV-Royal-Cyber.pdf",
+    "coverLetterPdf": "output/applications/royal-cyber-ms-fabric-qa-tester/Suneina-Jemima-Cheeran-Cover-Letter-Royal-Cyber.pdf",
+    "recruiters": [
+      {
+        "name": "Adnan Ali",
+        "title": "Technical Recruiter, Royal Cyber Inc. (Naperville)",
+        "profileUrl": "https://www.linkedin.com/in/adnan-ali-techrecruiter/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Adnan, I saw the Hiring For MS Fabric QA Tester - Fulltime-Immediate role at Royal Cyber. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Mohammad Raza Mazhar",
+        "title": "Recruitment professional, Royal Cyber Inc.",
+        "profileUrl": "https://www.linkedin.com/in/mohammad-raza-mazhar-4b06a929/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Mohammad, I saw the Hiring For MS Fabric QA Tester - Fulltime-Immediate role at Royal Cyber. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "trantor-senior-salesforce-qa-engineer",
+    "title": "Senior Salesforce QA Engineer",
+    "company": "Trantor",
+    "url": "https://www.naukri.com/jd/job-listings-senior-salesforce-qa-engineer-trantor-bengaluru-6-to-11-years-011226017348",
+    "location": "Remote (no country stated in the alert)",
+    "source": "Naukri job alert email",
+    "notes": [
+      "check: alert only says \"Remote\" with no country stated; the job-listing URL includes \"bengaluru\", so this may be India-based remote or hybrid - open the link to confirm before applying."
+    ],
+    "blocked": false,
+    "score": 6,
+    "gaps": [],
+    "cvPdf": "output/applications/trantor-senior-salesforce-qa-engineer/Suneina-Jemima-Cheeran-CV-Trantor.pdf",
+    "coverLetterPdf": "output/applications/trantor-senior-salesforce-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Trantor.pdf",
+    "recruiters": [
+      {
+        "name": "Neeraj Kumar Khatri",
+        "title": "Talent Acquisition, Trantor",
+        "profileUrl": "https://www.linkedin.com/in/neerajkumarkhatri/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Neeraj, I saw the Senior Salesforce QA Engineer role at Trantor. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Devendra Singh",
+        "title": "Talent Acquisition Lead, Trantor",
+        "profileUrl": "https://www.linkedin.com/in/devendra-singh-0a65569a/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Devendra, I saw the Senior Salesforce QA Engineer role at Trantor. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  }
+]

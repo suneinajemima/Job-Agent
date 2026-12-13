@@ -1,0 +1,1 @@
+Hi [Name], I have applied for the Member of Technical Staff, Quality Engineering role at micro1. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Happy to share my CV. Thanks, Suneina

@@ -1,0 +1,31 @@
+{
+  "id": "vanguard-hr-associates-senior-ai-test-engineer",
+  "source": "naukri-alert",
+  "sourceName": "Naukri recruiter outreach email",
+  "title": "Senior AI Test Engineer",
+  "company": "Vanguard HR Associates",
+  "url": "https://www.naukri.com/jd?f=021226825968&mid=021226825968",
+  "location": "Remote/WFH",
+  "postedAt": "2026-12-02",
+  "description": "Opening with Gurgaon Based IT Company For Senior AI Test Engineer\nLocation: Remote/WFH\nExperience: 3-6 Years\nNotice Period: Only Immediate Joiner - 15 Days Maximum\nShift Timings: UK Shifts (01 PM - 09 PM IST)\nLooking for a Senior AI Test Engineer to lead quality assurance on a client engagement with a leading financial data and analytics company that has built AI agent systems (chatbots, RAG-based research/report generation, MCP-based tool-calling agents) on top of its proprietary datasets. This is a senior, client-facing role: you'll own the test strategy for these systems end-to-end, working directly with the client's engineering team to validate accuracy, reliability, and safety before these agents reach financial industry end-users.\nRequired Skills & Experience:\nQuality Assurance: strong understanding of software testing fundamentals and SDLC/STLC; strong experience in functional testing and test case design; experience with regression, integration, and end-to-end testing; strong understanding of defect lifecycle and root cause analysis; Agile/Scrum.\nTest Automation: strong hands-on experience with Playwright; ability to develop, maintain, debug and optimize automation frameworks/scripts; JavaScript/TypeScript or Python; API testing; basic CI/CD understanding.\nAI & Modern Quality Engineering: practical hands-on use of AI in QA (not just theoretical). Desirable: Claude / Claude Code, AI-assisted test generation/automation, AI-assisted defect/root-cause analysis, AI-based test data generation, Claude Skills or equivalent reusable AI workflows, AI Agents/Agentic QA workflows, MCP or tool-based AI integrations, AI Evals/evaluation frameworks (LangSmith strongly preferred; also acceptable: Ragas, DeepEval, PromptFoo, Braintrust, Langfuse), RAG architecture, evaluation strategy and frameworks, self-healing or AI-assisted automation.\nThis is not a traditional QA role; the candidate is expected to actively use AI to improve how testing is planned, designed, automated, executed, analyzed and continuously improved.\nApplication questions (recruiter asked to revert with these): Total experience; relevant experience in Playwright and JS/TS or Python; relevant experience in evaluation strategy and evaluation frameworks; current CTC; expected CTC; official notice period; ready to work remotely; comfortable with UK shifts (1 PM-9 PM); availability for MS Teams interviews on weekdays.\n(Built from a Naukri recruiter outreach email of 2026-12-02. The recruiter emailed the candidate directly and gave no country/region restriction beyond UK shift hours. The full job description beyond what the recruiter sent was not read; the Naukri page itself was not opened.)",
+  "attribution": "Source: Naukri recruiter outreach email from Vanguard HR Associates (dbetal@vanassociates.com)",
+  "eligibilityNotes": [
+    "note: recruiter outreach email states \"Remote/WFH\" with UK shift timings and no country/region restriction stated. Strong skill match: Playwright, AI/LLM evaluation (DeepEval), MCP, AI agents, GenAI QA all appear in the candidate profile.",
+    "note: recruiter's email address (dbetal@vanassociates.com) was published directly to the candidate in this outreach email, not guessed."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {
+    "Current CTC": "[Fill in yourself: not filled automatically.]",
+    "Expected CTC": "[Fill in yourself: not filled automatically.]"
+  },
+  "recruiters": [
+    {
+      "name": "Devanshu",
+      "company": "Vanguard HR Associates Pvt. Ltd.",
+      "email": "dbetal@vanassociates.com",
+      "emailSource": "Published by the recruiter in their direct Naukri outreach email to the candidate, 2026-12-02",
+      "phone": "+918851081580"
+    }
+  ],
+  "queuedOn": "2026-12-03"
+}

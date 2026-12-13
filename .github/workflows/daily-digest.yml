@@ -1,5 +1,7 @@
 # Daily job digest at 9:00 AM India time (03:30 UTC), in the cloud, so the laptop can be off.
-# GitHub may start scheduled runs a few minutes late. "Run workflow" on the Actions tab runs it now.
+# GitHub sometimes starts scheduled runs late or skips them, so there are two backup tries (10:37 AM and
+# 12:37 PM India time). A scheduled run stops at once if today's report was already sent
+# (output/report-sent-<UTC date>.txt, written only after the email went out). "Run workflow" always runs.
 # Secrets (Settings > Secrets and variables > Actions):
 #   CLAUDE_CODE_OAUTH_TOKEN  from `claude setup-token` (uses your Claude subscription)
 #   Gmail, either (App Password is simpler and wins if both are set):
@@ -10,7 +12,9 @@ name: daily-digest
 
 on:
   schedule:
-    - cron: '30 3 * * *'
+    - cron: '30 3 * * *'   # 9:00 AM India time
+    - cron: '7 5 * * *'    # backup, 10:37 AM
+    - cron: '7 7 * * *'    # backup, 12:37 PM
   workflow_dispatch:
 
 permissions:
@@ -21,7 +25,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.sent.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: output
+      - name: Already sent today?
+        id: sent
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "output/report-sent-$(date -u +%F).txt" ]; then
+            echo "Today's report was already sent; nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   digest:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:

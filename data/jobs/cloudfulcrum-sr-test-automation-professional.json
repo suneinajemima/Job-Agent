@@ -1,0 +1,32 @@
+{
+  "id": "cloudfulcrum-sr-test-automation-professional",
+  "source": "naukri-alert",
+  "sourceName": "Naukri job alert email",
+  "title": "Sr Test Automation Professional",
+  "company": "Cloudfulcrum",
+  "url": "https://www.naukri.com/jd/job-listings-sr-test-automation-professional-cloudfulcrum-india-private-limited-remote-6-to-11-years-271126500569",
+  "location": "Remote",
+  "postedAt": null,
+  "description": "Sr Test automation Professional\nRemote\nExperience: 6-11 years\n(Built from the Naukri job alert email of 2026-11-30. The full job description was not available to the agent: Naukri pages are not opened. Paste the description into this file and re-run tailor for a sharper CV.)",
+  "attribution": "Source: Naukri job alert (https://www.naukri.com/jd/job-listings-sr-test-automation-professional-cloudfulcrum-india-private-limited-remote-6-to-11-years-271126500569)",
+  "eligibilityNotes": [
+    "note: CV tailored from the job title only; full description not read. Naukri pages are never fetched, so eligibility (country, hybrid/onsite) could not be confirmed beyond the \"Remote\" tag shown in the alert."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Ambika N",
+      "title": "Sr HR Manager, CloudFulcrum",
+      "profileUrl": "https://www.linkedin.com/in/ambika-hr/",
+      "foundVia": "site:linkedin.com/in \"Cloudfulcrum\" (recruiter OR \"talent acquisition\")"
+    },
+    {
+      "name": "Navya Meelapalli",
+      "title": "CloudFulcrum (HR/Recruitment)",
+      "profileUrl": "https://www.linkedin.com/in/navya-meelapalli-4781b0242/",
+      "foundVia": "\"Cloudfulcrum\" QA hiring manager recruiter"
+    }
+  ],
+  "queuedOn": "2026-11-30"
+}

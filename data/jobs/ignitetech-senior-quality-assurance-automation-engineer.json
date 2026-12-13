@@ -1,0 +1,20 @@
+{
+  "id": "ignitetech-senior-quality-assurance-automation-engineer",
+  "source": "web-search",
+  "sourceName": "Web search (Remotive listing of Crossover req)",
+  "title": "Senior Quality Assurance Automation Engineer",
+  "company": "IgniteTech (via Crossover)",
+  "url": "https://remotive.com/remote/jobs/qa/senior-quality-assurance-automation-engineer-992112",
+  "location": "Remote - open worldwide",
+  "postedAt": null,
+  "description": "Senior Quality Assurance Automation Engineer, IgniteTech (hired through Crossover), posted on Remotive and cross-listed directly on crossover.com for many different countries/cities (e.g. Delhi-NCR, Guadalajara, Faisalabad, and a general 'Remote' listing), which is Crossover's standard practice of posting the same global-remote req localized per country rather than restricting it to one country. Crossover states its roles are 100% global remote, hiring from over 130 countries, excluding countries under US government embargo (UAE is not embargoed). Pay band from $60,000/year (entry) to $100,000/year USD (senior) depending on level.\nFrom web search snippets (multiple independent listings): the role is designed for someone growing into an advanced QA automation engineer, working closely with senior engineers to build and maintain AI-enhanced testing frameworks, analyze test outcomes, and contribute to proactive bug detection.\nKey responsibilities: design and sustain AI-powered test automation frameworks that produce test cases, scripts, and datasets for thorough validation; leverage GenAI technologies to evaluate test results, detect defect patterns, and deliver actionable recommendations for ongoing enhancement; replicate user interactions, stress scenarios, and boundary conditions to detect potential defects before they affect end users; leverage AI and automation technologies to enable accelerated product launches and reduced defect rates.\nBasic qualifications (vary by level): AI-first mindset; at least 2 years in a QA automation role; proficiency in Selenium; proficiency in Python, Java, or JavaScript; professional experience using AI tools to automate QA workflows; familiarity with CI/CD platforms such as Jenkins or GitHub Actions; for some levels, proven experience leading QA testing teams.\n(Built from multiple consistent web search results/mirrors, not a direct verbatim fetch of the original posting — WebFetch access was unavailable in this run. Open the URL above for the complete, authoritative job description before applying.)",
+  "attribution": "Source: web search, result from remotive.com (https://remotive.com/remote/jobs/qa/senior-quality-assurance-automation-engineer-992112), corroborated by multiple crossover.com country-localized listings of the same req.",
+  "eligibilityNotes": [
+    "note: Crossover/IgniteTech states 100% global remote hiring from 130+ countries; the same req appears localized for many different countries (India, Mexico, Pakistan, etc.), which is Crossover's standard global-remote posting pattern, not a single-country restriction. UAE is not on the US embargo list. Not independently confirmed by reading the full original posting (WebFetch unavailable this run)."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": null,
+  "notQueuedReason": "Description reconstructed from indirect web-search snippets, not a verbatim fetch (WebFetch was unavailable this run). Held back from auto-tailoring until a human confirms the live posting; see output/extra-2026-12-06.json (verdict: check)."
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "jobId": "jobgether-quality-assurance-engineer",
+    "title": "Quality Assurance Engineer",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/3aa18041-9bf5-4c24-8b97-7f63d7fabf34",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/jobgether-quality-assurance-engineer/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-quality-assurance-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": [
+      {
+        "name": "Isabel Lambert",
+        "title": "Talent Acquisition Specialist, Jobgether",
+        "profileUrl": "https://www.linkedin.com/in/isabel-lambert-8726b1186/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Isabel, I saw the Quality Assurance Engineer role at Jobgether. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Ryan Seeras",
+        "title": "Jobgether",
+        "profileUrl": "https://www.linkedin.com/in/ryanseeras/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Ryan, I saw the Quality Assurance Engineer role at Jobgether. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "peoplegrove-qa-lead-ai-and-automation",
+    "title": "QA Lead, AI and Automation",
+    "company": "PeopleGrove",
+    "url": "https://himalayas.app/companies/peoplegrove/jobs/qa-lead-ai-and-automation",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/peoplegrove-qa-lead-ai-and-automation/Suneina-Jemima-Cheeran-CV-PeopleGrove.pdf",
+    "coverLetterPdf": "output/applications/peoplegrove-qa-lead-ai-and-automation/Suneina-Jemima-Cheeran-Cover-Letter-PeopleGrove.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "ngmtech-qa-automation-engineer",
+    "title": "QA Automation Engineer (6+ Yrs)",
+    "company": "Ngmtech",
+    "url": "https://qajobsindia.com/job/qa-automation-engineer-remote-job-in-india-6-years-dec-5/",
+    "location": "Remote - India",
+    "source": "Web search",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": true,
+    "score": null,
+    "gaps": [],
+    "cvPdf": null,
+    "coverLetterPdf": null,
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-qa-automation-engineer",
+    "title": "QA Automation Engineer",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/0229d7f6-b105-41a8-8ba8-2fdc582c47e6",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 88,
+    "gaps": [
+      "Python"
+    ],
+    "cvPdf": "output/applications/jobgether-qa-automation-engineer/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-qa-automation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": [
+      {
+        "name": "Isabel Lambert",
+        "title": "Talent Acquisition Specialist, Jobgether",
+        "profileUrl": "https://www.linkedin.com/in/isabel-lambert-8726b1186/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Isabel, I saw the QA Automation Engineer role at Jobgether. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Ryan Seeras",
+        "title": "Jobgether",
+        "profileUrl": "https://www.linkedin.com/in/ryanseeras/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Ryan, I saw the QA Automation Engineer role at Jobgether. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      }
+    ]
+  },
+  {
+    "jobId": "alternative-path-senior-ai-test-engineer",
+    "title": "Senior AI Test Engineer",
+    "company": "Alternative Path",
+    "url": "https://freehire.me/jobs/senior-ai-test-engineer-alternative-path-omtsljdp",
+    "location": "Remote - India",
+    "source": "Web search",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/alternative-path-senior-ai-test-engineer/Suneina-Jemima-Cheeran-CV-Alternative-Path.pdf",
+    "coverLetterPdf": "output/applications/alternative-path-senior-ai-test-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Alternative-Path.pdf",
+    "recruiters": []
+  }
+]

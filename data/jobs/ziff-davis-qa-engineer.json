@@ -1,0 +1,32 @@
+{
+  "id": "ziff-davis-qa-engineer",
+  "source": "naukri alert email",
+  "sourceName": "Naukri job alert email",
+  "title": "QA Engineer",
+  "company": "Ziff Davis",
+  "url": "https://www.naukri.com/jd/job-listings-qa-engineer-ziff-davis-remote-3-to-8-years-081226503595",
+  "location": "Remote (no country stated in the alert)",
+  "postedAt": "2026-12-09",
+  "description": "From Naukri alert email only: QA Engineer, Ziff Davis, marked \"Remote\", 3 to 8 years experience. Full description was not read; the Naukri job page is never fetched per policy. Open the link to confirm country eligibility, remote scope and skill match before applying.",
+  "attribution": "Source: Naukri job alert email (2026-12-09)",
+  "eligibilityNotes": [
+    "check: alert only says \"Remote\" with no country stated, and the job-listing URL itself includes \"remote\" (no city) - open the link to confirm whether this is worldwide or India-only before applying."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [
+    {
+      "name": "Cesar Chavez",
+      "title": "Talent Acquisition, Ziff Davis",
+      "profileUrl": "https://www.linkedin.com/in/chavez23/",
+      "foundVia": "site:linkedin.com/in \"Ziff Davis\" (recruiter OR \"talent acquisition\")"
+    },
+    {
+      "name": "Kaushiki K.",
+      "title": "Sr. Talent Acquisition Recruiter, Spiceworks Ziff Davis",
+      "profileUrl": "https://www.linkedin.com/in/kaushiki-k-33232020/",
+      "foundVia": "site:linkedin.com/in \"Ziff Davis\" (recruiter OR \"talent acquisition\")"
+    }
+  ],
+  "queuedOn": "2026-12-09"
+}

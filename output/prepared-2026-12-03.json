@@ -1,0 +1,123 @@
+[
+  {
+    "jobId": "mercor-ai-evaluation-specialist-rubrics-ai-trainer",
+    "title": "AI Evaluation Specialist - Rubrics - AI Trainer",
+    "company": "Mercor",
+    "url": "https://himalayas.app/companies/mercor/jobs/ai-evaluation-specialist-rubrics-ai-trainer",
+    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+    "source": "Himalayas",
+    "notes": [],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/mercor-ai-evaluation-specialist-rubrics-ai-trainer/Suneina-Jemima-Cheeran-CV-Mercor.pdf",
+    "coverLetterPdf": "output/applications/mercor-ai-evaluation-specialist-rubrics-ai-trainer/Suneina-Jemima-Cheeran-Cover-Letter-Mercor.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "mercor-ai-evaluation-specialist-rubrics",
+    "title": "AI Evaluation Specialist - Rubrics",
+    "company": "Mercor",
+    "url": "https://himalayas.app/companies/mercor/jobs/ai-evaluation-specialist-rubrics",
+    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+    "source": "Himalayas",
+    "notes": [],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/mercor-ai-evaluation-specialist-rubrics/Suneina-Jemima-Cheeran-CV-Mercor.pdf",
+    "coverLetterPdf": "output/applications/mercor-ai-evaluation-specialist-rubrics/Suneina-Jemima-Cheeran-Cover-Letter-Mercor.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "mhdtech-solutions-senior-salesforce-tester",
+    "title": "Senior Salesforce Tester",
+    "company": "Mhdtech Solutions",
+    "url": "https://www.naukri.com/jd?f=021226823385&mid=021226823385",
+    "location": "Remote (recruiter based in Bengaluru)",
+    "source": "Naukri recruiter outreach email",
+    "notes": [
+      "note: recruiter outreach email states \"Remote\" with no country/region restriction stated. Good skill match: Selenium/Playwright, API testing/REST, SQL, and Salesforce domain experience all appear in the candidate profile (Infosys role, domains list).",
+      "uncertain: contract-to-hire (CTH) staffing role; no published recruiter email address was found in this message, so no recruiter contact is recorded here."
+    ],
+    "blocked": false,
+    "score": 100,
+    "gaps": [],
+    "cvPdf": "output/applications/mhdtech-solutions-senior-salesforce-tester/Suneina-Jemima-Cheeran-CV-Mhdtech-Solutions.pdf",
+    "coverLetterPdf": "output/applications/mhdtech-solutions-senior-salesforce-tester/Suneina-Jemima-Cheeran-Cover-Letter-Mhdtech-Solutions.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "vanguard-hr-associates-senior-ai-test-engineer",
+    "title": "Senior AI Test Engineer",
+    "company": "Vanguard HR Associates",
+    "url": "https://www.naukri.com/jd?f=021226825968&mid=021226825968",
+    "location": "Remote/WFH",
+    "source": "Naukri recruiter outreach email",
+    "notes": [
+      "note: recruiter outreach email states \"Remote/WFH\" with UK shift timings and no country/region restriction stated. Strong skill match: Playwright, AI/LLM evaluation (DeepEval), MCP, AI agents, GenAI QA all appear in the candidate profile.",
+      "note: recruiter's email address (dbetal@vanassociates.com) was published directly to the candidate in this outreach email, not guessed."
+    ],
+    "blocked": false,
+    "score": 87,
+    "gaps": [
+      "Python"
+    ],
+    "cvPdf": "output/applications/vanguard-hr-associates-senior-ai-test-engineer/Suneina-Jemima-Cheeran-CV-Vanguard-HR-Associates.pdf",
+    "coverLetterPdf": "output/applications/vanguard-hr-associates-senior-ai-test-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Vanguard-HR-Associates.pdf",
+    "recruiters": [
+      {
+        "name": "Devanshu",
+        "title": "",
+        "profileUrl": "",
+        "email": "dbetal@vanassociates.com",
+        "emailSource": "Published by the recruiter in their direct Naukri outreach email to the candidate, 2026-12-02",
+        "coldMessage": "Hi Devanshu, I saw the Senior AI Test Engineer role at Vanguard HR Associates. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": {
+          "subject": "Application: Senior AI Test Engineer (remote) - Suneina Jemima Cheeran, UAE-based",
+          "body": "Dear Devanshu,\n\nI am applying for the Senior AI Test Engineer role at Vanguard HR Associates. I am a QA automation engineer with 4+ years of experience, currently based in the UAE and available to join immediately.\n\nRelevant highlights:\n- I designed end-to-end Playwright automation frameworks for UI, API and functional testing across browsers, which cut execution time by 40%, and I used the Page Object Model to cut test maintenance effort by 30%.\n- I tested 50+ APIs with Postman, validating payloads, status codes and data integrity, and used API chaining to check end-to-end microservice workflows. I also work with RestAssured.\n- I use Git and GitHub Actions for automated regression pipelines.\n\nMy tailored CV is attached. You can reach me on WhatsApp at +91 8921504456 or by phone at +971 502342771.\n\nKind regards,\nSuneina Jemima Cheeran\nwww.linkedin.com/in/suneina-cheeran"
+        },
+        "followUpDraft": {
+          "subject": "Following up: Senior AI Test Engineer (remote) - Suneina Jemima Cheeran",
+          "body": "Dear Devanshu,\n\nI wanted to follow up on my application for the Senior AI Test Engineer role at Vanguard HR Associates. I am still very interested and would be glad to share more about my Playwright and API test automation work.\n\nI am based in the UAE and available to join immediately. You can reach me on WhatsApp at +91 8921504456 or by phone at +971 502342771.\n\nKind regards,\nSuneina Jemima Cheeran\nwww.linkedin.com/in/suneina-cheeran"
+        }
+      }
+    ]
+  },
+  {
+    "jobId": "pavago-ai-augmented-qa-engineer",
+    "title": "AI-Augmented QA Engineer",
+    "company": "Pavago",
+    "url": "https://himalayas.app/companies/pavago/jobs/ai-augmented-qa-engineer-8935108392",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": true,
+    "score": null,
+    "gaps": [],
+    "cvPdf": null,
+    "coverLetterPdf": null,
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-engineering-ai-evaluation-lead-simulation-design",
+    "title": "Engineering AI Evaluation Lead - Simulation & Design",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/dbca2033-f811-4d95-9ea4-2f5752bf512c",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 56,
+    "gaps": [
+      "Python"
+    ],
+    "cvPdf": "output/applications/jobgether-engineering-ai-evaluation-lead-simulation-design/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-engineering-ai-evaluation-lead-simulation-design/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  }
+]

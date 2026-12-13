@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Senior AI Test Engineer",
+    "company": "Vanguard HR Associates",
+    "url": "https://www.naukri.com/jd?f=021226825968&mid=021226825968",
+    "where": "Remote/WFH",
+    "source": "Naukri recruiter outreach email",
+    "verdict": "check",
+    "reason": "Recruiter emailed the candidate directly offering a remote AI/Playwright evaluation role; no country/region restriction stated beyond UK shift hours, so the eligibility filter returned uncertain. Strong skill match (Playwright, DeepEval/LLM evaluation, MCP, AI agents)."
+  },
+  {
+    "title": "Senior Salesforce Tester",
+    "company": "Mhdtech Solutions",
+    "url": "https://www.naukri.com/jd?f=021226823385&mid=021226823385",
+    "where": "Remote",
+    "source": "Naukri recruiter outreach email",
+    "verdict": "check",
+    "reason": "Recruiter emailed the candidate directly offering a remote contract-to-hire Salesforce QA role; no country/region restriction stated, so the eligibility filter returned uncertain. Good skill match (Selenium/Playwright, API/REST testing, SQL, Salesforce domain experience)."
+  }
+]
