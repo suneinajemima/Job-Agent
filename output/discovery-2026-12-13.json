@@ -1,14 +1,13 @@
 {
-  "generatedAt": "2026-12-13T18:17:25.400Z",
+  "generatedAt": "2026-12-13T19:52:21.749Z",
   "counts": {
-    "fetched": 434,
+    "fetched": 422,
     "pass": 15,
     "uncertain": 2,
-    "reject": 417
+    "reject": 405
   },
   "summary": {
     "bySource": {
-      "Remotive": 12,
       "Remote OK": 100,
       "We Work Remotely": 1,
       "Jobicy": 206,
@@ -21,11 +20,11 @@
       "Binance careers (lever)": 1
     },
     "reasonCounts": {
-      "Title is not a QA / testing role": 330,
-      "reject: not a software testing role (the description never mentions software testing work)": 183,
-      "Restricted to regions that exclude the UAE": 318,
-      "Hybrid or on-site wording": 78,
+      "Title is not a QA / testing role": 318,
+      "Hybrid or on-site wording": 77,
       "Mixed signals (worldwide plus a restriction)": 24,
+      "reject: not a software testing role (the description never mentions software testing work)": 174,
+      "Restricted to regions that exclude the UAE": 312,
       "reject: not a software testing role (the description is about manufacturing, lab, call-centre or other non-software quality work)": 18,
       "Internship or trainee": 2,
       "No location statement": 11,
@@ -1079,142 +1078,6 @@
     }
   ],
   "rejected": [
-    {
-      "id": "remotive:1680495",
-      "title": "Remote Office Assistant",
-      "company": "Coalition Technologies ",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)"
-      ]
-    },
-    {
-      "id": "remotive:2091171",
-      "title": "Customer Service Representative",
-      "company": "ShyftOff",
-      "location": "USA",
-      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)",
-        "reject: hiring appears restricted to regions that exclude the UAE"
-      ]
-    },
-    {
-      "id": "remotive:2086540",
-      "title": "Inside Sales Contractor",
-      "company": "Credit Wellness, LLC",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)"
-      ]
-    },
-    {
-      "id": "remotive:2091045",
-      "title": "Tier III Service Desk Engineer",
-      "company": "Unio Digital",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)"
-      ]
-    },
-    {
-      "id": "remotive:2091168",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "company": "VXI Global Solutions",
-      "location": "USA",
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)",
-        "reject: hiring appears restricted to regions that exclude the UAE"
-      ]
-    },
-    {
-      "id": "remotive:1185979",
-      "title": "Freelance Writer",
-      "company": "IAPWE",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)"
-      ]
-    },
-    {
-      "id": "remotive:1749306",
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies ",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)"
-      ]
-    },
-    {
-      "id": "remotive:2091165",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles"
-      ]
-    },
-    {
-      "id": "remotive:2091212",
-      "title": "Produktspezialist:in (German-speaking)",
-      "company": "Creative Force ",
-      "location": "Europe, EMEA, Germany, European timezones",
-      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: hiring appears restricted to regions that exclude the UAE"
-      ]
-    },
-    {
-      "id": "remotive:2091179",
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)",
-        "reject: hiring appears restricted to regions that exclude the UAE"
-      ]
-    },
-    {
-      "id": "remotive:2091177",
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "location": "USA",
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: not a software testing role (the description never mentions software testing work)",
-        "reject: hiring appears restricted to regions that exclude the UAE"
-      ]
-    },
-    {
-      "id": "remotive:2069746",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "location": "USA, Canada, USA timezones",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "reasons": [
-        "reject: title does not match QA, testing or automation roles",
-        "reject: posting mentions hybrid or on-site work",
-        "reject: hiring appears restricted to regions that exclude the UAE"
-      ]
-    },
     {
       "id": "remoteok:1138901",
       "title": "Technical Account Manager - Trackman Range",
@@ -5812,11 +5675,48 @@
   ],
   "skipped": [
     {
+      "source": "remotive",
+      "query": {
+        "category": "qa"
+      },
+      "reason": "daily cap reached (4/4 calls today, UTC)"
+    },
+    {
+      "source": "remotive",
+      "query": {
+        "search": "sdet"
+      },
+      "reason": "daily cap reached (4/4 calls today, UTC)"
+    },
+    {
+      "source": "remotive",
+      "query": {
+        "search": "test automation"
+      },
+      "reason": "daily cap reached (4/4 calls today, UTC)"
+    },
+    {
+      "source": "remotive",
+      "query": {
+        "search": "ai qa"
+      },
+      "reason": "daily cap reached (4/4 calls today, UTC)"
+    },
+    {
       "source": "companies",
       "query": {
-        "name": "Wikimedia Foundation",
-        "ats": "greenhouse",
-        "board": "wikimedia"
+        "name": "Zapier",
+        "ats": "ashby",
+        "board": "zapier"
+      },
+      "reason": "minimum interval between calls not yet elapsed"
+    },
+    {
+      "source": "companies",
+      "query": {
+        "name": "n8n",
+        "ats": "ashby",
+        "board": "n8n"
       },
       "reason": "minimum interval between calls not yet elapsed"
     }

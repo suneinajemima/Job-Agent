@@ -1,0 +1,70 @@
+[
+  {
+    "jobId": "nurdsoft-senior-qa-engineer-india",
+    "title": "Senior QA Engineer- India",
+    "company": "Nurdsoft",
+    "url": "https://himalayas.app/companies/nurdsoft/jobs/senior-qa-engineer-india",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 92,
+    "gaps": [
+      "Cucumber / BDD"
+    ],
+    "cvPdf": "output/applications/nurdsoft-senior-qa-engineer-india/Suneina-Jemima-Cheeran-CV-Nurdsoft.pdf",
+    "coverLetterPdf": "output/applications/nurdsoft-senior-qa-engineer-india/Suneina-Jemima-Cheeran-Cover-Letter-Nurdsoft.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "caylent-senior-qa-engineer",
+    "title": "Senior QA Engineer",
+    "company": "Caylent",
+    "url": "https://jobicy.com/jobs/161629-senior-qa-engineer-4",
+    "location": "Mexico",
+    "source": "Jobicy",
+    "notes": [],
+    "blocked": true,
+    "score": null,
+    "gaps": [],
+    "cvPdf": null,
+    "coverLetterPdf": null,
+    "recruiters": []
+  },
+  {
+    "jobId": "ping-identity-staff-software-quality-engineer",
+    "title": "Staff Software Quality Engineer",
+    "company": "Ping Identity",
+    "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Anywhere in the World",
+    "source": "We Work Remotely",
+    "notes": [],
+    "blocked": false,
+    "score": 68,
+    "gaps": [
+      "AWS / Azure / cloud",
+      "Mobile test automation",
+      "Testing distributed systems"
+    ],
+    "cvPdf": "output/applications/ping-identity-staff-software-quality-engineer/Suneina-Jemima-Cheeran-CV-Ping-Identity.pdf",
+    "coverLetterPdf": "output/applications/ping-identity-staff-software-quality-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Ping-Identity.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "integrate-associate-technical-lead-qa",
+    "title": "Associate Technical Lead, QA",
+    "company": "Integrate",
+    "url": "https://www.jobleads.com/in/job/associate-technical-lead-qa--india--e9e994dcd852b6a8a3634dd8bf66dc0e2",
+    "location": "Remote (India)",
+    "source": "jobleads-alert",
+    "notes": [],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/integrate-associate-technical-lead-qa/Suneina-Jemima-Cheeran-CV-Integrate.pdf",
+    "coverLetterPdf": "output/applications/integrate-associate-technical-lead-qa/Suneina-Jemima-Cheeran-Cover-Letter-Integrate.pdf",
+    "recruiters": []
+  }
+]
