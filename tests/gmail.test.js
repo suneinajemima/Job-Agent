@@ -35,6 +35,8 @@ test('gmail: digest email goes only to contact.email, with PDFs attached and no 
   const mail = gmail.digestEmail(root, '2026-12-01', { digestRun, attachmentName: () => 'acme-qa-CV.pdf', profile: { contact: { email: 'me@example.com' } } });
   assert.equal(mail.to, 'me@example.com');
   assert.equal(mail.subject, 'QA job report 2026-12-01: 3 new jobs, 1 tailored CVs');
+  const split = gmail.digestEmail(root, '2026-12-01', { digestRun: () => ({ date: '2026-12-01', total: 4, applications: [{}, {}], tailored: [{}], untailored: [{}], attachments: [] }), attachmentName: () => 'x.pdf', profile: { contact: { email: 'me@example.com' } } });
+  assert.equal(split.subject, 'QA job report 2026-12-01: 4 new jobs, 1 tailored CVs, 1 not tailored (JD not read)');
   const mime = gmail.buildMime(mail);
   assert.match(mime, /^To: me@example\.com\r\n/);
   assert.match(mime, /filename="acme-qa-CV\.pdf"/);

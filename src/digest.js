@@ -50,6 +50,15 @@ function dueFollowUps({ log = [], rules = {}, now = Date.now(), readDraft = () =
     .map((e) => ({ to: e.to, jobId: e.jobId, firstSentAt: e.at, draft: readDraft(e.jobId, e.to) }));
 }
 
+/** A package counts as tailored only when its CV was rewritten in the job description's words (prepare.js
+ * jdStatus). Entries prepared before jdStatus existed carry none and keep the old label. */
+const isTailored = (a) => !a.jdStatus || a.jdStatus === 'rewritten';
+const UNTAILORED_WHY = {
+  'jd-not-read': 'full JD not readable (the job page was blocked or only the alert snippet was available)',
+  'no-rewrite': 'full JD read, but no rewrite was written in this run',
+};
+const untailoredWhy = (a) => UNTAILORED_WHY[a.jdStatus] || 'not rewritten in the job\'s words';
+
 /** Turns all inputs into report sections. Pure: no file access. */
 function buildDigest({ discovery, extra = [], seen = [], date, applications = [], followUps = [], portals = [], sentLog = [] }) {
   const seenSet = seenSetOf(seen);
@@ -84,7 +93,8 @@ function buildDigest({ discovery, extra = [], seen = [], date, applications = []
   }));
   return {
     date, sections, total: all.length, newKeys: [...new Set([...all, ...apps].flatMap(jobKeys))],
-    applications: apps, blocked: applications.filter((a) => a.blocked), followUps, portals,
+    applications: apps, tailored: apps.filter(isTailored), untailored: apps.filter((a) => !isTailored(a)),
+    blocked: applications.filter((a) => a.blocked), followUps, portals,
   };
 }
 
@@ -95,9 +105,12 @@ const TITLES = {
   found: 'Found via Indeed, web search and alert emails',
 };
 const CREDIT = 'Jobs from Remotive (remotive.com), Remote OK (remoteok.com), Jobicy (jobicy.com), Himalayas (himalayas.app), We Work Remotely (weworkremotely.com), Indeed and company careers pages. Each title links to the original posting; apply there.';
+const TAILORED_INTRO = 'Each CV is rewritten in the job description\'s own words for the skills you have (same facts and numbers), with the job title as headline and a Key Skills line in the job wording. The PDFs are attached when the email tool allows it, otherwise they are in the folders named below. You apply on the portal yourself.';
+const UNTAILORED_INTRO = 'These CVs are your master CV with only the job title as headline and a reorder: nothing was matched to the job description word for word (the reason is under each job). Before applying, open the link, paste the full description in Claude Code and run /tailor <job id>.';
 const summary = (d) => [
   d.total ? `${d.total} new job(s) since the last report.` : 'No new matching jobs today.',
-  `${d.applications.length} tailored application(s) ready.`,
+  `${d.tailored.length} CV(s) tailored to the job description.`,
+  d.untailored.length ? `${d.untailored.length} CV(s) NOT tailored (full JD not readable or not rewritten yet).` : '',
   d.followUps.length ? `${d.followUps.length} follow-up(s) due.` : '',
 ].filter(Boolean).join(' ');
 
@@ -109,10 +122,17 @@ function toMarkdown(d) {
     rows.forEach((r) => L.push(`| [${r.title}](${r.url}) | ${r.company} | ${r.where} | ${r.source} | ${r.reason} |`));
     L.push('');
   }
-  if (d.applications.length) {
-    L.push(`## Tailored applications (${d.applications.length})`, '', 'Each CV is your master CV tailored for the job: headline set to the job title, a Key Skills line in the job wording for skills you have, everything else only reordered (no skills added). The PDFs are attached when the email tool allows it, otherwise they are in the folders named below. You apply on the portal yourself.', '');
-    d.applications.forEach((a) => {
+  const appGroups = [
+    [d.tailored, `Tailored to the job description (${d.tailored.length})`, TAILORED_INTRO],
+    [d.untailored, `CV NOT tailored to the job description (${d.untailored.length})`, UNTAILORED_INTRO],
+  ];
+  for (const [apps, heading, intro] of appGroups) {
+    if (!apps.length) continue;
+    L.push(`## ${heading}`, '', intro, '');
+    apps.forEach((a) => {
       L.push(`### [${a.title}](${a.url}) at ${a.company}`, '',
+        ...(isTailored(a) ? [] : [`- NOT tailored: ${untailoredWhy(a)}. Job id: ${a.jobId}`]),
+        ...(a.exactWording ? [`- Exact JD wording: ${a.exactWording.present} of ${a.exactWording.total} skills word for word`] : []),
         `- Match score: ${a.score}/100. Where: ${a.location || 'not stated'}. Source: ${a.source || ''}`,
         `- CV: ${a.cvPdf || 'PDF not built (Word file only)'}`,
         `- Cover letter: ${a.coverLetterPdf || 'PDF not built (text in cover-letter.md)'}`,
@@ -158,11 +178,17 @@ function toHtml(d) {
     P.push(`<h3 style="margin:18px 0 6px">${esc(TITLES[k])} (${rows.length})</h3>`,
       ...table(['Job', 'Company', 'Where', 'Source', 'Why'], rows.map((r) => [`<a href="${esc(r.url)}">${esc(r.title)}</a>`, esc(r.company), esc(r.where), esc(r.source), esc(r.reason)])));
   }
-  if (d.applications.length) {
-    P.push(`<h3 style="margin:22px 0 6px">Tailored applications (${d.applications.length})</h3>`,
-      '<p>Each CV is your master CV tailored for the job: headline set to the job title, a Key Skills line in the job wording for skills you have, everything else only reordered (no skills added). The PDFs are attached when the email tool allows it, otherwise they are in the folders named below. You apply on the portal yourself.</p>');
-    d.applications.forEach((a) => {
+  const appGroups = [
+    [d.tailored, `Tailored to the job description (${d.tailored.length})`, TAILORED_INTRO],
+    [d.untailored, `CV NOT tailored to the job description (${d.untailored.length})`, UNTAILORED_INTRO],
+  ];
+  for (const [apps, heading, intro] of appGroups) {
+    if (!apps.length) continue;
+    P.push(`<h3 style="margin:22px 0 6px">${esc(heading)}</h3>`, `<p>${esc(intro)}</p>`);
+    apps.forEach((a) => {
       P.push(`<h4 style="margin:16px 0 4px"><a href="${esc(a.url)}">${esc(a.title)}</a> at ${esc(a.company)}</h4>`,
+        ...(isTailored(a) ? [] : [`<p style="margin:2px 0;color:#a00"><b>NOT tailored:</b> ${esc(untailoredWhy(a))}. Job id: ${esc(a.jobId)}</p>`]),
+        ...(a.exactWording ? [`<p style="margin:2px 0">Exact JD wording: ${esc(a.exactWording.present)} of ${esc(a.exactWording.total)} skills word for word</p>`] : []),
         `<p style="margin:2px 0">Match score: <b>${esc(a.score)}/100</b>. Where: ${esc(a.location || 'not stated')}. Source: ${esc(a.source || '')}</p>`,
         `<p style="margin:2px 0">CV: ${esc(a.cvPdf || 'PDF not built (Word file only)')}</p>`,
         `<p style="margin:2px 0">Cover letter: ${esc(a.coverLetterPdf || 'PDF not built (text in cover-letter.md)')}</p>`,

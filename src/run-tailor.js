@@ -14,11 +14,16 @@ const { convertToPdf } = require('./tailoring/pdf');
 const { coverLetterFileName } = require('./tailoring/cover-letter');
 const { jobKeywords, keywordCoverage } = require('./tailoring/keywords');
 const { profileText } = require('./scoring/score');
-const { rewrittenMaster, exactCoverage } = require('./tailoring/rewrite');
+const { rewrittenMaster, exactCoverage, jdStatus } = require('./tailoring/rewrite');
 
 /** report.md section: which bullets were reworded for this job, which were refused, and the JD points covered. */
 function rewriteSection(job, vetted, exact) {
-  if (!job.cvRewrite) return ['### Rewritten for this job', '- No rewrite yet: the CV uses the master wording (reordered). /tailor writes one after reading the full description.', ''];
+  if (jdStatus(job) === 'jd-not-read') {
+    return ['### CV not tailored: full JD not readable',
+      '- Only the alert snippet or title was available (the job page was blocked or not found elsewhere), so the CV keeps the master wording with the job title as headline.',
+      `- To tailor it: open ${job.url}, paste the full description in Claude Code and run /tailor ${job.id}.`, ''];
+  }
+  if (!job.cvRewrite) return ['### CV not tailored yet', '- The full description is in the job file but no rewrite was written yet: the CV uses the master wording (reordered). Run /tailor to rewrite it in the job\'s words.', ''];
   const a = vetted.accepted;
   const covered = vetted.jdPoints.filter((p) => p.coveredBy);
   const gaps = vetted.jdPoints.filter((p) => !p.coveredBy);

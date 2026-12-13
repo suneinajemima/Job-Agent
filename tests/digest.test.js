@@ -135,3 +135,21 @@ test('prepare: jobs already sent in an earlier report are not tailored again', (
   const picked = selectJobs([job('a', 'Acme'), job('b', 'Globex')], { profile, alreadySent: new Set(jobKeys({ company: 'Acme', title: 'QA Automation Engineer' })) });
   assert.deepEqual(picked.map((p) => p.job.id), ['b']);
 });
+
+test('digest: a CV whose job description could not be read is listed as NOT tailored, never as tailored', () => {
+  const app = (jobId, jdStatus, extra = {}) => ({ jobId, title: 'QA Engineer', company: jobId, url: `https://x/${jobId}`, blocked: false, score: 60, gaps: [], notes: [], recruiters: [], jdStatus, ...extra });
+  const d = buildDigest({
+    discovery: { pass: [], uncertain: [] }, date: '2026-12-13',
+    applications: [app('ciklum', 'rewritten', { exactWording: { present: 17, total: 17 } }), app('jove', 'jd-not-read'), app('acme', 'no-rewrite')],
+  });
+  assert.deepEqual(d.tailored.map((a) => a.jobId), ['ciklum']);
+  assert.deepEqual(d.untailored.map((a) => a.jobId), ['jove', 'acme']);
+  const md = toMarkdown(d);
+  assert.match(md, /1 CV\(s\) tailored to the job description\. 2 CV\(s\) NOT tailored/);
+  assert.match(md, /## Tailored to the job description \(1\)[\s\S]*ciklum[\s\S]*Exact JD wording: 17 of 17/);
+  assert.match(md, /## CV NOT tailored to the job description \(2\)[\s\S]*NOT tailored: full JD not readable[\s\S]*Job id: jove/);
+  assert.match(md, /NOT tailored: full JD read, but no rewrite was written/);
+  const html = toHtml(d);
+  assert.match(html, /CV NOT tailored to the job description \(2\)/);
+  assert.match(html, /<b>NOT tailored:<\/b> full JD not readable/);
+});
