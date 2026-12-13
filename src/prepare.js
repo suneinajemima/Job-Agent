@@ -7,6 +7,7 @@
 // Tailoring reorders the master CV, leads the headline with the job title and adds job wording the profile supports; the faithfulness check runs on every package.
 const fs = require('node:fs');
 const path = require('node:path');
+const { jdStatus } = require('./tailoring/rewrite');
 const { loadProfile } = require('./config/load');
 const { scoreJob } = require('./scoring/score');
 const { currentResults } = require('./current-results');
@@ -111,6 +112,8 @@ function prepare({ root = ROOT, date = today(), limit = Infinity, createOnly = f
       jobId: job.id, title: job.title, company: job.company, url: job.url, location: job.location,
       source: job.sourceName || job.source, notes: job.eligibilityNotes || [],
       blocked: Boolean(r.blocked), score: r.result ? r.result.score : null,
+      jdStatus: jdStatus(job),
+      exactWording: r.exact && r.exact.total ? { present: r.exact.present.length, total: r.exact.total } : null,
       gaps: r.result ? r.result.missing.map((m) => m.label) : [],
       cvPdf: pdf ? path.join('output', 'applications', job.id, pdf) : null,
       coverLetterPdf: pdfs.coverLetter ? path.join('output', 'applications', job.id, pdfs.coverLetter) : null,

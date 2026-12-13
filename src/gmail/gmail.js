@@ -132,7 +132,9 @@ function digestEmail(root, date, { digestRun, attachmentName, profile }) {
   const html = fs.readFileSync(path.join(root, 'output', `digest-${d.date}.html`), 'utf8');
   const text = fs.readFileSync(path.join(root, 'output', `digest-${d.date}.md`), 'utf8');
   const { attached, skipped } = pickAttachments(d.attachments, attachmentName);
-  const subject = `QA job report ${d.date}: ${d.total} new jobs, ${d.applications.length} tailored CVs`;
+  const tailored = (d.tailored || d.applications || []).length;
+  const untailored = (d.untailored || []).length;
+  const subject = `QA job report ${d.date}: ${d.total} new jobs, ${tailored} tailored CVs${untailored ? `, ${untailored} not tailored (JD not read)` : ''}`;
   return { to, subject, html, text, attachments: attached, skipped, date: d.date };
 }
 

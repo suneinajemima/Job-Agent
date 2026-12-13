@@ -107,7 +107,7 @@ test('report: lists applications with recruiters, DMs, emails and follow-ups, po
   assert.equal(d.applications.length, 1);
   assert.equal(d.applications[0].recruiters[0].emailStatus, 'sent');
   const md = toMarkdown(d);
-  ['Tailored applications (1)', 'Priya Nair', 'LinkedIn DM', 'Following up: QA Engineer', 'Follow-ups due (1)', 'Portals tracked (1)', 'Blocked by the faithfulness check', 'Gaps (not claimed): Python']
+  ['Tailored to the job description (1)', 'Priya Nair', 'LinkedIn DM', 'Following up: QA Engineer', 'Follow-ups due (1)', 'Portals tracked (1)', 'Blocked by the faithfulness check', 'Gaps (not claimed): Python']
     .forEach((s) => assert.ok(md.includes(s), s));
   const html = toHtml(d);
   assert.match(html, /<a href="https:\/\/linkedin.com\/in\/priya">profile<\/a>/);
