@@ -1,0 +1,44 @@
+[
+  {
+    "jobId": "jobgether-senior-software-test-engineer",
+    "title": "Senior Software Test Engineer",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/24618434-219b-49c2-87cf-639ef0e702e9",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 66,
+    "gaps": [
+      "Performance / load testing",
+      "Security testing"
+    ],
+    "cvPdf": "output/applications/jobgether-senior-software-test-engineer/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-senior-software-test-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "velocix-solutions-usa-inc-software-developers-testers",
+    "title": "Software Developers/Testers",
+    "company": "Velocix Solutions USA Inc.",
+    "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/software-developers-testers",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 61,
+    "gaps": [
+      "Python",
+      "Docker",
+      "AWS / Azure / cloud",
+      "Linux / Unix"
+    ],
+    "cvPdf": "output/applications/velocix-solutions-usa-inc-software-developers-testers/Suneina-Jemima-Cheeran-CV-Velocix-Solutions-USA-Inc.pdf",
+    "coverLetterPdf": "output/applications/velocix-solutions-usa-inc-software-developers-testers/Suneina-Jemima-Cheeran-Cover-Letter-Velocix-Solutions-USA-Inc.pdf",
+    "recruiters": []
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "velocix-solutions-usa-inc-software-developers-testers",
+  "source": "himalayas",
+  "sourceName": "Himalayas",
+  "title": "Software Developers/Testers",
+  "company": "Velocix Solutions USA Inc.",
+  "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/software-developers-testers",
+  "location": "India",
+  "postedAt": "2026-12-13T19:15:14.000Z",
+  "description": "Requirements\nExperience\n\n7 to 15 years of experience in software development and/or test automation roles\n\nProven experience in automation testing with strong coding skills\n\nTechnical Skills\n\nStrong programming skills in Python\n\nExperience in test automation frameworks (e.g., Robot Framework, PyTest, Selenium, or similar)\n\nGood understanding of software development principles, data structures, and debugging\n\nExperience developing automation frameworks, libraries, and reusable test utilities\n\nAbility to contribute to small development tasks, simulators, mock services, and internal tools\n\nStrong knowledge of REST APIs, HTTP protocols, and backend services\n\nExperience with Linux-based environments\n\nWorking knowledge of SQL / NoSQL databases\n\nExperience with Git / GitLab or similar version control systems\n\nFamiliarity with CI/CD pipelines and integrating automation into CI workflows\n\nWorking experience in Agile / Scrum methodologies\n\nSoft Skills / Interpersonal Level\n\nStrong analytical and problem-solving skills\n\nGood communication skills with the ability to work effectively in cross-functional teams\n\nAbility to understand complex systems and end-to-end workflows\n\nProactive mindset with strong ownership of quality and deliverables\n\nWillingness to learn and adapt across both development and testing responsibilities\n\nGood to have:\n\nExperience in video streaming / OTT technologies\n\nExposure to performance, scalability, or non-functional testing\n\nExperience working with cloud-native applications (AWS / GCP)\n\nKnowledge of containerization and test environments (Docker, Kubernetes – basic level)\n\nQualifications:\nBachelor’s or Master’s degree in Computer Science, Software Engineering or Related field\n\nRoles and Responsibilities:\nAutomation & Quality Engineering\n\nDesign, develop, and maintain automation test frameworks and scripts using Python\n\nAutomate functional, regression, integration, and system-level test scenarios\n\nEnsure automation coverage for new features and regression scenarios\n\nIntegrate automation tests into CI/CD pipelines for continuous quality validation\n\nDevelopment Contributions\n\nDevelop small application features, test utilities, simulators, and mock services as required\n\nCollaborate with developers to understand implementation details and improve testability\n\nAssist in debugging issues by analyzing logs, code, and system behavior\n\nCollaboration & Agile Execution\n\nParticipate actively in Agile / Scrum ceremonies (planning, stand-ups, reviews, retrospectives)\n\nWork closely with developers, architects, and manual testers to ensure quality across releases\n\nReview test cases and automation code to improve maintainability and effectiveness\n\nContinuous Improvement\n\nContinuously improve automation frameworks, tools, and testing approaches\n\nIdentify gaps in test coverage and propose improvements\n\nContribute to improving overall engineering and quality practices\n\nOriginally posted on Himalayas",
+  "attribution": "Source: Himalayas (https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/software-developers-testers)",
+  "eligibilityNotes": [
+    "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": "2026-12-14",
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "keySkills": ["REST APIs", "CI/CD pipelines", "Selenium", "SQL", "Git", "Agile", "regression", "integration"],
+    "jdPoints": [
+      { "point": "REST APIs", "coveredBy": "Infosys Software Quality Engineer: Postman API bullet; RestAssured" },
+      { "point": "CI/CD pipelines", "coveredBy": "keySkills (GitHub Actions)" },
+      { "point": "Selenium", "coveredBy": "Infosys Software Quality Engineer: Selenium bullet" },
+      { "point": "SQL", "coveredBy": "Infosys Software Quality Engineer: SQL bullet" },
+      { "point": "Python", "coveredBy": null },
+      { "point": "Linux-based environments", "coveredBy": null },
+      { "point": "Robot Framework", "coveredBy": null },
+      { "point": "PyTest", "coveredBy": null }
+    ]
+  }
+}
