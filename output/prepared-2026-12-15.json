@@ -1,0 +1,49 @@
+[
+  {
+    "jobId": "jobgether-senior-engineer-quality-assurance",
+    "title": "Senior Engineer - Quality Assurance",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/0b0d506b-2005-4c04-8de4-40875b661222",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/jobgether-senior-engineer-quality-assurance/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-senior-engineer-quality-assurance/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "ignitetech-quality-assurance-automation-engineer",
+    "title": "Quality Assurance Automation Engineer",
+    "company": "IgniteTech (via Crossover)",
+    "url": "https://crossover.com/job-roles/quality-assurance/t-a0sIj0000016De3IAE/ignitetech-quality-assurance-automation-engineer",
+    "location": "Remote, any country",
+    "source": "crossover",
+    "notes": [],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/ignitetech-quality-assurance-automation-engineer/Suneina-Jemima-Cheeran-CV-IgniteTech-via-Crossover.pdf",
+    "coverLetterPdf": "output/applications/ignitetech-quality-assurance-automation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-IgniteTech-via-Crossover.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "yash-senior-test-engineer",
+    "title": "Senior Test Engineer",
+    "company": "YASH Technologies, Inc.",
+    "url": "https://www.jobleads.com/in/job/senior-test-engineer--bengaluru--ee078ecc33b9a6160fd967d",
+    "location": "Bengaluru | Remote (India)",
+    "source": "jobleads",
+    "notes": [],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/yash-senior-test-engineer/Suneina-Jemima-Cheeran-CV-YASH-Technologies-Inc.pdf",
+    "coverLetterPdf": "output/applications/yash-senior-test-engineer/Suneina-Jemima-Cheeran-Cover-Letter-YASH-Technologies-Inc.pdf",
+    "recruiters": []
+  }
+]
