@@ -1,0 +1,37 @@
+[
+  {
+    "jobId": "thakral-one-ai-coding-and-data-quality-engineering-analyst",
+    "title": "AI Coding and Data Quality Engineering Analyst",
+    "company": "Thakral One",
+    "url": "https://himalayas.app/companies/thakral-one/jobs/ai-coding-and-data-quality-engineering-analyst",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 84,
+    "gaps": [
+      "Python",
+      "AWS / Azure / cloud"
+    ],
+    "cvPdf": "output/applications/thakral-one-ai-coding-and-data-quality-engineering-analyst/Suneina-Jemima-Cheeran-CV-Thakral-One.pdf",
+    "coverLetterPdf": "output/applications/thakral-one-ai-coding-and-data-quality-engineering-analyst/Suneina-Jemima-Cheeran-Cover-Letter-Thakral-One.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "bitsatom-qa-programmable-platform-engineer",
+    "title": "QA Programmable Platform Engineer",
+    "company": "BitsAtom",
+    "url": "https://www.jobleads.com/in/job/qa-programmable-platform-engineer--india--e9113e18de57ece299fd8dab2d4a2b96d",
+    "location": "India | Remote",
+    "source": "jobleads-alert",
+    "notes": [],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/bitsatom-qa-programmable-platform-engineer/Suneina-Jemima-Cheeran-CV-BitsAtom.pdf",
+    "coverLetterPdf": "output/applications/bitsatom-qa-programmable-platform-engineer/Suneina-Jemima-Cheeran-Cover-Letter-BitsAtom.pdf",
+    "recruiters": []
+  }
+]
