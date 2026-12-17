@@ -1,0 +1,1 @@
+Hi [Name], I have applied for the Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator role at Volga Partners. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Happy to share my CV. Thanks, Suneina

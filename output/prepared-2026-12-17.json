@@ -1,0 +1,61 @@
+[
+  {
+    "jobId": "volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-ev",
+    "title": "Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator",
+    "company": "Volga Partners",
+    "url": "https://weworkremotely.com/remote-jobs/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-evaluator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "location": "Europe Only",
+    "source": "We Work Remotely",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 96,
+    "gaps": [],
+    "cvPdf": "output/applications/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-ev/Suneina-Jemima-Cheeran-CV-Volga-Partners.pdf",
+    "coverLetterPdf": "output/applications/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-ev/Suneina-Jemima-Cheeran-Cover-Letter-Volga-Partners.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "thakral-one-ui-and-bi-test-analyst",
+    "title": "UI and BI Test Analyst",
+    "company": "Thakral One",
+    "url": "https://himalayas.app/companies/thakral-one/jobs/ui-and-bi-test-analyst",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 88,
+    "gaps": [
+      "Python",
+      "AWS / Azure / cloud"
+    ],
+    "cvPdf": "output/applications/thakral-one-ui-and-bi-test-analyst/Suneina-Jemima-Cheeran-CV-Thakral-One.pdf",
+    "coverLetterPdf": "output/applications/thakral-one-ui-and-bi-test-analyst/Suneina-Jemima-Cheeran-Cover-Letter-Thakral-One.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "paralucent-quality-analyst-pl9118",
+    "title": "Quality Analyst  (PL9118)",
+    "company": "Paralucent",
+    "url": "https://himalayas.app/companies/paralucent/jobs/quality-analyst-pl9118",
+    "location": "Bangladesh, India, Philippines",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 73,
+    "gaps": [
+      "Cypress",
+      "Python",
+      "Jenkins",
+      "AWS / Azure / cloud"
+    ],
+    "cvPdf": "output/applications/paralucent-quality-analyst-pl9118/Suneina-Jemima-Cheeran-CV-Paralucent.pdf",
+    "coverLetterPdf": "output/applications/paralucent-quality-analyst-pl9118/Suneina-Jemima-Cheeran-Cover-Letter-Paralucent.pdf",
+    "recruiters": []
+  }
+]
