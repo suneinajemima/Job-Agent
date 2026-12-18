@@ -1,0 +1,105 @@
+[
+  {
+    "jobId": "jobgether-senior-salesforce-quality-engineer",
+    "title": "Senior Salesforce Quality Engineer",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/e8aee142-8836-4e96-a28f-16b8d13cda75",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/jobgether-senior-salesforce-quality-engineer/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-senior-salesforce-quality-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-staff-automation-engineer-platform-engineering-automation-te",
+    "title": "Staff Automation Engineer, Platform Engineering( Automation testing, IVR & Contact Center testing)",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/ac51dde4-26e0-40b7-a37d-23fd92692500",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": true,
+    "score": null,
+    "gaps": [],
+    "cvPdf": null,
+    "coverLetterPdf": null,
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-test-craftsperson-automation-ii",
+    "title": "Test Craftsperson/Automation- II",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/734d0fc0-87ad-4247-a159-50fe64d3257d",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 75,
+    "gaps": [
+      "Cypress",
+      "Cucumber / BDD",
+      "Jenkins",
+      "Linux / Unix"
+    ],
+    "cvPdf": "output/applications/jobgether-test-craftsperson-automation-ii/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-test-craftsperson-automation-ii/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "caylent-web-automation-test-engineer",
+    "title": "Web Automation Test Engineer",
+    "company": "Caylent",
+    "url": "https://jobicy.com/jobs/169603-web-automation-test-engineer-3",
+    "location": "Mexico",
+    "source": "Jobicy",
+    "notes": [],
+    "blocked": false,
+    "score": 72,
+    "gaps": [
+      "Cucumber / BDD",
+      "Python",
+      "Jenkins",
+      "Docker",
+      "AWS / Azure / cloud",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/caylent-web-automation-test-engineer/Suneina-Jemima-Cheeran-CV-Caylent.pdf",
+    "coverLetterPdf": "output/applications/caylent-web-automation-test-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Caylent.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "velocix-solutions-usa-inc-qa-automation-engineer",
+    "title": "QA Automation Engineer",
+    "company": "Velocix Solutions USA Inc.",
+    "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/qa-automation-engineer-7422070892",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 63,
+    "gaps": [
+      "Cucumber / BDD",
+      "Python",
+      "Jenkins",
+      "Docker",
+      "AWS / Azure / cloud",
+      "Linux / Unix",
+      "Performance / load testing"
+    ],
+    "cvPdf": "output/applications/velocix-solutions-usa-inc-qa-automation-engineer/Suneina-Jemima-Cheeran-CV-Velocix-Solutions-USA-Inc.pdf",
+    "coverLetterPdf": "output/applications/velocix-solutions-usa-inc-qa-automation-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Velocix-Solutions-USA-Inc.pdf",
+    "recruiters": []
+  }
+]
