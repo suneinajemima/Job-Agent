@@ -1,38 +1,38 @@
 {
   "remotive": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "calls": 4,
-    "lastCallAt": 1797588003930,
-    "lastRunAt": 1797587823789
+    "lastCallAt": 1797672976382,
+    "lastRunAt": 1797672796326
   },
   "remoteok": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "calls": 1,
-    "lastCallAt": 1797588003986,
-    "lastRunAt": 1797588003986
+    "lastCallAt": 1797672976425,
+    "lastRunAt": 1797672976425
   },
   "weworkremotely": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "calls": 1,
-    "lastCallAt": 1797588004972,
-    "lastRunAt": 1797588004972
+    "lastCallAt": 1797672976801,
+    "lastRunAt": 1797672976801
   },
   "jobicy": {
-    "day": "2026-12-18",
-    "calls": 3,
-    "lastCallAt": 1797588009091,
-    "lastRunAt": 1797588005089
+    "day": "2026-12-19",
+    "calls": 4,
+    "lastCallAt": 1797672982900,
+    "lastRunAt": 1797672976895
   },
   "himalayas": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "calls": 5,
-    "lastCallAt": 1797588017369,
-    "lastRunAt": 1797588009366
+    "lastCallAt": 1797672991138,
+    "lastRunAt": 1797672983133
   },
   "companies": {
-    "day": "2026-12-18",
-    "calls": 18,
-    "lastCallAt": 1797588036707,
-    "lastRunAt": 1797588017409
+    "day": "2026-12-19",
+    "calls": 16,
+    "lastCallAt": 1797673006790,
+    "lastRunAt": 1797672991243
   }
 }
