@@ -1,0 +1,34 @@
+[
+  {
+    "jobId": "ignitetech-crossover-software-quality-assurance-engineer",
+    "title": "Software Quality Assurance Engineer",
+    "company": "IgniteTech (Crossover)",
+    "url": "https://www.crossover.com/jobs/quality-assurance/t-a0sIj0000016DdtIAE/ignitetech-software-quality-assurance-engineer",
+    "location": "Remote, any country",
+    "source": "Crossover (web search)",
+    "notes": [],
+    "blocked": false,
+    "score": 89,
+    "gaps": [
+      "Python"
+    ],
+    "cvPdf": "output/applications/ignitetech-crossover-software-quality-assurance-engineer/Suneina-Jemima-Cheeran-CV-IgniteTech-Crossover.pdf",
+    "coverLetterPdf": "output/applications/ignitetech-crossover-software-quality-assurance-engineer/Suneina-Jemima-Cheeran-Cover-Letter-IgniteTech-Crossover.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "ignitetech-crossover-senior-software-quality-assurance-engineer",
+    "title": "Senior Software Quality Assurance Engineer",
+    "company": "IgniteTech (Crossover)",
+    "url": "https://www.crossover.com/jobs/quality-assurance/t-a0sIj0000016De4IAE/ignitetech-senior-software-quality-assurance-engineer",
+    "location": "Remote",
+    "source": "Crossover (web search)",
+    "notes": [],
+    "blocked": false,
+    "score": 15,
+    "gaps": [],
+    "cvPdf": "output/applications/ignitetech-crossover-senior-software-quality-assurance-engineer/Suneina-Jemima-Cheeran-CV-IgniteTech-Crossover.pdf",
+    "coverLetterPdf": "output/applications/ignitetech-crossover-senior-software-quality-assurance-engineer/Suneina-Jemima-Cheeran-Cover-Letter-IgniteTech-Crossover.pdf",
+    "recruiters": []
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "id": "ignitetech-crossover-software-quality-assurance-engineer",
+  "source": "web search",
+  "sourceName": "Crossover (web search)",
+  "title": "Software Quality Assurance Engineer",
+  "company": "IgniteTech (Crossover)",
+  "url": "https://www.crossover.com/jobs/quality-assurance/t-a0sIj0000016DdtIAE/ignitetech-software-quality-assurance-engineer",
+  "location": "Remote, any country",
+  "postedAt": null,
+  "description": "Software Quality Assurance Engineer\nRemote, any country, full-time (40 hours a week), long-term\nAI-driven QA rather than conventional manual testing or repetitive automation scripting\nSelenium plus one of Python, Java, or JavaScript (from a third-party listing)\nHands-on experience using AI tools for QA workflows\n2-4 years of experience\nThe full description was not read; this text comes from web search results.",
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "summary": "AI-driven QA Engineer with 4+ years of experience designing and implementing scalable test automation solutions across e-commerce, and Salesforce applications. Strong expertise in Selenium, Java, JavaScript/TypeScript, Playwright, API automation, REST Assured, SQL, and CI/CD, with hands-on experience building maintainable frameworks using POM, fixtures. Experienced in integrating Generative AI, LLMs, AI Agents, and Model Context Protocol (MCP) into Playwright-based testing workflows with Jira, GitHub, API, Playwright, and Database integrations. Hands-on experience with LLM evaluation using DeepEval to assess AI-generated outputs.",
+    "bullets": [],
+    "keySkills": ["AI tools for QA workflows"],
+    "jdPoints": [
+      { "point": "AI-driven QA", "coveredBy": "summary (Qburst GenAI bullets)" },
+      { "point": "Selenium", "coveredBy": "Infosys Software Quality Engineer" },
+      { "point": "Java", "coveredBy": "Infosys Software Quality Engineer tech line" },
+      { "point": "JavaScript", "coveredBy": "Infosys Software Quality Analyst tech line" },
+      { "point": "AI tools for QA workflows", "coveredBy": "keySkills (AI coding assistants bullet)" },
+      { "point": "Python", "coveredBy": null }
+    ]
+  },
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": "2026-12-22"
+}
