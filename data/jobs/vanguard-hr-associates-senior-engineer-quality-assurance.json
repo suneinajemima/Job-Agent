@@ -1,0 +1,50 @@
+{
+  "id": "vanguard-hr-associates-senior-engineer-quality-assurance",
+  "source": "naukri-alert",
+  "sourceName": "Naukri recruiter outreach email",
+  "title": "Senior Engineer - Quality Assurance (Manual + Automation Testing)",
+  "company": "Vanguard HR Associates",
+  "url": "https://www.naukri.com/jd?f=231226818129&mid=231226818129",
+  "location": "Remote/WFH (India)",
+  "postedAt": "2026-12-23",
+  "queuedOn": "2026-12-23",
+  "description": "Senior Engineer - Quality Assurance (Manual + Automation Testing)\nLocation: Remote/WFH\nExperience: 3-5 Years\nNotice Period: Immediate Joiners Only\nShift Timings: UK Shifts (01 PM-10 PM)\nLooking for the candidates from Payment, Finance, Fintech, Banking, Insurance, Capital Market, Investment Banking Domain.\nRole is Majorly of Manual Testing and Automation Testing(60% Manual and 40% Automation Testing)\nCandidate must be a Graduate/Postgraduate with proven experience in QA Engineering field.\nCandidates have 3 to 5 years of experience in the Quality Engineering field.\nCandidate has strong knowledge of software QA methodologies, tools, and processes, hands-on experience in using tooling for Test Case Management and Defect Management.\nUtilize AI-assisted tools to improve test coverage, perform intelligent test case generation, support code reviews for risk-based test planning, and optimize both manual and automation testing efforts.\nStrong Analytical, logical reasoning, problem-solving skills with Good Aptitude and communication.\nFlexible to work in designated shift hours to facilitate global communication.\nBe willing to help your teammates, share your knowledge with them, and learn from them.\nBe open to receiving constructive feedback and turning it into process improvements.\nAnalyse and interpret business requirements and end-user feedback to provide meaningful and timely inputs and apply analysis to the testing process.\nCreate comprehensive Testing Strategies/ Plans, describing the testing scope, strategy, techniques, approach, and test data that you will use to test new features.\nReport defects for issues found under testing and manage the defect through its life cycle.\nCreate Test cases, relevant test execution reports and bug reports and use them to convey current state of feature under test.\nCollaboratively work with the design and development team members to resolve identified issues/bugs in timely manner.\nApply the functionality knowledge and understanding to determine the impacted testing areas and come up with the relevant regression testing scope, plan, and timelines.\nDo regression, exploratory testing along with planned and documented testing for new features.\nDo automation planning towards automation testing of features and create automation scripts at UI and API levels using appropriate tools.\nTake a stand and share views on the quality of feature under test, back it up with necessary data and metrics, use it to provide (or not provide) release sign off.\nDo defect analysis of bugs found in Production environment and come up with systemized solutions to avoid these occurrences in the future.\nCollaboratively work across all areas of IT development, actively liaising with developers and business stakeholders to improve overall quality and performance.",
+  "descriptionSource": "Naukri recruiter email (read 2026-12-23)",
+  "recruiters": [
+    { "name": "Devanshu", "title": "Recruiter, Vanguard HR Associates", "email": "dbetal@vanassociates.com", "emailSource": "Job post sent by Vanguard HR Associates as a Naukri job invite (2026-12-23)", "foundVia": "Naukri job invite email" }
+  ],
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "summary": "QA Automation Engineer with 4+ years of experience in the Quality Engineering field, building automation scripts at UI and API levels with Playwright, TypeScript/JavaScript, Selenium, REST Assured, SQL, and CI/CD, using maintainable frameworks with POM and fixtures across e-commerce and Salesforce applications. Experienced in using AI-assisted tools and LLM-powered AI Agents with Model Context Protocol (MCP) in testing workflows, with LLM evaluation using DeepEval to assess AI-generated outputs.",
+    "bullets": [
+      { "role": 1, "from": "Using AI coding assistants such as GitHub Copilot and Claude to accelerate test automation development, debugging, test design, and code optimization", "text": "Utilize AI-assisted tools such as GitHub Copilot and Claude to accelerate test automation development, debugging, test design, and code optimization." },
+      { "role": 1, "from": "AI-agent-based testing workflows involving test planning, test generation, failure analysis, and test healing.", "text": "AI-agent-based testing workflows involving test planning, intelligent test case generation, failure analysis, and test healing." },
+      { "role": 2, "from": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior while contributing to 30% increase in regression automation coverage across 80+ workflows.", "text": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior and helping improve test coverage, with a 30% increase in regression automation coverage across 80+ workflows." },
+      { "role": 2, "from": "Reviewed user stories and acceptance criteria to identify requirement gaps and improve testability before development, reducing requirement-related rework and defects by 15% across 25+ sprints.", "text": "Analyse and interpret business requirements through user stories and acceptance criteria to identify requirement gaps and improve testability before development, reducing requirement-related rework and defects by 15% across 25+ sprints." },
+      { "role": 2, "from": "Led structured exploratory testing to identify edge cases, usability issues, and hidden defects, uncovering 50+ defects across 30+ releases.", "text": "Led structured exploratory testing to identify edge cases, usability issues, and hidden defects for the feature under test, uncovering 50+ defects across 30+ releases." },
+      { "role": 2, "from": "Logged and tracked 200+ defects in Jira with detailed reproduction steps, logs, and screenshots/videos, while collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%.", "text": "Report defects and manage the defect through its life cycle: logged and tracked 200+ defects in Jira with detailed bug reports, reproduction steps, logs, and screenshots/videos, collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%." }
+    ],
+    "keySkills": ["software QA methodologies", "Test Case Management", "Defect Management", "defect analysis", "regression testing scope", "test data", "test execution reports", "release sign off"],
+    "jdPoints": [
+      { "point": "Quality Engineering field", "coveredBy": "summary: 4+ years of QA" },
+      { "point": "software QA methodologies", "coveredBy": "keySkills (Agile, SDLC, STLC in profile)" },
+      { "point": "Test Case Management", "coveredBy": "keySkills (Jira, test planning and execution)" },
+      { "point": "Defect Management", "coveredBy": "keySkills (Jira defect lifecycle)" },
+      { "point": "AI-assisted tools", "coveredBy": "Infosys Software Quality Analyst: Copilot and Claude bullet" },
+      { "point": "improve test coverage", "coveredBy": "Infosys Software Quality Engineer: regression coverage bullet" },
+      { "point": "intelligent test case generation", "coveredBy": "Infosys Software Quality Analyst: agent workflows bullet" },
+      { "point": "business requirements", "coveredBy": "Infosys Software Quality Engineer: user stories bullet" },
+      { "point": "Report defects", "coveredBy": "Infosys Software Quality Engineer: Jira bullet" },
+      { "point": "defect through its life cycle", "coveredBy": "Infosys Software Quality Engineer: Jira bullet" },
+      { "point": "bug reports", "coveredBy": "Infosys Software Quality Engineer: Jira bullet" },
+      { "point": "exploratory testing", "coveredBy": "Infosys Software Quality Engineer: exploratory bullet" },
+      { "point": "feature under test", "coveredBy": "Infosys Software Quality Engineer: exploratory bullet" },
+      { "point": "automation scripts", "coveredBy": "summary" },
+      { "point": "UI and API levels", "coveredBy": "summary" },
+      { "point": "Manual Testing", "coveredBy": null },
+      { "point": "Banking", "coveredBy": null }
+    ]
+  },
+  "confirmedStatements": [],
+  "applicationAnswers": {}
+}

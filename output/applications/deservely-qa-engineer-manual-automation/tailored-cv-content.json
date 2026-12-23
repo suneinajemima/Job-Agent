@@ -1,0 +1,146 @@
+{
+  "name": "Suneina Jemima Cheeran",
+  "headline": "QA Engineer - Manual & Automation — GenAI — Playwright — API Testing — CI/CD — AI Agents",
+  "contact": [
+    {
+      "text": "+971 502342771"
+    },
+    {
+      "text": "+918921504456"
+    },
+    {
+      "text": "suneinajemima@gmail.com",
+      "url": "mailto:suneinajemima@gmail.com"
+    },
+    {
+      "text": "www.linkedin.com/in/suneina-cheeran",
+      "url": "https://www.linkedin.com/in/suneina-cheeran/"
+    },
+    {
+      "text": "https://github.com/suneinajemima",
+      "url": "https://github.com/suneinajemima"
+    }
+  ],
+  "summary": "Automation-focused QA Engineer with 4+ years of experience designing and implementing scalable test automation solutions across e-commerce, and Salesforce applications. Strong expertise in Playwright, TypeScript/JavaScript, Selenium, API automation, REST Assured, SQL, and CI/CD, with hands-on experience building maintainable frameworks using POM, fixtures. Experienced in integrating Generative AI, LLMs, AI Agents, and Model Context Protocol (MCP) into Playwright-based testing workflows with Jira, GitHub, API, Playwright, and Database integrations. Hands-on experience with LLM evaluation using DeepEval to assess AI-generated outputs.",
+  "skills": [
+    {
+      "label": "Test Automation",
+      "text": ": Playwright (primary), Selenium Webdriver, TestNG, JUnit, Test Automation Framework Design, Page Object Model (POM)"
+    },
+    {
+      "label": "GenAI in Testing",
+      "text": ": LLMs, Agentic AI, MCP, AI-assisted Test Generation, AI-powered Test Healing, Prompt Engineering"
+    },
+    {
+      "label": "AI Testing",
+      "text": ": LLM Evaluation, DeepEval, AI Test Automation"
+    },
+    {
+      "label": "MCP",
+      "text": ": Jira MCP, GitHub MCP, Playwright MCP, API MCP, Database MCP"
+    },
+    {
+      "label": "API Testing",
+      "text": ": Postman, RestAssured"
+    },
+    {
+      "label": "CI/CD & DevOps",
+      "text": ": Git, GitHub Actions, Maven, automated regression pipelines"
+    },
+    {
+      "label": "Programming Languages",
+      "text": ": JavaScript, TypeScript, Java, C"
+    },
+    {
+      "label": "Databases",
+      "text": ": MySQL"
+    },
+    {
+      "label": "Testing Types",
+      "text": ": Automation testing, Functional testing, Regression testing, API testing, UAT, Integration testing, Smoke Testing, sanity testing, Cross-Browser Testing, Database Testing"
+    },
+    {
+      "label": "Defect and Test Management",
+      "text": ": SDLC, STLC, Jira, Test Planning, Test Execution, Defect lifecycle, L3 support"
+    },
+    {
+      "label": "Development Methodologies",
+      "text": ": Agile (Scrum and Kanban), Waterfall"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior QA",
+      "dates": "May 2026 – September 2026",
+      "company": "Qburst",
+      "tech": "Playwright, TypeScript/JavaScript, GenAI, LLMs, MCP, AI Agents, DeepEval",
+      "bullets": [
+        "Engineered a GenAI-integrated Playwright automation system leveraging LLMs and Playwright Agents, including Planner, Generator, and Healer agents, to automate test planning, test generation, execution, failure analysis, and self-healing of automation workflows.",
+        "Integrated Model Context Protocol (MCP) servers for Jira, GitHub, Playwright, APIs, and databases, enabling LLM-powered agents to securely access requirements, source code, test artifacts, application interfaces, and backend data within a unified QA workflow.",
+        "Applied prompt engineering, LLM context management, agent orchestration, tool calling, and structured outputs to improve the reliability of AI-generated test scenarios and automation code, establishing an AI-assisted testing workflow that reduced repetitive QA activities by 60%.",
+        "Evaluated and validated GenAI-powered testing workflows by assessing LLM outputs for correctness, relevance, consistency, and robustness, contributing to the adoption of AI-assisted QA practices within the automation framework.",
+        "Implemented LLM evaluation using DeepEval to validate GenAI-powered testing workflows, applying metrics such as task completion, response correctness, relevance, and faithfulness to assess agent outputs and identify inconsistencies in AI-generated test scenarios and automation workflows."
+      ]
+    },
+    {
+      "title": "Software Quality Analyst",
+      "dates": "June 2024 – May 2026",
+      "company": "Infosys",
+      "tech": "Playwright, JavaScript, RestAssured, Salesforce",
+      "bullets": [
+        "Designed end-to-end automation frameworks in Playwright for UI, API, and functional testing for cross-browser testing cutting execution time by 40%.",
+        "Implemented Page Object Model (POM) design pattern in automation scripts, improving code reusability and reducing test maintenance effort by 30%.",
+        "Using AI coding assistants such as GitHub Copilot and Claude to accelerate test automation development, debugging, test design, and code optimization",
+        "Working with Playwright and AI-assisted testing workflows for generating, analyzing, and maintaining automated test cases.",
+        "AI-agent-based testing workflows involving test planning, test generation, failure analysis, and test healing.",
+        "Experience working with LLM-based applications and understanding key testing considerations such as prompt validation, response accuracy, hallucination checks, context handling, and functional validation of AI-generated outputs."
+      ]
+    },
+    {
+      "title": "Software Quality Engineer",
+      "dates": "March 2022 – June 2024",
+      "company": "Infosys",
+      "tech": "Selenium, Java, Postman, SQL, GitHub Actions",
+      "bullets": [
+        "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior while contributing to 30% increase in regression automation coverage across 80+ workflows.",
+        "Performed API testing using Postman validating request/response payloads, status codes, and data integrity across 50+ APIs; implemented API chaining to validate end-to-end microservice workflows",
+        "Validated backend data flows and ensured UI-to-database data integrity using SQL queries, executing 100+ database validation scenarios and improving detection of backend/data-related defects by 20%.",
+        "Reviewed user stories and acceptance criteria to identify requirement gaps and improve testability before development, reducing requirement-related rework and defects by 15% across 25+ sprints.",
+        "Led structured exploratory testing to identify edge cases, usability issues, and hidden defects, uncovering 50+ defects across 30+ releases.",
+        "Logged and tracked 200+ defects in Jira with detailed reproduction steps, logs, and screenshots/videos, while collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Government Engineering College, Kozhikode",
+      "location": "Kozhikode, Kerala",
+      "degree": "M.Tech. in Signal Processing, Electronics and Communication",
+      "years": "2020 – 2022"
+    },
+    {
+      "institution": "College of Engineering, Chengannur",
+      "location": "Chengannur, Kerala",
+      "degree": "B.Tech. in Electrical and Electronics Engineering",
+      "years": "Aug 2016 – May 2020"
+    }
+  ],
+  "certifications": [
+    "ISTQB Certified Tester - Foundation Level",
+    "Lean Six Sigma White Belt",
+    "HackerRank SQL Certification"
+  ],
+  "publications": [
+    {
+      "lines": [
+        "Design and Implementation of a Low-Complexity Continuously Variable Digital Filter Using a Novel Farrow-Equivalent-Newton Structure-Based Fractional Delay Filters",
+        "IEEE Trans. Circuits Syst. I, 72(7), 3425–3435. DOI: 10.1109/TCSI.2025.3560980"
+      ]
+    }
+  ],
+  "achievements": [
+    "Guided and supported junior QA engineers through technical challenges, fostering a culture of knowledge sharing and quality ownership.",
+    "Stepped in as acting QA lead to coordinate testing efforts, prioritize tasks, and ensure on-time delivery during multiple project cycles.",
+    "Honored with multiple “Insta Awards” for dedication and technical excellence in automation and project delivery and commended by the client for exceptional ownership, reliability, and key contributions that ensured the success of a major transformation initiative."
+  ]
+}

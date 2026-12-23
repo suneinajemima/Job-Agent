@@ -1,0 +1,58 @@
+{
+  "id": "populosoft-ai-quality-engineer",
+  "source": "web-search",
+  "sourceName": "Populosoft careers page",
+  "title": "AI Quality Engineer",
+  "company": "Populosoft",
+  "url": "https://www.populosoft.com/careers/ai-quality-engineer-remote",
+  "location": "Remote - worldwide",
+  "postedAt": "2026-10-21",
+  "queuedOn": "2026-12-23",
+  "description": "AI Quality Engineer - Remote (Freelance)\n100% remote, worldwide. Freelance, $10/hour, project-based hours. Apply by 31 January 2027.\nPopulosoft is looking for a freelance AI Quality Engineer who loves working with AI. You'll test our clients' web apps, APIs and AI-powered features with Playwright and AI-assisted test writing, and grow with a team that builds AI products of its own. Fully remote, open worldwide, $10/hour.\nAs an AI Quality Engineer, you'll test web applications, APIs and AI/LLM-powered features for our clients.\nThis is a freelance (contractor) role. Work is project-based: hours depend on client projects, and there is no guaranteed minimum.\n100% remote. Open to applicants worldwide; we especially welcome applicants based in Bulgaria and the EU.\nYou must be able to work as an independent contractor (freelancer) where you live.\nWhat you'll do\nAutomate end-to-end tests for web applications with Playwright.\nTest REST APIs, both manually and in code: functionality, error handling and data validation.\nTest AI and LLM-powered features: check answers for accuracy, consistency and safety, and find the edge cases where they fail.\nWrite tests faster with AI assistance, and review every generated test critically before it ships.\nWrite clear, complete bug reports that developers can act on without back-and-forth.\nHelp us adopt new AI-driven ways of testing as the tools evolve.\nWhat we're looking for\nGenuine enthusiasm for AI: you enjoy working with powerful technologies like AI, and you're eager to keep learning new AI skills as they evolve.\nAI literacy: you already use AI tools in your daily work, and you're critical of their output.\nAmbition to grow: we want people who can expand into bigger roles over time.\nHands-on Playwright experience (TypeScript, JavaScript or Python).\nAPI testing experience, with Postman or in code.\nStrong written English. All work and reporting is in English.\nReliability in a remote, mostly asynchronous setup, and the curiosity to try to break things.\nNo minimum years of experience. Show us what you can do.\nNice to have\nExperience testing AI/LLM features, or with LLM evaluation approaches (prompt test sets, automated output checks).\nRunning test suites in CI (for example GitHub Actions).\nPrevious freelance or client-facing QA work.\nISTQB Foundation Level.",
+  "descriptionSource": "https://www.populosoft.com/careers/ai-quality-engineer-remote (read 2026-12-23)",
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "summary": "QA Automation Engineer with 4+ years of experience testing web apps and APIs with Playwright, TypeScript/JavaScript, Selenium, REST Assured, SQL, and CI/CD across e-commerce and Salesforce applications. Experienced in AI-assisted test writing with LLM-powered AI Agents and Model Context Protocol (MCP), with LLM evaluation using DeepEval to assess AI-generated outputs.",
+    "bullets": [
+      { "role": 0, "from": "Evaluated and validated GenAI-powered testing workflows by assessing LLM outputs for correctness, relevance, consistency, and robustness, contributing to the adoption of AI-assisted QA practices within the automation framework.", "text": "Evaluated and validated AI-powered features of testing workflows by assessing LLM outputs for correctness, relevance, consistency, and robustness, contributing to the adoption of AI-assisted QA practices within the automation framework." },
+      { "role": 1, "from": "Designed end-to-end automation frameworks in Playwright for UI, API, and functional testing for cross-browser testing cutting execution time by 40%.", "text": "Designed automation frameworks in Playwright for end-to-end tests covering UI, API, and functional testing for cross-browser testing, cutting execution time by 40%." },
+      { "role": 1, "from": "Using AI coding assistants such as GitHub Copilot and Claude to accelerate test automation development, debugging, test design, and code optimization", "text": "Using AI tools such as GitHub Copilot and Claude for AI assistance in test automation development, debugging, test design, and code optimization." },
+      { "role": 1, "from": "Experience working with LLM-based applications and understanding key testing considerations such as prompt validation, response accuracy, hallucination checks, context handling, and functional validation of AI-generated outputs.", "text": "Experience testing AI/LLM-powered features and understanding key testing considerations such as prompt validation, accuracy, hallucination checks, context handling, and functional validation of AI-generated outputs." },
+      { "role": 2, "from": "Performed API testing using Postman validating request/response payloads, status codes, and data integrity across 50+ APIs; implemented API chaining to validate end-to-end microservice workflows", "text": "Performed API testing using Postman on REST APIs, covering data validation of request/response payloads, status codes, and data integrity across 50+ APIs; implemented API chaining to validate end-to-end microservice workflows." },
+      { "role": 2, "from": "Logged and tracked 200+ defects in Jira with detailed reproduction steps, logs, and screenshots/videos, while collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%.", "text": "Logged and tracked 200+ defects in Jira as clear bug reports with detailed reproduction steps, logs, and screenshots/videos, collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%." }
+    ],
+    "keySkills": ["edge cases", "LLM evaluation", "written English", "AI literacy", "GitHub Actions", "ISTQB Foundation Level"],
+    "jdPoints": [
+      { "point": "web apps", "coveredBy": "summary" },
+      { "point": "AI-assisted test writing", "coveredBy": "summary" },
+      { "point": "AI-powered features", "coveredBy": "Qburst: LLM output evaluation bullet" },
+      { "point": "end-to-end tests", "coveredBy": "Infosys Software Quality Analyst: Playwright framework bullet" },
+      { "point": "AI assistance", "coveredBy": "Infosys Software Quality Analyst: Copilot and Claude bullet" },
+      { "point": "AI tools", "coveredBy": "Infosys Software Quality Analyst: Copilot and Claude bullet" },
+      { "point": "AI/LLM-powered features", "coveredBy": "Infosys Software Quality Analyst: LLM applications bullet" },
+      { "point": "accuracy", "coveredBy": "Infosys Software Quality Analyst: LLM applications bullet" },
+      { "point": "consistency", "coveredBy": "Qburst: LLM output evaluation bullet" },
+      { "point": "REST APIs", "coveredBy": "Infosys Software Quality Engineer: Postman bullet" },
+      { "point": "data validation", "coveredBy": "Infosys Software Quality Engineer: Postman bullet" },
+      { "point": "API testing", "coveredBy": "Infosys Software Quality Engineer: Postman bullet" },
+      { "point": "Postman", "coveredBy": "Infosys Software Quality Engineer: Postman bullet" },
+      { "point": "bug reports", "coveredBy": "Infosys Software Quality Engineer: Jira bullet" },
+      { "point": "edge cases", "coveredBy": "Infosys Software Quality Engineer: exploratory bullet" },
+      { "point": "LLM evaluation", "coveredBy": "Qburst: DeepEval bullet" },
+      { "point": "written English", "coveredBy": "keySkills (English in profile languages)" },
+      { "point": "AI literacy", "coveredBy": "keySkills (daily AI assistant use)" },
+      { "point": "Playwright", "coveredBy": "Qburst and Infosys bullets" },
+      { "point": "TypeScript", "coveredBy": "summary" },
+      { "point": "JavaScript", "coveredBy": "summary" },
+      { "point": "GitHub Actions", "coveredBy": "Infosys Software Quality Engineer tech line" },
+      { "point": "ISTQB Foundation Level", "coveredBy": "Certifications" },
+      { "point": "Python", "coveredBy": null }
+    ]
+  },
+  "recruiters": [
+    { "name": "Rohit Singh", "title": "Founder and QA Lead, Populosoft", "profileUrl": "https://www.linkedin.com/in/rohitsinghcbr/", "foundVia": "Named on the Populosoft job page" },
+    { "name": "Populosoft careers team", "title": "Hiring inbox", "email": "careers@populosoft.com", "emailSource": "https://www.populosoft.com/careers/ai-quality-engineer-remote", "foundVia": "Published on the job page" }
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {}
+}

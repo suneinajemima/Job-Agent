@@ -1,0 +1,35 @@
+{
+  "id": "vanguard-hr-associates-senior-qa-engineer",
+  "source": "naukri-alert",
+  "sourceName": "Naukri recruiter outreach email",
+  "title": "Senior QA Engineer",
+  "company": "Vanguard HR Associates",
+  "url": "https://www.naukri.com/jd?f=221226831223&mid=221226831223",
+  "location": "Remote (India)",
+  "postedAt": "2026-12-22",
+  "queuedOn": "2026-12-23",
+  "description": "Senior Engineer - Quality Assurance (Manual testing), for a leading tech startup\nMode: Permanent work from home (Remote)\nLooking for immediate joiners or who can join in December itself.\nExperience: 3 to 5 years\nCandidate must be a Graduate/Postgraduate with proven experience in QA Engineering field.\nExcellent communication skills\nCandidate must be in 50-50% in Manual and Automation testing.\nCandidates have 3 to 5 years of experience in the Quality Engineering field.\nCandidate has strong knowledge of software QA methodologies, tools, and processes, hands-on experience in using tooling for Test Case Management and Defect Management.\nUtilize AI-assisted tools to improve test coverage, perform intelligent test case generation, support code reviews for risk-based test planning, and optimize both manual and automation testing efforts.\nStrong Analytical, logical reasoning, problem-solving skills with Good Aptitude and communication.\nFlexible to work in designated shift hours to facilitate global communication.\nBe willing to help your teammates, share your knowledge with them, and learn from them.",
+  "descriptionSource": "Naukri recruiter email (read 2026-12-23)",
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "summary": "QA Automation Engineer with 4+ years of experience in the Quality Engineering field, combining test automation in Playwright, TypeScript/JavaScript, Selenium, REST Assured, SQL, and CI/CD with maintainable POM and fixtures frameworks across e-commerce and Salesforce applications. Experienced in using AI-assisted tools and LLM-powered AI Agents with Model Context Protocol (MCP) in testing workflows, with LLM evaluation using DeepEval to assess AI-generated outputs.",
+    "bullets": [
+      { "role": 1, "from": "Using AI coding assistants such as GitHub Copilot and Claude to accelerate test automation development, debugging, test design, and code optimization", "text": "Utilize AI-assisted tools such as GitHub Copilot and Claude to accelerate test automation development, debugging, test design, and code optimization." },
+      { "role": 1, "from": "AI-agent-based testing workflows involving test planning, test generation, failure analysis, and test healing.", "text": "AI-agent-based testing workflows involving test planning, intelligent test case generation, failure analysis, and test healing." },
+      { "role": 2, "from": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior while contributing to 30% increase in regression automation coverage across 80+ workflows.", "text": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior and helping improve test coverage, with a 30% increase in regression automation coverage across 80+ workflows." }
+    ],
+    "keySkills": ["software QA methodologies", "Test Case Management", "Defect Management"],
+    "jdPoints": [
+      { "point": "Quality Engineering field", "coveredBy": "summary: 4+ years of QA" },
+      { "point": "software QA methodologies", "coveredBy": "keySkills (Agile, SDLC, STLC in profile)" },
+      { "point": "Test Case Management", "coveredBy": "keySkills (Jira, test planning and execution)" },
+      { "point": "Defect Management", "coveredBy": "keySkills (Jira defect lifecycle)" },
+      { "point": "AI-assisted tools", "coveredBy": "Infosys Software Quality Analyst: Copilot and Claude bullet" },
+      { "point": "improve test coverage", "coveredBy": "Infosys Software Quality Engineer: regression coverage bullet" },
+      { "point": "intelligent test case generation", "coveredBy": "Infosys Software Quality Analyst: agent workflows bullet" },
+      { "point": "Manual", "coveredBy": null }
+    ]
+  },
+  "confirmedStatements": [],
+  "applicationAnswers": {}
+}

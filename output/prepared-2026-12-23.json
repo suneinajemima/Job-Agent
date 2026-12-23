@@ -1,0 +1,236 @@
+[
+  {
+    "jobId": "itester-api-testing-engineer",
+    "title": "API Testing Engineer",
+    "company": "Itester",
+    "url": "https://www.naukri.com/jd/job-listings-api-testing-engineer-itester-remote-2-to-5-years-161226503378",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/itester-api-testing-engineer/Suneina-Jemima-Cheeran-CV-Itester.pdf",
+    "coverLetterPdf": "output/applications/itester-api-testing-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Itester.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jumpcloud-sr-salesforce-quality-engineer",
+    "title": "Sr Salesforce Quality Engineer",
+    "company": "Jumpcloud",
+    "url": "https://www.naukri.com/jd/job-listings-sr-salesforce-quality-engineer-jumpcloud-remote-5-to-10-years-171226501951",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [
+      "note: the posting says you must be located in and authorized to work in India. You are UAE-based on a spouse visa, so check this before applying."
+    ],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/jumpcloud-sr-salesforce-quality-engineer/Suneina-Jemima-Cheeran-CV-Jumpcloud.pdf",
+    "coverLetterPdf": "output/applications/jumpcloud-sr-salesforce-quality-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Jumpcloud.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "vanguard-hr-associates-senior-engineer-quality-assurance",
+    "title": "Senior Engineer - Quality Assurance (Manual + Automation Testing)",
+    "company": "Vanguard HR Associates",
+    "url": "https://www.naukri.com/jd?f=231226818129&mid=231226818129",
+    "location": "Remote/WFH (India)",
+    "source": "Naukri recruiter outreach email",
+    "notes": [],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/vanguard-hr-associates-senior-engineer-quality-assurance/Suneina-Jemima-Cheeran-CV-Vanguard-HR-Associates.pdf",
+    "coverLetterPdf": "output/applications/vanguard-hr-associates-senior-engineer-quality-assurance/Suneina-Jemima-Cheeran-Cover-Letter-Vanguard-HR-Associates.pdf",
+    "recruiters": [
+      {
+        "name": "Devanshu",
+        "title": "Recruiter, Vanguard HR Associates",
+        "profileUrl": "",
+        "email": "dbetal@vanassociates.com",
+        "emailSource": "Job post sent by Vanguard HR Associates as a Naukri job invite (2026-12-23)",
+        "coldMessage": "Hi Devanshu, I saw the Senior Engineer - Quality Assurance (Manual + Automation Testing) role at Vanguard HR Associates. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": {
+          "subject": "Application: Senior Engineer - Quality Assurance (Manual + Automation Testing) (remote) - Suneina Jemima Cheeran, UAE-based",
+          "body": "Dear Devanshu,\n\nI am applying for the Senior Engineer - Quality Assurance (Manual + Automation Testing) role at Vanguard HR Associates. I am a QA automation engineer with 4+ years of experience, currently based in the UAE and available to join immediately.\n\nRelevant highlights:\n- I tested 50+ APIs with Postman, validating payloads, status codes and data integrity, and used API chaining to check end-to-end microservice workflows. I also work with RestAssured.\n- I led structured exploratory testing that uncovered 50+ defects across 30+ releases.\n- At Qburst I built a GenAI-integrated Playwright system with LLMs and Playwright Planner, Generator and Healer agents, which reduced repetitive QA activities by 60%.\n\nMy tailored CV is attached. You can reach me on WhatsApp at +91 8921504456 or by phone at +971 502342771.\n\nKind regards,\nSuneina Jemima Cheeran\nwww.linkedin.com/in/suneina-cheeran"
+        },
+        "followUpDraft": {
+          "subject": "Following up: Senior Engineer - Quality Assurance (Manual + Automation Testing) (remote) - Suneina Jemima Cheeran",
+          "body": "Dear Devanshu,\n\nI wanted to follow up on my application for the Senior Engineer - Quality Assurance (Manual + Automation Testing) role at Vanguard HR Associates. I am still very interested and would be glad to share more about my Playwright and API test automation work.\n\nI am based in the UAE and available to join immediately. You can reach me on WhatsApp at +91 8921504456 or by phone at +971 502342771.\n\nKind regards,\nSuneina Jemima Cheeran\nwww.linkedin.com/in/suneina-cheeran"
+        }
+      }
+    ]
+  },
+  {
+    "jobId": "vanguard-hr-associates-senior-qa-engineer",
+    "title": "Senior QA Engineer",
+    "company": "Vanguard HR Associates",
+    "url": "https://www.naukri.com/jd?f=221226831223&mid=221226831223",
+    "location": "Remote (India)",
+    "source": "Naukri recruiter outreach email",
+    "notes": [],
+    "blocked": false,
+    "score": 99,
+    "gaps": [],
+    "cvPdf": "output/applications/vanguard-hr-associates-senior-qa-engineer/Suneina-Jemima-Cheeran-CV-Vanguard-HR-Associates.pdf",
+    "coverLetterPdf": "output/applications/vanguard-hr-associates-senior-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Vanguard-HR-Associates.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "profex-tech-automation-test-engineer-java-selenium",
+    "title": "Automation Test Engineer || 5 To 10 Years || Remote || Java+Selenium",
+    "company": "Profex Tech",
+    "url": "https://www.naukri.com/jd/job-listings-automation-test-engineer-5-to-10-years-remote-java-selenium-profex-tech-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-191226012025",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [],
+    "blocked": true,
+    "score": null,
+    "gaps": [],
+    "cvPdf": null,
+    "coverLetterPdf": null,
+    "recruiters": []
+  },
+  {
+    "jobId": "populosoft-ai-quality-engineer",
+    "title": "AI Quality Engineer",
+    "company": "Populosoft",
+    "url": "https://www.populosoft.com/careers/ai-quality-engineer-remote",
+    "location": "Remote - worldwide",
+    "source": "Populosoft careers page",
+    "notes": [],
+    "blocked": false,
+    "score": 85,
+    "gaps": [
+      "Python"
+    ],
+    "cvPdf": "output/applications/populosoft-ai-quality-engineer/Suneina-Jemima-Cheeran-CV-Populosoft.pdf",
+    "coverLetterPdf": "output/applications/populosoft-ai-quality-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Populosoft.pdf",
+    "recruiters": [
+      {
+        "name": "Rohit Singh",
+        "title": "Founder and QA Lead, Populosoft",
+        "profileUrl": "https://www.linkedin.com/in/rohitsinghcbr/",
+        "email": "",
+        "emailSource": "",
+        "coldMessage": "Hi Rohit, I saw the AI Quality Engineer role at Populosoft. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": null,
+        "followUpDraft": null
+      },
+      {
+        "name": "Populosoft careers team",
+        "title": "Hiring inbox",
+        "profileUrl": "",
+        "email": "careers@populosoft.com",
+        "emailSource": "https://www.populosoft.com/careers/ai-quality-engineer-remote",
+        "coldMessage": "Hi Populosoft, I saw the AI Quality Engineer role at Populosoft. I am a QA automation engineer (Playwright, Selenium, API testing, 4+ years), based in the UAE and available immediately. Could I share my CV with you? Thanks, Suneina",
+        "emailDraft": {
+          "subject": "Application: AI Quality Engineer (remote) - Suneina Jemima Cheeran, UAE-based",
+          "body": "Dear Populosoft,\n\nI am applying for the AI Quality Engineer role at Populosoft. I am a QA automation engineer with 4+ years of experience, currently based in the UAE and available to join immediately.\n\nRelevant highlights:\n- I designed end-to-end Playwright automation frameworks for UI, API and functional testing across browsers, which cut execution time by 40%, and I used the Page Object Model to cut test maintenance effort by 30%.\n- I tested 50+ APIs with Postman, validating payloads, status codes and data integrity, and used API chaining to check end-to-end microservice workflows. I also work with RestAssured.\n- At Qburst I built a GenAI-integrated Playwright system with LLMs and Playwright Planner, Generator and Healer agents, which reduced repetitive QA activities by 60%.\n\nMy tailored CV is attached. You can reach me on WhatsApp at +91 8921504456 or by phone at +971 502342771.\n\nKind regards,\nSuneina Jemima Cheeran\nwww.linkedin.com/in/suneina-cheeran"
+        },
+        "followUpDraft": {
+          "subject": "Following up: AI Quality Engineer (remote) - Suneina Jemima Cheeran",
+          "body": "Dear Populosoft,\n\nI wanted to follow up on my application for the AI Quality Engineer role at Populosoft. I am still very interested and would be glad to share more about my Playwright and API test automation work.\n\nI am based in the UAE and available to join immediately. You can reach me on WhatsApp at +91 8921504456 or by phone at +971 502342771.\n\nKind regards,\nSuneina Jemima Cheeran\nwww.linkedin.com/in/suneina-cheeran"
+        }
+      }
+    ]
+  },
+  {
+    "jobId": "motive-research-development-engineer-qa",
+    "title": "Research & Development Engineer - QA",
+    "company": "Motive",
+    "url": "https://himalayas.app/companies/motive-com/jobs/research-development-engineer-qa",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 82,
+    "gaps": [
+      "Python",
+      "AWS / Azure / cloud",
+      "Linux / Unix"
+    ],
+    "cvPdf": "output/applications/motive-research-development-engineer-qa/Suneina-Jemima-Cheeran-CV-Motive.pdf",
+    "coverLetterPdf": "output/applications/motive-research-development-engineer-qa/Suneina-Jemima-Cheeran-Cover-Letter-Motive.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "appsierra-solutions-senior-qa-engineer",
+    "title": "Senior Qa Engineer",
+    "company": "Appsierra Solutions",
+    "url": "https://www.naukri.com/jd/job-listings-senior-qa-engineer-appsierra-solutions-noida-2-to-6-years-211226010527",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [],
+    "blocked": false,
+    "score": 11,
+    "gaps": [],
+    "cvPdf": "output/applications/appsierra-solutions-senior-qa-engineer/Suneina-Jemima-Cheeran-CV-Appsierra-Solutions.pdf",
+    "coverLetterPdf": "output/applications/appsierra-solutions-senior-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Appsierra-Solutions.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "itester-senior-qa-engineer",
+    "title": "Senior QA Engineer",
+    "company": "Itester",
+    "url": "https://www.naukri.com/jd/job-listings-senior-qa-engineer-itester-remote-5-to-8-years-161226503385",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [],
+    "blocked": false,
+    "score": 8,
+    "gaps": [],
+    "cvPdf": "output/applications/itester-senior-qa-engineer/Suneina-Jemima-Cheeran-CV-Itester.pdf",
+    "coverLetterPdf": "output/applications/itester-senior-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-Itester.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "deservely-qa-engineer-manual-automation",
+    "title": "QA Engineer - Manual & Automation",
+    "company": "Deservely",
+    "url": "https://www.naukri.com/jd/job-listings-qa-engineer-manual-automation-deservely-remote-5-to-10-years-181226505475",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [],
+    "blocked": false,
+    "score": 7,
+    "gaps": [],
+    "cvPdf": "output/applications/deservely-qa-engineer-manual-automation/Suneina-Jemima-Cheeran-CV-Deservely.pdf",
+    "coverLetterPdf": "output/applications/deservely-qa-engineer-manual-automation/Suneina-Jemima-Cheeran-Cover-Letter-Deservely.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "dreamztech-qa-engineer",
+    "title": "QA Engineer",
+    "company": "DreamzTech",
+    "url": "https://www.naukri.com/jd/job-listings-qa-engineer-dreamztech-kolkata-6-to-10-years-151226034816",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [],
+    "blocked": false,
+    "score": 7,
+    "gaps": [],
+    "cvPdf": "output/applications/dreamztech-qa-engineer/Suneina-Jemima-Cheeran-CV-DreamzTech.pdf",
+    "coverLetterPdf": "output/applications/dreamztech-qa-engineer/Suneina-Jemima-Cheeran-Cover-Letter-DreamzTech.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "tribolatech-india-automation-tester",
+    "title": "Automation Tester",
+    "company": "Tribolatech India",
+    "url": "https://www.naukri.com/jd/job-listings-automation-tester-tribolatech-india-remote-6-to-11-years-161226503753",
+    "location": "Remote (India)",
+    "source": "Naukri job alert",
+    "notes": [],
+    "blocked": false,
+    "score": 6,
+    "gaps": [],
+    "cvPdf": "output/applications/tribolatech-india-automation-tester/Suneina-Jemima-Cheeran-CV-Tribolatech-India.pdf",
+    "coverLetterPdf": "output/applications/tribolatech-india-automation-tester/Suneina-Jemima-Cheeran-Cover-Letter-Tribolatech-India.pdf",
+    "recruiters": []
+  }
+]
