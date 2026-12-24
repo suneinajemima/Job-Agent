@@ -1,0 +1,58 @@
+{
+  "id": "jobgether-software-engineer-test",
+  "source": "companies",
+  "sourceName": "Jobgether careers (lever)",
+  "title": "Software Engineer, Test",
+  "company": "Jobgether",
+  "url": "https://jobs.lever.co/jobgether/4381b922-6825-49c6-b2a3-879879651167",
+  "location": "Remote; India",
+  "postedAt": "2026-12-24T03:46:34.503Z",
+  "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Software Engineer, Test based in India.\nJoin a technology-driven engineering team focused on building reliable, high-quality digital products in the insurance technology space. As a Software Engineer, Test, you will design and develop automated testing solutions from the ground up. You will help establish scalable testing frameworks that improve software quality, execution speed, and release confidence. Working closely with engineers, designers, and product managers, you will contribute to delivering dependable features and a seamless user experience. This role combines hands-on automation development, risk-based testing, and continuous quality improvement. You will have the opportunity to influence engineering practices and strengthen testing standards across your product area.\n\nAccountabilities\nChampion software quality by collaborating with software engineers, designers, and product managers throughout the development and release process.\n\nDesign and implement risk-based test plans for new features, selecting appropriate testing approaches, including exploratory, scenario-based, scripted, manual, and automated testing.\n\nSupport timely product releases while maintaining high quality standards.\n\nPartner with software engineers to identify test coverage gaps, automate repetitive tasks, and expand regression test coverage using existing or new infrastructure.\n\nDevelop, maintain, and scale automated test scripts and frameworks to enable faster and more reliable execution.\n\nProvide constructive feedback on new functionality, features, and process improvements.\n\nIdentify, investigate, and prevent complex defects, including edge cases that could affect product reliability.\n\nRequirements\n\nAt least 3 years of experience in software development or test framework development.\n\nProficiency in at least one programming or scripting language, such as JavaScript, Java, or Python.\n\nFamiliarity with CI/CD practices and infrastructure tools, including cloud platforms such as AWS or GCP.\n\nHands-on experience developing automation frameworks using tools such as TestNG, Cypress, Selenium, Rest Assured, Cucumber, or Jest.\n\nStrong understanding of test-driven development and the development of automated tests at different levels, including unit, integration, and functional testing.\n\nSelf-motivated, curious, and proactive, with the ability to independently identify opportunities and turn ideas into improvements.\n\nExcellent attention to detail and strong communication skills, including the ability to explain technical issues clearly and concisely.\n\nWillingness to question existing practices and continuously improve testing processes.\n\nCandidates are encouraged to apply even if they do not meet every listed qualification, provided they are enthusiastic about the role and its responsibilities.\n\nBenefits\n\nOpportunity to work with experienced engineers in the insurance technology sector.\n\nRemote work opportunity, as indicated in the original job listing.\n\nCollaborative environment with close interaction across engineering, design, and product teams.\n\nOpportunity to build automation frameworks and influence quality engineering practices from the ground up.\n\nInclusive and diverse workplace committed to equal employment opportunities.\nHow Jobgether works:\nWe use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\nWe appreciate your interest and wish you the best!\n Why Apply Through Jobgether? \n \nData Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n \n \n#LI-CL1\n",
+  "attribution": "Source: Jobgether careers page (https://jobs.lever.co/jobgether/4381b922-6825-49c6-b2a3-879879651167)",
+  "eligibilityNotes": [
+    "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+  ],
+  "confirmedStatements": [],
+  "applicationAnswers": {},
+  "recruiters": [],
+  "queuedOn": "2026-12-24",
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "summary": "Automation-focused QA Engineer with 4+ years of experience in test framework development, designing scalable testing frameworks and automated testing solutions for e-commerce and Salesforce applications. Strong expertise in Playwright, TypeScript/JavaScript, Selenium, API automation, REST Assured, SQL, and CI/CD, with maintainable frameworks using POM and fixtures. Experienced in integrating Generative AI, LLMs, AI Agents, and MCP into Playwright-based testing workflows, with hands-on LLM evaluation using DeepEval.",
+    "bullets": [
+      { "role": 2, "from": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior while contributing to 30% increase in regression automation coverage across 80+ workflows.", "text": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior while contributing to 30% increase in regression test coverage across 80+ workflows." },
+      { "role": 1, "from": "Implemented Page Object Model (POM) design pattern in automation scripts, improving code reusability and reducing test maintenance effort by 30%.", "text": "Implemented Page Object Model (POM) design pattern in automated test scripts, improving code reusability and reducing test maintenance effort by 30%." },
+      { "role": 2, "from": "Logged and tracked 200+ defects in Jira with detailed reproduction steps, logs, and screenshots/videos, while collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%.", "text": "Logged and tracked 200+ defects in Jira with attention to detail (reproduction steps, logs, screenshots/videos), while collaborating with software engineers, Product and QA teams to improve defect resolution efficiency by 20%." }
+    ],
+    "keySkills": ["test plans", "exploratory", "edge cases", "release process", "JavaScript", "Java", "CI/CD practices", "TestNG", "Selenium", "Rest Assured", "integration", "functional testing", "communication skills"],
+    "jdPoints": [
+      { "point": "automated testing solutions", "coveredBy": "summary" },
+      { "point": "scalable testing frameworks", "coveredBy": "summary" },
+      { "point": "test framework development", "coveredBy": "summary" },
+      { "point": "regression test coverage", "coveredBy": "Infosys SQE: regression bullet" },
+      { "point": "automated test scripts", "coveredBy": "Infosys SQA: POM bullet" },
+      { "point": "collaborating with software engineers", "coveredBy": "Infosys SQE: Jira bullet" },
+      { "point": "attention to detail", "coveredBy": "Infosys SQE: Jira bullet" },
+      { "point": "communication skills", "coveredBy": "keySkills (Jira bullet)" },
+      { "point": "test plans", "coveredBy": "keySkills (Test Planning skill)" },
+      { "point": "exploratory", "coveredBy": "keySkills (exploratory testing bullet)" },
+      { "point": "edge cases", "coveredBy": "keySkills (exploratory testing bullet)" },
+      { "point": "release process", "coveredBy": "keySkills (30+ releases bullet)" },
+      { "point": "JavaScript", "coveredBy": "keySkills (languages)" },
+      { "point": "Java", "coveredBy": "keySkills (languages)" },
+      { "point": "CI/CD practices", "coveredBy": "keySkills (CI/CD skills)" },
+      { "point": "TestNG", "coveredBy": "keySkills (skills)" },
+      { "point": "Selenium", "coveredBy": "keySkills (skills)" },
+      { "point": "Rest Assured", "coveredBy": "keySkills (skills)" },
+      { "point": "integration", "coveredBy": "keySkills (Integration testing)" },
+      { "point": "functional testing", "coveredBy": "keySkills (testing types)" },
+      { "point": "risk-based test plans", "coveredBy": null },
+      { "point": "test coverage gaps", "coveredBy": null },
+      { "point": "Python", "coveredBy": null },
+      { "point": "AWS", "coveredBy": null },
+      { "point": "Cypress", "coveredBy": null },
+      { "point": "Cucumber", "coveredBy": null },
+      { "point": "test-driven development", "coveredBy": null }
+    ]
+  }
+}

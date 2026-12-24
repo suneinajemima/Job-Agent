@@ -1,0 +1,70 @@
+[
+  {
+    "jobId": "jobgether-research-development-engineer-qa",
+    "title": "Research & Development Engineer - QA",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/dd0b911e-0713-4646-9147-e7980856e7cb",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 82,
+    "gaps": [
+      "Python",
+      "AWS / Azure / cloud",
+      "Linux / Unix"
+    ],
+    "cvPdf": "output/applications/jobgether-research-development-engineer-qa/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-research-development-engineer-qa/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "jobgether-software-engineer-test",
+    "title": "Software Engineer, Test",
+    "company": "Jobgether",
+    "url": "https://jobs.lever.co/jobgether/4381b922-6825-49c6-b2a3-879879651167",
+    "location": "Remote; India",
+    "source": "Jobgether careers (lever)",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 81,
+    "gaps": [
+      "Cypress",
+      "Cucumber / BDD",
+      "Python",
+      "AWS / Azure / cloud"
+    ],
+    "cvPdf": "output/applications/jobgether-software-engineer-test/Suneina-Jemima-Cheeran-CV-Jobgether.pdf",
+    "coverLetterPdf": "output/applications/jobgether-software-engineer-test/Suneina-Jemima-Cheeran-Cover-Letter-Jobgether.pdf",
+    "recruiters": []
+  },
+  {
+    "jobId": "highlevel-director-sdet",
+    "title": "Director, SDET",
+    "company": "HighLevel",
+    "url": "https://himalayas.app/companies/highlevel/jobs/director-sdet",
+    "location": "India",
+    "source": "Himalayas",
+    "notes": [
+      "note: limited to India, which you chose to try. You are UAE-based, so check whether they accept candidates outside India."
+    ],
+    "blocked": false,
+    "score": 50,
+    "gaps": [
+      "Python",
+      "Jenkins",
+      "Docker",
+      "AWS / Azure / cloud",
+      "Performance / load testing",
+      "Security testing",
+      "Testing distributed systems"
+    ],
+    "cvPdf": "output/applications/highlevel-director-sdet/Suneina-Jemima-Cheeran-CV-HighLevel.pdf",
+    "coverLetterPdf": "output/applications/highlevel-director-sdet/Suneina-Jemima-Cheeran-Cover-Letter-HighLevel.pdf",
+    "recruiters": []
+  }
+]
