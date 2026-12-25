@@ -1,0 +1,46 @@
+{
+  "id": "bitfinex-qa-automation-engineer",
+  "source": "web-search",
+  "title": "QA Automation Engineer - (100% remote Worldwide - UTC+7/+9)",
+  "company": "Bitfinex",
+  "url": "https://jobgether.com/offer/6a1843cf17c37c42552045bf-qa-automation-engineer---100-remote-worldwide---utc-7-9",
+  "location": "Remote, Worldwide",
+  "queuedOn": "2026-12-25",
+  "description": "QA Automation Engineer - (100% remote Worldwide - UTC+7/+9)\nYou'll own Cypress E2E test coverage for the Bitfinex web platform. Most of your time goes into building and maintaining automated test suites. The rest covers manual testing on releases and contributing to REST API automation alongside the team.\nWrite, maintain, and expand Cypress tests across the web platform\nInvestigate and debug test failures — reproduce issues manually when needed to understand root cause\nExecute manual regression testing on releases\nContribute to REST API test automation using Mocha and Chai\nWork with the team to increase overall coverage methodically over time\nSupport the gradual improvement of CI/CD pipeline integration (TeamCity)\nAt least 2-5 years of experience in relevant positions like QA Automation Engineer, SDET, QA Engineer\nSolid JavaScript/TypeScript skills — you write clean, readable test code\nExperience with Cypress; familiarity with Cucumber/BDD is a plus\nComfortable with REST API concepts and test automation (Mocha, Chai, or similar)\nGitHub proficiency — branching, PRs, code review\nA bias toward understanding why a test fails, not just making it green\nYou can work independently and communicate blockers clearly\nTeamCity or similar CI/CD experience\nREST/WebSocket API testing at a financial or crypto platform\nFamiliarity with trading concepts — margin, funding, order types, regional restrictions\nExposure to mobile test automation",
+  "descriptionSource": "https://joinsaarthi.com/jobs/bitfinex/qa-automation-engineer-100-remote-worldwide-utc79-london/307b49b7-2811-479e-ae8f-f311951d1b51 (read 2026-12-25)",
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "summary": "QA Automation Engineer with 4+ years of experience in test automation and REST API test automation across e-commerce and Salesforce applications. Strong JavaScript/TypeScript, Playwright, Selenium, REST Assured, SQL and CI/CD skills, building maintainable frameworks using POM and fixtures. Experienced in integrating Generative AI, LLMs, AI Agents and Model Context Protocol (MCP) into Playwright-based testing workflows, with hands-on LLM evaluation using DeepEval.",
+    "bullets": [
+      { "role": 2, "from": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior while contributing to 30% increase in regression automation coverage across 80+ workflows.", "text": "Executed UI and regression testing across web applications using Selenium, ensuring cross-browser compatibility and responsive behavior and contributing to a 30% increase in regression automation coverage across 80+ workflows." },
+      { "role": 2, "from": "Logged and tracked 200+ defects in Jira with detailed reproduction steps, logs, and screenshots/videos, while collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%.", "text": "Logged and tracked 200+ defects in Jira with detailed steps to reproduce issues, logs, and screenshots/videos, while collaborating with Product, Development, and QA teams to improve defect resolution efficiency by 20%." }
+    ],
+    "keySkills": ["test coverage", "automated test suites", "REST API automation", "REST API concepts", "debug test failures", "root cause", "increase overall coverage", "CI/CD pipeline integration", "web platform", "GitHub"],
+    "jdPoints": [
+      { "point": "test coverage", "coveredBy": "Infosys SQE: regression automation coverage" },
+      { "point": "web platform", "coveredBy": "Infosys SQE: web applications" },
+      { "point": "automated test suites", "coveredBy": "Infosys Analyst: automation frameworks" },
+      { "point": "REST API automation", "coveredBy": "Infosys Analyst: API testing with RestAssured" },
+      { "point": "REST API test automation", "coveredBy": "summary" },
+      { "point": "REST API concepts", "coveredBy": "Infosys SQE: API testing" },
+      { "point": "debug test failures", "coveredBy": "Infosys Analyst: debugging" },
+      { "point": "reproduce issues", "coveredBy": "Infosys SQE: Jira defects bullet" },
+      { "point": "root cause", "coveredBy": "Qburst: failure analysis" },
+      { "point": "increase overall coverage", "coveredBy": "Infosys SQE: coverage bullet" },
+      { "point": "CI/CD pipeline integration", "coveredBy": "skills: GitHub Actions regression pipelines" },
+      { "point": "JavaScript/TypeScript", "coveredBy": "summary" },
+      { "point": "test automation", "coveredBy": "summary" },
+      { "point": "GitHub", "coveredBy": "skills" },
+      { "point": "Cypress", "coveredBy": null },
+      { "point": "Mocha", "coveredBy": null },
+      { "point": "Chai", "coveredBy": null },
+      { "point": "TeamCity", "coveredBy": null },
+      { "point": "Cucumber/BDD", "coveredBy": null },
+      { "point": "manual regression testing", "coveredBy": null },
+      { "point": "code review", "coveredBy": null },
+      { "point": "mobile test automation", "coveredBy": null }
+    ]
+  },
+  "confirmedStatements": [],
+  "applicationAnswers": {}
+}

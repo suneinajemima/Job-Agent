@@ -1,0 +1,37 @@
+{
+  "id": "lorven-tech-qa-automation-playwright-typescript",
+  "source": "web-search",
+  "title": "QA Automation (Playwright / TypeScript)",
+  "company": "Lorven Tech",
+  "url": "https://qajobsindia.com/job/qa-automation-playwright-typescript-remote-job-in-india-7-years-dec-12/",
+  "location": "Remote, India",
+  "postedAt": "2026-12-12",
+  "queuedOn": "2026-12-25",
+  "description": "QA Automation (Playwright / TypeScript)\nRemote, India\nExperience: 7+ years\nStack: Playwright, TypeScript, Claude, AI-Augmented Testing, UI & API Testing, LLM Metrics\nPlaywright - write stable cross-browser UI tests with auto-waits, fixtures and parallel runs.\nTypeScript - typed, scalable test code for Playwright or Cypress frameworks.\nThe job involves working closely with developers, product managers and other testers across the full software testing life cycle.\nThe original employer description was not read (job board summary only).",
+  "descriptionSource": "https://qajobsindia.com/job/qa-automation-playwright-typescript-remote-job-in-india-7-years-dec-12/ (read 2026-12-25)",
+  "roleCheck": { "testing": true },
+  "cvRewrite": {
+    "summary": "QA Automation Engineer with 4+ years of experience in Playwright and TypeScript/JavaScript, covering UI & API Testing, AI-Augmented Testing and LLM Metrics. Experienced in integrating Generative AI, LLMs, AI Agents and Model Context Protocol (MCP) into Playwright-based testing workflows, building maintainable frameworks using POM and fixtures, with hands-on LLM evaluation using DeepEval.",
+    "bullets": [
+      { "role": 1, "from": "Designed end-to-end automation frameworks in Playwright for UI, API, and functional testing for cross-browser testing cutting execution time by 40%.", "text": "Designed end-to-end automation frameworks in Playwright for UI, API, and functional testing, including cross-browser UI tests, cutting execution time by 40%." }
+    ],
+    "keySkills": ["Playwright", "TypeScript", "Claude", "AI-Augmented Testing", "UI & API Testing", "LLM Metrics", "fixtures", "working closely with developers", "software testing life cycle"],
+    "jdPoints": [
+      { "point": "Playwright", "coveredBy": "summary" },
+      { "point": "TypeScript", "coveredBy": "summary" },
+      { "point": "Claude", "coveredBy": "Infosys Analyst: AI coding assistants bullet" },
+      { "point": "AI-Augmented Testing", "coveredBy": "Infosys Analyst: AI-assisted testing workflows" },
+      { "point": "UI & API Testing", "coveredBy": "Infosys Analyst: frameworks bullet" },
+      { "point": "LLM Metrics", "coveredBy": "Qburst: DeepEval metrics bullet" },
+      { "point": "cross-browser UI tests", "coveredBy": "Infosys Analyst: frameworks bullet" },
+      { "point": "fixtures", "coveredBy": "summary" },
+      { "point": "working closely with developers", "coveredBy": "Infosys SQE: Product, Development and QA teams" },
+      { "point": "software testing life cycle", "coveredBy": "skills: STLC" },
+      { "point": "auto-waits", "coveredBy": null },
+      { "point": "parallel runs", "coveredBy": null },
+      { "point": "Cypress", "coveredBy": null }
+    ]
+  },
+  "confirmedStatements": [],
+  "applicationAnswers": {}
+}
